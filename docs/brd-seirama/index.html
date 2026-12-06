@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BRD Seirama</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Caveat:wght@600&family=DM+Mono:wght@400;500&display=swap">
 <style>
 /* VOICE  work document for review: calm, precise, Apple keynote restraint
    IDEA   an Apple product page + HIG spec sheet for a photo app; glass floats only over photos
@@ -132,7 +132,7 @@ td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--
 .pcard span{font-size:10.5px;color:#6e6e73}
 .tabbar{position:absolute;left:14px;right:14px;bottom:18px;display:flex;gap:8px;align-items:center}
 .tabs{flex:1;display:flex;justify-content:space-around;border-radius:999px;padding:6px 4px}
-.tabs span{display:grid;justify-items:center;gap:2px;font-size:9.5px;font-weight:500;color:#3a3a3c;padding:3px 10px;border-radius:999px}
+.tabs span{display:grid;justify-items:center;gap:2px;font-size:9.5px;font-weight:500;color:#3a3a3c;padding:3px 6px;border-radius:999px}
 .tabs span.on{color:#0071e3;background:rgba(0,0,0,.05)}
 .tabs svg,.fab svg{width:20px;height:20px}
 .fab{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;color:#0071e3}
@@ -214,8 +214,47 @@ td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--
 footer{font-size:14px;color:var(--sub)}
 /* autopost */
 .fmtbox{display:flex;gap:10px;justify-content:center;align-items:flex-start;background:var(--bg2);border-radius:20px;padding:18px;min-height:420px}
-.story{position:relative;width:min(100%,260px);aspect-ratio:9/16;border-radius:18px;overflow:hidden;flex:none;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .story .ph,.pslide .ph{position:absolute;inset:0;border-radius:0;aspect-ratio:auto}
+.fr{position:relative;flex:none;overflow:hidden;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.18);container-type:inline-size;font-family:"Inter",-apple-system,sans-serif;color:#fff;line-height:1.15}
+.fr.s9{width:min(100%,260px);aspect-ratio:9/16}
+.fr.p45{width:min(100%,300px);aspect-ratio:4/5;border-radius:12px}
+.fr .ph{position:absolute;inset:0;border-radius:0;aspect-ratio:auto}
+.fr .ovt{top:24px}
+.fr .route{left:6%;width:54%;top:22%;height:13%}
+.fr .route.big{left:12%;width:76%;top:14%;height:30%}
+.fr .route.big path{stroke-width:3.4}
+.lg{font-weight:800;letter-spacing:.16em}
+.pd-logo{position:absolute;left:5cqw;top:7cqw;background:#141414;border-radius:99px;padding:1.7cqw 3.6cqw;font-size:3.8cqw}
+.pd{position:absolute;left:5cqw;bottom:7cqw;display:flex;flex-direction:column;align-items:flex-start;gap:1.8cqw;max-width:66cqw}
+.pd .t{background:#141414;border-radius:99px;padding:1.7cqw 3.6cqw;font-size:3.7cqw;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.pd .big{background:#fff;color:#111;border-radius:4cqw;padding:2.2cqw 4cqw 2.6cqw;font-size:13cqw;font-weight:800;letter-spacing:-.035em;line-height:1;font-variant-numeric:tabular-nums}
+.pd .big small{font-size:5cqw;font-weight:700;margin-left:1.2cqw;letter-spacing:0}
+.pd .row{display:flex;flex-wrap:wrap;gap:1.4cqw}
+.pd .row span{background:#141414;border-radius:99px;padding:1.5cqw 2.8cqw;font-size:3.2cqw;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pd .row em{font-style:normal;opacity:.62;font-weight:500;margin-right:1.2cqw;letter-spacing:.06em}
+.p45 .pd{bottom:5cqw;gap:1.4cqw}.p45 .pd .big{font-size:11cqw}.p45 .pd-logo{top:5cqw}
+.scrimL{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.42),rgba(0,0,0,.08) 62%,rgba(0,0,0,0))}
+.gr-logo{position:absolute;left:5cqw;top:7cqw;font-size:5cqw;text-shadow:0 1px 4px rgba(0,0,0,.35)}
+.gr{position:absolute;left:5cqw;bottom:6cqw;width:54cqw;display:flex;flex-direction:column;gap:3.6cqw;text-shadow:0 1px 3px rgba(0,0,0,.45)}
+.gr-sum{margin:0;font-size:4.6cqw;font-weight:700}
+.gr-sum span{display:block;font-size:3cqw;font-weight:500;margin-top:.8cqw;opacity:.92}
+.gr h5{margin:0;font-size:3.8cqw;font-weight:700}
+.gr .kv{display:flex;gap:4.5cqw;font-size:2.6cqw;margin:.8cqw 0 1.4cqw;opacity:.95}
+.gr .kv b{display:block;font-size:3.4cqw;font-variant-numeric:tabular-nums}
+.gr svg{display:block;width:100%;height:11cqw;overflow:visible;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.45))}
+.gr svg path{fill:none;stroke:#fff;stroke-width:1.4;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.gr svg line{stroke:#fff;stroke-width:1;stroke-dasharray:3 3;vector-effect:non-scaling-stroke;opacity:.75}
+.gr .ax{display:flex;justify-content:space-between;font-size:2.4cqw;opacity:.85;margin-top:1cqw;font-variant-numeric:tabular-nums}
+.p45 .gr{gap:2.4cqw;bottom:5cqw}.p45 .gr svg{height:8cqw}.p45 .gr-logo{top:5cqw}
+.po-bg{position:absolute;inset:0}
+.po{position:absolute;left:11cqw;top:30cqw;width:78cqw;background:#f6f2ea;color:#2a2622;padding:4cqw 4cqw 3cqw;transform:rotate(-3.5deg);box-shadow:0 2cqw 6cqw rgba(0,0,0,.35)}
+.po .pic{position:relative;aspect-ratio:1/1;overflow:hidden;background:#ddd}
+.po .tape{position:absolute;z-index:1;left:50%;top:-3cqw;width:24cqw;height:6.5cqw;margin-left:-12cqw;background:rgba(238,228,204,.78);transform:rotate(4deg);box-shadow:0 .4cqw 1cqw rgba(0,0,0,.12)}
+.po .hw{font-family:"Caveat",cursive;font-size:8.4cqw;font-weight:600;line-height:1;margin-top:3.2cqw}
+.po .mono{font-family:"DM Mono",ui-monospace,monospace;font-size:3cqw;display:flex;flex-wrap:wrap;gap:.6cqw 3.2cqw;margin-top:2.2cqw}
+.po .ft{display:flex;justify-content:space-between;align-items:center;font-family:"DM Mono",ui-monospace,monospace;font-size:2.7cqw;margin-top:2.8cqw;color:#6b625a}
+.po .ft b{font-family:"Inter",sans-serif;font-size:3.4cqw;color:#2a2622}
+.p45 .po{left:19cqw;top:13cqw;width:62cqw;padding:3cqw 3cqw 2.4cqw}.p45 .po .pic{aspect-ratio:4/3}.p45 .po .hw{font-size:7cqw;margin-top:2.2cqw}.p45 .po .mono{font-size:2.6cqw}.p45 .po .ft{margin-top:2cqw}
 .ovt{position:absolute;left:14px;top:16px;color:#fff;font-weight:600;font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.45);line-height:1.25}
 .ovt span{display:block;font-weight:400;font-size:12px}
 .ovs{position:absolute;left:10px;right:10px;bottom:12px;border-radius:16px;padding:10px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:6px;color:#fff;background:rgba(30,30,32,.38);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);border:.5px solid rgba(255,255,255,.3)}
@@ -227,11 +266,6 @@ footer{font-size:14px;color:var(--sub)}
 .bars i{flex:1;height:2.5px;border-radius:2px;background:rgba(255,255,255,.45)}
 .bars i.on{background:#fff}
 .play{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:20px}
-.pslide{position:relative;width:32%;aspect-ratio:4/5;border-radius:10px;overflow:hidden;flex:none;box-shadow:0 6px 18px rgba(0,0,0,.14)}
-.pslide .card2{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:10px;color:#fff}
-.pslide .card2 b{font-size:clamp(15px,2.2vw,22px);letter-spacing:-.02em;line-height:1.05}
-.pslide .card2 span{font-size:10.5px;opacity:.9}
-.pslide .route{top:30%;height:36%}
 .rule{background:var(--card);border-radius:22px;padding:18px;border:.5px solid var(--line);display:flex;flex-direction:column;gap:14px}
 .alt .rule{border-color:transparent}
 .rule .lbl2{margin-bottom:-8px}
@@ -267,6 +301,15 @@ footer{font-size:14px;color:var(--sub)}
 .glist div:last-child{border-bottom:0}
 .glist em{font-style:normal;color:#8e8e93;white-space:nowrap}
 .gh{font-size:10px;color:#6e6e73;margin:0 4px 4px;text-transform:none}
+.pfeed{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-bottom:12px}
+.pfeed .ph{aspect-ratio:1/1;border-radius:6px}
+.pfeed .star{position:relative}
+.pfeed .star::after{content:"★";position:absolute;right:4px;top:3px;font-size:10px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.pgh{display:flex;justify-content:space-between;align-items:baseline;font-size:11px;margin:0 2px 5px}
+.pgh b{font-size:12px}
+.pgh span{color:#6e6e73;font-size:10px}
+.pupl{position:absolute;right:14px;bottom:84px;border-radius:999px;padding:9px 14px;font-size:12px;font-weight:600;color:#0071e3;display:flex;gap:5px;align-items:center}
+.pupl svg{width:14px;height:14px}
 .act{background:#fff;border-radius:14px;padding:10px;margin-bottom:8px}
 .act .ah{display:flex;justify-content:space-between;font-size:10px;color:#6e6e73}
 .act .ab{display:flex;gap:8px;align-items:center;margin-top:6px}
@@ -355,10 +398,14 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <symbol id="plant" viewBox="0 0 80 100" preserveAspectRatio="xMidYMid slice"><rect width="80" height="100" fill="#ebe5da"/><rect x="0" y="0" width="30" height="100" fill="#f6f2ea"/><rect y="78" width="80" height="22" fill="#cdbfa8"/><path d="M28 64h24l-3 20H31z" fill="#c46a48"/><path d="M28 64h24v4H28z" fill="#a9553a"/><g fill="#4f7c4a"><path d="M40 64q-18-10-14-34q12 12 14 34z"/><path d="M40 64q16-14 20-36q-14 10-20 36z"/></g><g fill="#6f9e5d"><path d="M40 64q-4-24 6-44q4 22-6 44z"/><path d="M40 64q-22 0-26-16q16 2 26 16z"/></g></symbol>
 <symbol id="person" viewBox="0 0 80 100" preserveAspectRatio="xMidYMid slice"><rect width="80" height="100" fill="#bfae98"/><rect x="8" y="6" width="44" height="58" rx="3" fill="url(#gWin)"/><path d="M30 6v58M8 34h44" stroke="#b4a28b" stroke-width="1.4"/><path d="M14 100q2-26 26-28q24 2 26 28z" fill="#33465e"/><rect x="35" y="58" width="10" height="12" fill="#cf9a78"/><ellipse cx="40" cy="48" rx="11" ry="13" fill="#d9a684"/><path d="M28 46q0-16 12-16q13 0 13 16q-3-8-13-9q-9 1-12 9z" fill="#3b2a21"/></symbol>
 <symbol id="pano" viewBox="0 0 300 100" preserveAspectRatio="xMidYMid slice"><rect width="300" height="64" fill="url(#gSky)"/><circle cx="232" cy="30" r="9" fill="#fff1d2"/><path d="M-10 60l40-30 22 16 30-28 34 30 30-18 40 30z" fill="#8193a4"/><path d="M-10 62l50-18 30 12 40-16 50 22z" fill="#5a6d53"/><rect y="58" width="300" height="16" fill="url(#gSea)"/><path d="M0 64q15-3 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0v3q-15-3-30 0t-30 0-30 0-30 0-30 0-30 0-30 0-30 0-30 0-30 0z" fill="#e8f4f6" opacity=".6"/><path d="M0 72q150-8 300 0v28H0z" fill="#e3c99b"/><path d="M0 86q150-6 300 2v12H0z" fill="#d4b483"/><g fill="#4d6b3d"><path d="M196 74l2-22q1-4 3 0l1 22z"/><path d="M262 76l2-28q1-4 3 0l1 28z"/></g><g fill="#5f8a48"><path d="M199 52q-9 0-14 6q8-3 14-4q6 2 12 5q-4-7-12-7z"/><path d="M265 48q-10 0-15 6q9-3 15-4q7 2 13 5q-4-7-13-7z"/></g><circle cx="98" cy="84" r="3.5" fill="#d9a684"/><path d="M94 100v-10q4-4 8 0v10z" fill="#33465e"/></symbol>
+<g id="parkbg"><rect width="90" height="160" fill="url(#gSky2)"/><circle cx="72" cy="22" r="14" fill="#fff4dc" opacity=".55"/><path d="M0 74q8-16 18-8q8-14 20-6q10-12 22-2q12-10 18 0q8-6 12 2V100H0z" fill="#5b7a4c"/><path d="M0 86q22-8 45-4t45 0V100H0z" fill="#46633c"/><rect y="96" width="90" height="64" fill="#8c8782"/><path d="M0 96h90v4H0z" fill="#b7ada0"/><path d="M45 104v6M45 118v10M45 138v18" stroke="#ece6d8" stroke-width="1.6"/><path d="M0 150l28-54M90 150L62 96" stroke="#a49b90" stroke-width="1"/></g>
+<symbol id="runner" viewBox="0 0 90 160" preserveAspectRatio="xMidYMid slice"><use href="#parkbg"/><ellipse cx="72" cy="137" rx="13" ry="2.4" fill="#000" opacity=".18"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M73 103l5 15 9 4" stroke="#b67b58" stroke-width="4.2"/><path d="M68 103l-8 12 2 16" stroke="#c98d6a" stroke-width="4.4"/><path d="M74 78l6 9 4-5" stroke="#b67b58" stroke-width="3.4"/></g><path d="M66 74q5-3 10 0l2 22q-7 3-14 0z" fill="#e2523f"/><path d="M64 95h14l1 9h-7l-1-4-2 4h-6z" fill="#23262b"/><path d="M67 78l-6 9 5 5" fill="none" stroke="#c98d6a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="67" r="5" fill="#c98d6a"/><path d="M65 66q0-6 5-6q6 0 6 5q-3-2-6-2q-3 0-5 3z" fill="#2b211c"/><path d="M58 131h7l1 2h-9zM85 120l3 4-2 1-3-3z" fill="#f4f4f4"/></symbol>
+<symbol id="rider" viewBox="0 0 90 160" preserveAspectRatio="xMidYMid slice"><use href="#parkbg"/><ellipse cx="66" cy="141" rx="20" ry="2.4" fill="#000" opacity=".18"/><g fill="none" stroke="#25282d" stroke-width="1.8" stroke-linejoin="round"><circle cx="52" cy="130" r="10"/><circle cx="80" cy="130" r="10"/><path d="M80 130l-11-21-3 19zM69 109h-12l9 19M57 109l-5 21M57 109l-2-5h-3M69 109l-1-3"/></g><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M70 106l-8 10 4 12" stroke="#b67b58" stroke-width="3.6"/><path d="M70 106l3 12-3 10" stroke="#c98d6a" stroke-width="3.8"/><path d="M62 92l-6 12" stroke="#c98d6a" stroke-width="3"/></g><path d="M60 88q6-3 11 4l1 14q-7 2-12-2z" fill="#2f7fd1"/><circle cx="59" cy="84" r="4.6" fill="#c98d6a"/><path d="M53 83q1-7 7-7q6 1 6 6z" fill="#f2c14e"/></symbol>
 <symbol id="i-grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></g></symbol>
 <symbol id="i-tone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="10" r="5.5"/><circle cx="15" cy="10" r="5.5"/><circle cx="12" cy="15" r="5.5"/></g></symbol>
 <symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></g></symbol>
 <symbol id="i-run" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="14.5" cy="4.5" r="2"/><path d="M7 21l3-6 3 2v4M10 15l1-5 4 2 3-1M11 10l-3 1-2 3"/></g></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20.5q1-6 7.5-6t7.5 6"/></g></symbol>
 <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
 </defs>
 </svg>
@@ -369,17 +416,18 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <div>
     <h1>Seirama: satu tone untuk semua fotomu, siap jadi carousel Instagram</h1>
     <p class="lead" style="margin-top:14px">Aplikasi iPhone yang menyamakan warna foto dari berbagai kondisi cahaya ke satu tone, baik preset bawaan maupun tone yang kamu ambil dari foto contoh, lalu menyusunnya menjadi carousel yang otomatis dipotong sesuai aturan Instagram. Setiap kali kamu selesai lari di LAGA, Seirama bisa langsung memposting Story, Post, atau Reel dengan tone-mu.</p>
-    <p class="meta">Dokumen kebutuhan bisnis, draf 0.4 untuk ditinjau, 6 Desember 2026. Nama Seirama adalah nama kerja. Baru di draf ini: alur LAGA ke Seirama ke Instagram. LAGA cukup menyediakan data aktivitas; Seirama menampilkan feed aktivitas terakhir dan menjadi satu-satunya penerbit ke Instagram. Draf 0.3 menambahkan posting otomatis; draf 0.2 menambahkan tone dari foto dan tata letak per slide.</p>
+    <p class="meta">Dokumen kebutuhan bisnis versi 1.0 (final), 6 Desember 2026. Nama Seirama adalah nama kerja. Semua keputusan terbuka sudah dikonfirmasi; lihat Log keputusan di bagian akhir.</p>
    </div>
    <aside class="ask glass">
-    <b>Yang perlu kamu putuskan</b>
+    <b>Keputusan utama yang sudah dikonfirmasi</b>
     <ol>
-     <li>iPhone dulu, atau langsung Android juga</li>
-     <li>Kontrak API aktivitas yang perlu dibangun di LAGA (bagian LAGA ke Seirama)</li>
-     <li>Posting otomatis langsung terbit, atau ada jeda 10 menit untuk membatalkan</li>
-     <li>Akunmu siap beralih ke akun Bisnis (paling aman untuk Story otomatis)</li>
+     <li>iPhone dulu; akun Instagram Bisnis</li>
+     <li>Alur LAGA ke Seirama ke Instagram; Seirama satu-satunya penerbit</li>
+     <li>Waktu terbit diatur per pengguna: langsung, 10 menit, 1 jam, atau konfirmasi dulu</li>
+     <li>Foto dari unggahan sendiri ke feed profil pribadi; tanpa foto, terbit kartu data bertone</li>
+     <li>Overlay data berlabel bahasa Inggris, seperti gaya LAGA</li>
     </ol>
-    <a href="#keputusan" style="font-size:15px">Semua pertanyaan terbuka</a>
+    <a href="#keputusan" style="font-size:15px">Log keputusan lengkap</a>
    </aside>
   </div>
 
@@ -399,7 +447,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 </header>
 
 <div class="navbar"><nav class="toc glass" aria-label="Bagian dokumen">
- <a href="#masalah">Masalah</a><a href="#lingkup">Lingkup</a><a href="#tone">Tone</a><a href="#referensi">Tone dari foto</a><a href="#carousel">Carousel</a><a href="#otomatis">Posting otomatis</a><a href="#alur">Alur</a><a href="#ui">Tampilan</a><a href="#desain">Prinsip desain</a><a href="#nfr">Non-fungsional</a><a href="#rencana">Rencana</a><a href="#riset">Riset</a><a href="#keputusan">Keputusan</a>
+ <a href="#masalah">Masalah</a><a href="#lingkup">Lingkup</a><a href="#tone">Tone</a><a href="#referensi">Tone dari foto</a><a href="#carousel">Carousel</a><a href="#otomatis">Posting otomatis</a><a href="#alur">Alur</a><a href="#ui">Tampilan</a><a href="#desain">Prinsip desain</a><a href="#nfr">Non-fungsional</a><a href="#rencana">Rencana</a><a href="#riset">Riset</a><a href="#keputusan">Log keputusan</a>
 </nav></div>
 
 <section class="band" id="masalah">
@@ -428,6 +476,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Kreator</td><td>mengunggah foto baru dari kamera lalu langsung mendapat versi dengan tone tersimpan</td><td>setiap posting baru otomatis seirama</td></tr>
     <tr><td>Kreator</td><td>memilih tata letak tiap slide, misalnya satu foto di slide pertama dan dua foto di slide kedua</td><td>carousel terlihat seperti album yang dirancang</td></tr>
     <tr><td>Pelari</td><td>setiap selesai lari di LAGA, Story dengan foto dan data lari saya terbit otomatis</td><td>saya tidak perlu mengedit dan memposting di tengah napas yang masih ngos-ngosan</td></tr>
+    <tr><td>Pelari</td><td>mengunggah foto dari fotografer lari dalam 1 jam setelah selesai, lalu foto itu otomatis dipakai untuk posting dengan overlay data</td><td>posting tetap otomatis walau fotonya baru datang setelah lari</td></tr>
     <tr><td>Pelari</td><td>menentukan aturan: Story untuk setiap lari, Post carousel hanya bila 10 km atau lebih</td><td>feed tidak penuh dengan lari pendek</td></tr>
     <tr><td>Kreator</td><td>menyimpan tone pilihan sebagai tone akun saya</td><td>posting minggu depan otomatis seirama dengan minggu ini</td></tr>
     <tr><td>Kreator</td><td>menggabungkan beberapa foto jadi satu kanvas memanjang</td><td>orang yang menggeser carousel melihat panorama yang menyambung</td></tr>
@@ -454,6 +503,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    </ul></div>
    <div class="card"><h3>Versi 2</h3><ul class="clean">
     <li>Posting otomatis ke Instagram (Story, Post, Reel) yang dipicu aktivitas selesai di LAGA, lewat Instagram API.</li>
+    <li>Feed profil pribadi untuk foto yang diunggah, dan template overlay data (Pil data, Grafik, Polaroid, Panel kaca).</li>
     <li>Posting manual langsung dari aplikasi tanpa membuka Instagram.</li>
     <li>Gabungkan beberapa foto referensi menjadi satu tone yang lebih stabil.</li>
     <li>Perencana feed: grid profil 3 kolom dengan posting lama dan baru.</li>
@@ -642,35 +692,71 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section class="band alt" id="otomatis">
  <div class="wrap">
   <h2>Posting otomatis: selesai lari di LAGA, Story atau Post langsung terbit dengan tone-mu</h2>
-  <p class="lead">LAGA mengirim kabar dan data aktivitas ke Seirama. Seirama menampilkannya di feed Aktivitas, mengambil foto yang kamu potret selama lari, memberi tone akun, menambahkan data lari, lalu memposting ke Instagram sesuai aturanmu. LAGA tidak perlu terhubung ke Instagram sama sekali.</p>
+  <p class="lead">LAGA mengirim kabar dan data aktivitas ke Seirama. Seirama menjadwalkan posting sesuai waktu tunggu pilihanmu. Foto yang kamu unggah ke feed profil dalam rentang itu, misalnya kiriman fotografer lari, otomatis dipakai, diberi tone akun dan overlay data, lalu diterbitkan ke Instagram. Tanpa foto, yang terbit adalah kartu data bertone. LAGA tidak perlu terhubung ke Instagram sama sekali.</p>
   <div class="lab">
    <div>
     <div class="fmtbox" id="fmtBox" aria-live="polite"></div>
     <p class="spec" id="fmtSpec"></p>
    </div>
    <div class="rule" aria-label="Contoh aturan posting otomatis">
-    <b style="font-size:17px">Aturan: setiap lari selesai</b>
+    <b style="font-size:17px">Aturan: setiap aktivitas selesai</b>
+    <div class="lbl2">Aktivitas</div>
+    <div class="chipset" id="actSeg" role="group" aria-label="Jenis aktivitas"></div>
     <div class="lbl2">Format</div>
     <div class="chipset" id="fmtSeg" role="group" aria-label="Format"></div>
+    <div class="lbl2" id="tplLbl">Template overlay</div>
+    <div class="chipset" id="tplOv" role="group" aria-label="Template overlay"></div>
     <div class="lbl2">Data yang ditampilkan</div>
-    <div class="chipset" id="dataSeg" role="group" aria-label="Data lari"></div>
-    <div class="lbl2">Saat terbit</div>
-    <div class="chipset" id="modeSeg" role="group" aria-label="Mode terbit"></div>
+    <div class="chipset" id="dataSeg" role="group" aria-label="Data aktivitas"></div>
+    <div class="lbl2">Foto di feed profil saat jadwal tiba</div>
+    <div class="chipset" id="photoSeg" role="group" aria-label="Foto"></div>
+    <div class="lbl2">Waktu terbit</div>
+    <div class="chipset" id="modeSeg" role="group" aria-label="Waktu terbit"></div>
     <p class="status" id="modeTxt" style="margin:0"></p>
     <label class="lbl2" for="capT">Templat keterangan</label>
-    <textarea id="capT" rows="2">{jenis} {jarak} di {kota}, pace {pace}. #larisore #seirama</textarea>
+    <textarea id="capT" rows="2">{jenis} {jarak} di {kota}. Foto: {kredit} #larisore #seirama</textarea>
     <p class="cap" id="capP"></p>
-    <p class="small" style="margin:0">Variabel: {jenis} {jarak} {pace} {durasi} {elevasi} {kota} {tanggal}. Data contoh: lari 8,42 km di Jakarta.</p>
+    <p class="small" style="margin:0">Variabel: {jenis} {jarak} {pace} {durasi} {elevasi} {kota} {tanggal} {kredit}. Untuk sepeda, {pace} berisi kecepatan. {kredit} diisi dari nama fotografer saat unggah. Semua data di pratinjau adalah contoh.</p>
    </div>
   </div>
+
+  <h3>Template overlay data</h3>
+  <p>Data aktivitas digambar langsung di atas foto, mengikuti gaya yang sudah kamu pakai di LAGA. Coba ganti template, format, dan jenis aktivitas di pratinjau atas. Foto di pratinjau adalah ilustrasi; data aktivitasnya contoh.</p>
+  <div class="tw scroll"><table class="stack">
+   <thead><tr><th>Template</th><th>Isi</th><th>Cocok untuk</th></tr></thead>
+   <tbody>
+    <tr><td>Pil data</td><td>Judul aktivitas di pil gelap, jarak besar di kartu putih, lalu pil Time, Pace, Elevation, dan logo LAGA di kiri atas.</td><td>Story setiap lari; foto dengan subjek di tengah atau kanan</td></tr>
+    <tr><td>Grafik</td><td>Logo LAGA, grafik Pace (rata-rata dan terbaik) dan Heart rate (rata-rata dan maksimum) dengan sumbu waktu, garis putih tipis di sisi kosong foto.</td><td>Post long run atau sesi tempo; butuh data deret waktu dari LAGA</td></tr>
+    <tr><td>Polaroid</td><td>Foto dalam bingkai polaroid miring dengan selotip, judul tulisan tangan, data monospace, tanggal, logo LAGA, di atas latar warna dari tone.</td><td>Story santai, foto grup, gowes</td></tr>
+    <tr><td>Panel kaca</td><td>Judul di kiri atas, garis rute, dan panel kaca berisi jarak, pace, durasi di bawah.</td><td>Story dan Reel; gaya bawaan Seirama</td></tr>
+   </tbody>
+  </table></div>
+  <div class="tw scroll"><table class="stack">
+   <thead><tr><th>ID</th><th>Kebutuhan</th><th>Prioritas</th></tr></thead>
+   <tbody>
+    <tr><td>O-01</td><td>Pustaka template overlay: Pil data, Grafik, Polaroid, Panel kaca; masing-masing punya tata letak Story 9:16, Post 4:5, dan Reel 9:16.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>O-02</td><td>Data menyesuaikan jenis aktivitas: lari dan jalan memakai pace per km; sepeda memakai kecepatan km/h; trail menonjolkan elevasi.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>O-03</td><td>Template Grafik memakai data deret waktu dari LAGA (pace, kecepatan, detak jantung), dihaluskan, dengan nilai rata-rata dan terbaik atau maksimum serta sumbu waktu h:m:s.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>O-04</td><td>Penempatan cerdas: orang di foto dikenali di perangkat, lalu overlay diletakkan di sisi yang kosong agar tidak menutupi wajah dan badan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>O-05</td><td>Kontras otomatis: teks putih atau gelap mengikuti kecerahan area di belakangnya, dengan bayangan halus; pil gelap untuk latar ramai.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>O-06</td><td>Judul otomatis dari nama aktivitas LAGA, kota, dan tanggal; bisa diubah sebelum terbit.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>O-07</td><td>Label berbahasa Inggris dan angka dengan titik desimal sebagai bawaan; bahasa Indonesia sebagai pilihan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>O-08</td><td>Logo LAGA memakai aset resmi (versi terang dan gelap) dan bisa disembunyikan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>O-09</td><td>Warna latar Polaroid dan kartu data diambil dari sidik tone akun.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>O-10</td><td>Satu definisi template (JSON) dirender identik di iPhone (pratinjau) dan di server (hasil akhir).</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>O-11</td><td>Elemen overlay bisa digeser, diperkecil, atau disembunyikan saat Edit sebelum terbit.</td><td><span class="tag s">Sebaiknya</span></td></tr>
+    <tr><td>O-12</td><td>Template dipilih per aturan, atau acak dari daftar favorit agar feed tidak monoton.</td><td><span class="tag s">Sebaiknya</span></td></tr>
+    <tr><td>O-13</td><td>Template buatan sendiri.</td><td><span class="tag c">Berikutnya</span></td></tr>
+   </tbody>
+  </table></div>
 
   <h3>Alur 3: dari lari selesai sampai terbit di Instagram</h3>
   <div class="flow">
    <div class="st"><b>Lari selesai</b><p>Kamu menekan Selesai di LAGA. LAGA mengirim kabar aktivitas selesai beserta datanya.</p></div>
-   <div class="st auto"><b>Cek aturan</b><p>Seirama Cloud menerima kabar dari LAGA, menyimpan aktivitas ke feed, dan mencocokkan dengan aturanmu (jenis, jarak, jam tenang, kuota).</p></div>
-   <div class="st auto"><b>Bangunkan iPhone</b><p>Notifikasi diam membangunkan Seirama di iPhone untuk menyiapkan konten dari foto di galeri.</p></div>
-   <div class="st auto"><b>Susun konten</b><p>Foto selama aktivitas dipilih, diberi tone akun, dan disusun dengan data lari sesuai template.</p></div>
-   <div class="st"><b>Jeda atau tinjau</b><p>Notifikasi berisi pratinjau dengan tombol Batal dan Edit. Dilewati bila mode Langsung.</p></div>
+   <div class="st auto"><b>Jadwalkan</b><p>Seirama Cloud menerima kabar dari LAGA, mencocokkan aturanmu, dan menjadwalkan posting: waktu selesai ditambah waktu tunggu.</p></div>
+   <div class="st"><b>Unggah foto</b><p>Notifikasi: posting dijadwalkan pukul sekian. Kamu bisa mengunggah foto ke feed profil, mengedit, atau membatalkan.</p></div>
+   <div class="st auto"><b>Susun konten</b><p>Saat jadwal tiba, foto yang cocok dipilih dan diberi overlay data sesuai template. Tanpa foto: kartu data bertone.</p></div>
+   <div class="st"><b>Konfirmasi bila diminta</b><p>Hanya pada mode Konfirmasi dulu: posting menunggu ketukan Posting darimu.</p></div>
    <div class="st auto"><b>Terbit</b><p>Gambar diunggah sementara, lalu diterbitkan lewat Instagram API dan langsung dihapus dari server.</p></div>
    <div class="st"><b>Konfirmasi</b><p>Notifikasi Sudah terbit dengan tautan ke postingan; tercatat di Riwayat.</p></div>
   </div>
@@ -678,11 +764,11 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <h3>Komponen yang terlibat: LAGA ke Seirama ke Instagram</h3>
   <div class="arch">
    <div><b>LAGA</b>Sumber data saja. Menyediakan API aktivitas dan mengirim webhook saat aktivitas selesai, berubah, atau dihapus.</div>
-   <div><b>Seirama Cloud</b>Penerima webhook, sinkronisasi feed aktivitas, mesin aturan, antrean dan worker, token LAGA dan Instagram, penyimpanan sementara media.</div>
-   <div><b>Seirama di iPhone</b>Feed Aktivitas, memilih foto dari galeri, memberi tone, menyusun Story, Post, atau Reel. Galeri tidak pernah diunggah utuh.</div>
+   <div><b>Seirama Cloud</b>Penerima webhook, feed aktivitas, penjadwal dan mesin aturan, penyimpanan feed profil pribadi, perender overlay, antrean dan worker, token LAGA dan Instagram.</div>
+   <div><b>Seirama di iPhone</b>Feed Aktivitas, feed profil dan unggah foto, mesin tone, pratinjau overlay, pengaturan aturan. Hanya foto yang kamu unggah yang meninggalkan iPhone.</div>
    <div><b>Instagram API</b>Menerbitkan Story, foto, carousel, dan Reel ke akun Kreator atau Bisnis milikmu.</div>
   </div>
-  <p class="small" style="margin-top:10px">Server dibutuhkan karena Instagram API hanya menerima media dari URL publik, dan karena webhook LAGA harus diterima walau aplikasi tertutup. Layanan Node di repositori ini bisa menjadi titik awal Seirama Cloud.</p>
+  <p class="small" style="margin-top:10px">Server dibutuhkan karena Instagram API hanya menerima media dari URL publik, webhook LAGA harus diterima walau aplikasi tertutup, dan posting terjadwal harus berjalan walau iPhone mati. Template overlay didefinisikan sekali (JSON) dan dirender sama persis di iPhone untuk pratinjau dan di server untuk hasil akhir. Layanan Node di repositori ini bisa menjadi titik awal Seirama Cloud.</p>
 
   <h3>Parameter aturan</h3>
   <div class="tw scroll"><table class="stack">
@@ -691,11 +777,13 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Pemicu</td><td>Aktivitas selesai di LAGA; jenis: lari, jalan, sepeda, trail</td><td>Lari</td></tr>
     <tr><td>Syarat</td><td>Jarak minimum, hanya rekor pribadi, hari tertentu, maksimal posting per hari</td><td>3 km atau lebih, 1 per hari</td></tr>
     <tr><td>Format</td><td>Story, Post (1 foto atau carousel), Reel, atau kombinasi dengan syarat berbeda</td><td>Story; Post carousel bila 10 km atau lebih</td></tr>
-    <tr><td>Sumber foto</td><td>Foto selama aktivitas (30 menit sebelum sampai 30 menit sesudah), N foto terakhir, latar tetap dari album pilihan, atau kartu data saja</td><td>Selama aktivitas; kartu data bila tidak ada foto</td></tr>
-    <tr><td>Tone dan template</td><td>Tone akun atau tone tertentu; template Story data, Carousel lari, Reel slideshow</td><td>Tone akun, template sesuai format</td></tr>
-    <tr><td>Data ditampilkan</td><td>Jarak, pace, durasi, elevasi, rute, detak jantung</td><td>Jarak, pace, durasi, rute</td></tr>
-    <tr><td>Keterangan</td><td>Templat dengan variabel dan tagar (maksimal 2.200 karakter dan 30 tagar)</td><td>Contoh di atas</td></tr>
-    <tr><td>Mode terbit</td><td>Tinjau dulu, jeda pembatalan 5 sampai 60 menit, atau langsung</td><td>Jeda 10 menit</td></tr>
+    <tr><td>Sumber foto</td><td>Foto yang kamu unggah ke feed profil: waktu ambilnya dalam rentang aktivitas, atau diunggah antara aktivitas selesai dan jadwal terbit</td><td>Feed profil; kartu data bertone bila tidak ada foto</td></tr>
+    <tr><td>Tone dan template overlay</td><td>Tone akun atau tone tertentu; template Pil data, Grafik, Polaroid, Panel kaca; atau acak dari favorit</td><td>Tone akun; Story: Pil data; Post: Grafik</td></tr>
+    <tr><td>Bahasa label</td><td>English (Time, Pace, Elevation, Heart rate) atau Indonesia</td><td>English, angka 15.09</td></tr>
+    <tr><td>Data ditampilkan</td><td>Jarak, durasi, pace atau kecepatan, elevasi, rute, detak jantung, logo LAGA</td><td>Jarak, durasi, pace, elevasi, logo LAGA; detak jantung di template Grafik</td></tr>
+    <tr><td>Keterangan</td><td>Templat dengan variabel dan tagar (maksimal 2.200 karakter dan 30 tagar), termasuk {kredit} untuk menyebut fotografer</td><td>Contoh di atas</td></tr>
+    <tr><td>Waktu terbit</td><td>Langsung, 10 menit, 1 jam, waktu lain sampai 24 jam setelah selesai, atau Konfirmasi dulu</td><td>1 jam</td></tr>
+    <tr><td>Foto dengan orang lain</td><td>Ikuti waktu terbit biasa, atau minta konfirmasi</td><td>Ikuti waktu terbit biasa</td></tr>
     <tr><td>Privasi</td><td>Sembunyikan awal dan akhir rute, tunda terbit beberapa jam, jam tenang, tanpa tag lokasi</td><td>Sembunyikan 300 m, jam tenang 22.00 sampai 06.00</td></tr>
    </tbody>
   </table></div>
@@ -726,16 +814,16 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>A-02</td><td>Hubungkan LAGA lewat login LAGA (OAuth, izin baca aktivitas saja) dan sediakan tombol Uji koneksi.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-03</td><td>Terima kabar aktivitas selesai dalam waktu kurang dari 1 menit; webhook diverifikasi tanda tangannya dan satu aktivitas hanya diproses sekali.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-04</td><td>Pembuat aturan dengan semua parameter di tabel atas; boleh beberapa aturan sekaligus.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>A-05</td><td>Pilih foto otomatis dari rentang waktu aktivitas; abaikan tangkapan layar, album tersembunyi, dan foto dokumen; utamakan yang paling tajam.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>A-06</td><td>Bila tidak ada foto, atau iPhone tidak merespons dalam 15 menit, Seirama Cloud membuat kartu data dengan warna tone dan gambar rute, atau melewati posting sesuai aturan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>A-05</td><td>Saat jadwal tiba, pakai foto dari feed profil yang cocok dengan aktivitas (lihat P-04); Story memakai 1 foto, Post memakai 1 foto atau carousel bila ada 2 sampai 10 foto.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>A-06</td><td>Bila sampai jadwal tidak ada foto yang cocok, Seirama Cloud menerbitkan kartu data dengan latar warna tone, rute, dan data aktivitas.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-07</td><td>Susun Story 1080 × 1920 dan Post 4:5 (maksimal 10 slide), dengan data lari tergambar di foto.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-08</td><td>Reel slideshow 1080 × 1920 dari 3 sampai 10 foto, 6 sampai 15 detik, dengan pilihan ikut tampil di feed.</td><td><span class="tag s">Sebaiknya</span></td></tr>
-    <tr><td>A-09</td><td>Mode terbit: Tinjau dulu, Jeda pembatalan (notifikasi dengan Batal dan Edit), atau Langsung.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>A-09</td><td>Waktu terbit per pengguna (dan bisa ditimpa per aturan): Langsung, 10 menit, 1 jam, waktu lain sampai 24 jam, atau Konfirmasi dulu. Notifikasi jadwal berisi Unggah foto, Edit, dan Batal.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-10</td><td>Zona privasi rute dan tunda terbit; alamat rumah tidak pernah terlihat di rute.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-11</td><td>Cek kuota sebelum terbit; coba ulang otomatis sampai 3 kali bila gagal; jelaskan penyebab dengan bahasa sederhana.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-12</td><td>Riwayat: apa yang terbit, kapan, dari aktivitas mana, dengan tautan ke Instagram.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-13</td><td>Satu tombol untuk menjeda semua otomatisasi.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>A-14</td><td>Bila foto memuat wajah orang lain, mode otomatis berubah menjadi Tinjau dulu untuk posting itu.</td><td><span class="tag s">Sebaiknya</span></td></tr>
+    <tr><td>A-14</td><td>Foto yang memuat orang lain mengikuti waktu terbit biasa; pengguna bisa menyalakan Konfirmasi untuk foto grup per aturan.</td><td><span class="tag s">Sebaiknya</span></td></tr>
     <tr><td>A-15</td><td>Posting manual langsung dari layar Siap posting memakai koneksi Instagram yang sama.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-16</td><td>Pemicu tambahan: Apple Health (latihan selesai) dan Strava.</td><td><span class="tag c">Berikutnya</span></td></tr>
    </tbody>
@@ -765,12 +853,28 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <thead><tr><th>ID</th><th>Kebutuhan</th><th>Prioritas</th></tr></thead>
    <tbody>
     <tr><td>F-01</td><td>Daftar aktivitas LAGA terbaru (50 terakhir, gulir untuk lebih lama), sinkron dalam waktu kurang dari 1 menit setelah aktivitas selesai, dan bisa ditarik untuk menyegarkan.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>F-02</td><td>Kartu aktivitas: jenis, tanggal, jarak, pace, durasi, gambar rute kecil, jumlah foto di galeri selama aktivitas, dan status posting per tujuan (Story, Post, Reel).</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>F-03</td><td>Ketuk kartu: detail aktivitas, foto selama aktivitas dengan tone akun, lalu Buat Story, Buat Post, atau Buat Reel.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>F-02</td><td>Kartu aktivitas: jenis, tanggal, jarak, pace, durasi, gambar rute kecil, jumlah foto di feed profil yang cocok, jadwal terbit, dan status posting per tujuan (Story, Post, Reel).</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>F-03</td><td>Ketuk kartu: detail aktivitas, foto yang cocok dari feed profil, tombol Unggah foto, lalu Buat Story, Buat Post, atau Buat Reel.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>F-04</td><td>Posting manual dari kartu memakai template dan aturan yang sama dengan posting otomatis, dengan pratinjau sebelum terbit.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>F-05</td><td>Status posting otomatis terlihat di kartu: menunggu jeda, terbit, gagal (dengan Coba lagi), dilewati (dengan alasan).</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>F-06</td><td>Aktivitas yang diubah atau dihapus di LAGA ikut berubah di feed; posting yang belum terbit dibatalkan.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>F-07</td><td>Feed dapat dipakai tanpa koneksi Instagram (hanya untuk membuat dan menyimpan gambar ke Foto).</td><td><span class="tag s">Sebaiknya</span></td></tr>
+   </tbody>
+  </table></div>
+
+  <h3>Feed profil dan unggah foto</h3>
+  <p>Tempat pribadi untuk foto-foto aktivitasmu, misalnya kiriman fotografer lari atau teman. Setiap foto yang diunggah diberi tone akun dan otomatis dikaitkan ke aktivitas yang cocok, lalu dipakai untuk posting terjadwal.</p>
+  <div class="tw scroll"><table class="stack">
+   <thead><tr><th>ID</th><th>Kebutuhan</th><th>Prioritas</th></tr></thead>
+   <tbody>
+    <tr><td>P-01</td><td>Feed profil pribadi, hanya terlihat oleh pemilik akun; dikelompokkan per aktivitas, dengan bagian Belum terkait untuk foto lain.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>P-02</td><td>Unggah satu atau banyak foto dari galeri, File, atau AirDrop; tombol Unggah foto juga ada di notifikasi jadwal dan kartu aktivitas.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>P-03</td><td>Tone akun diterapkan di iPhone saat unggah; versi bertone disimpan di Seirama Cloud (terenkripsi), aslinya tetap di iPhone.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>P-04</td><td>Pencocokan otomatis: foto dikaitkan ke aktivitas bila waktu ambilnya dalam rentang aktivitas (30 menit sebelum mulai sampai 30 menit setelah selesai), atau bila diunggah antara aktivitas selesai dan jadwal terbit.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>P-05</td><td>Pengguna bisa memindahkan foto ke aktivitas lain, memilih foto utama dengan bintang, dan mengatur urutan untuk carousel.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>P-06</td><td>Foto yang diunggah setelah posting terbit tetap tersimpan dan bisa dipakai untuk posting tambahan secara manual.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>P-07</td><td>Hapus foto atau seluruh feed kapan saja; foto terhapus dari server dalam 24 jam.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>P-08</td><td>Galeri iPhone tidak pernah dipindai otomatis; hanya foto yang dipilih pengguna yang diunggah.</td><td><span class="tag m">Wajib</span></td></tr>
    </tbody>
   </table></div>
 
@@ -781,7 +885,8 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <tbody>
     <tr><td>GET /oauth/authorize, POST /oauth/token</td><td>Login LAGA untuk Seirama (OAuth 2.0 dengan PKCE), izin activities:read saja; token penyegaran dan pencabutan.</td></tr>
     <tr><td>GET /v1/activities?since=&amp;limit=</td><td>Daftar aktivitas terbaru untuk feed: ID, jenis, waktu mulai dan selesai, jarak, durasi, pace, elevasi, kota, rekor pribadi.</td></tr>
-    <tr><td>GET /v1/activities/{id}</td><td>Detail satu aktivitas, termasuk rute (polyline) yang sudah melewati zona privasi LAGA.</td></tr>
+    <tr><td>GET /v1/activities/{id}</td><td>Detail satu aktivitas: nama, rute (polyline) yang sudah melewati zona privasi LAGA, pace rata-rata dan terbaik, kecepatan rata-rata dan maksimum, detak jantung rata-rata dan maksimum.</td></tr>
+    <tr><td>GET /v1/activities/{id}/streams?types=pace,speed,heartrate,elevation</td><td>Data deret waktu untuk template Grafik, sampel per 5 detik.</td></tr>
     <tr><td>POST /v1/webhooks</td><td>Seirama Cloud mendaftarkan URL penerima dan event yang diikuti.</td></tr>
     <tr><td>activity.completed, activity.updated, activity.deleted</td><td>Isi: event_id, user_id, activity_id, waktu. Tanda tangan HMAC di header; dikirim ulang bila gagal; Seirama mengambil detail lewat GET.</td></tr>
     <tr><td>Aktivitas dari Garmin</td><td>activity.completed dikirim saat sinkronisasi Garmin selesai, bukan saat lari berakhir.</td></tr>
@@ -795,6 +900,8 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>source_connections</td><td>Koneksi LAGA per pengguna: token terenkripsi, status, langganan webhook.</td></tr>
     <tr><td>activities</td><td>Salinan ringkas aktivitas untuk feed: sumber, ID eksternal, statistik, rute, waktu.</td></tr>
     <tr><td>social_connections</td><td>Koneksi Instagram: ID akun, jenis akun, metode login, token terenkripsi, kedaluwarsa, kemampuan.</td></tr>
+    <tr><td>profile_photos</td><td>Foto feed profil: pemilik, aktivitas terkait, waktu ambil, waktu unggah, foto utama, urutan, lokasi penyimpanan terenkripsi.</td></tr>
+    <tr><td>overlay_templates</td><td>Definisi template (JSON) per format dan versi, dipakai perender iPhone dan server.</td></tr>
     <tr><td>posting_rules</td><td>Aturan dan preferensi per tujuan (lihat Parameter aturan).</td></tr>
     <tr><td>publishing_jobs</td><td>Satu job per aktivitas per tujuan, dengan kunci unik (pengguna, aktivitas, tujuan) untuk mencegah posting ganda; status, URL media sementara, ID media Instagram, coba ulang, galat terakhir.</td></tr>
    </tbody>
@@ -836,8 +943,10 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>Keadaan</th><th>Perilaku aplikasi</th></tr></thead>
    <tbody>
-    <tr><td>iPhone mati atau tanpa sinyal saat lari selesai</td><td>Kabar aktivitas menunggu di antrean sampai 6 jam; setelah itu notifikasi: posting belum dibuat.</td></tr>
-    <tr><td>Tidak ada foto selama lari</td><td>Pakai kartu data dengan rute dan latar warna tone.</td></tr>
+    <tr><td>iPhone mati atau tanpa sinyal</td><td>Posting terjadwal tetap berjalan di server; foto yang belum terunggah tidak ikut.</td></tr>
+    <tr><td>Foto tanpa waktu ambil (misalnya kiriman WhatsApp)</td><td>Dicocokkan dengan waktu unggah; bila diunggah sebelum jadwal terbit, ikut dipakai.</td></tr>
+    <tr><td>Foto diunggah setelah terbit</td><td>Tetap masuk ke aktivitas di feed profil; tawarkan Posting tambahan secara manual.</td></tr>
+    <tr><td>Tidak ada foto sampai jadwal terbit</td><td>Terbit kartu data dengan rute dan latar warna tone.</td></tr>
     <tr><td>Token Instagram kedaluwarsa atau kuota habis</td><td>Konten disimpan sebagai draf di Foto, notifikasi dengan langkah perbaikan, terbit ulang dengan satu ketukan.</td></tr>
     <tr><td>Aktivitas dikirim dua kali atau dihapus di LAGA</td><td>ID aktivitas mencegah posting ganda; aktivitas yang dihapus membatalkan posting yang belum terbit.</td></tr>
     <tr><td>Referensi tidak cocok</td><td>Hitam putih, terlalu gelap, atau terlalu kecil: tampilkan peringatan singkat dan tetap izinkan menyimpan.</td></tr>
@@ -856,7 +965,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 
 <section class="band alt" id="ui">
  <div class="wrap">
-  <h2>Sembilan layar inti, dengan kaca hanya di atas foto</h2>
+  <h2>Sepuluh layar inti, dengan kaca hanya di atas foto</h2>
   <p class="lead">Foto memenuhi layar; kontrol mengambang sebagai kaca di lapisan atasnya. Geser deretan ini untuk melihat semua layar.</p>
   <div class="phones" id="phones">
 
@@ -874,7 +983,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
        <div class="pcard"><div class="ph" data-s="street" data-p="senja"></div><b>Kota Tua</b><span>Draf</span></div>
       </div>
      </div>
-     <div class="tabbar"><div class="tabs g"><span class="on"><svg><use href="#i-grid"/></svg>Proyek</span><span><svg><use href="#i-run"/></svg>Aktivitas</span><span><svg><use href="#i-tone"/></svg>Tone</span><span><svg><use href="#i-gear"/></svg>Atur</span></div><div class="fab g"><svg><use href="#i-plus"/></svg></div></div>
+     <div class="tabbar"><div class="tabs g"><span class="on"><svg><use href="#i-grid"/></svg>Proyek</span><span><svg><use href="#i-run"/></svg>Aktivitas</span><span><svg><use href="#i-user"/></svg>Profil</span><span><svg><use href="#i-tone"/></svg>Tone</span><span><svg><use href="#i-gear"/></svg>Atur</span></div><div class="fab g"><svg><use href="#i-plus"/></svg></div></div>
     </div></div>
     <figcaption><b>Beranda</b>Proyek terbaru di atas. Tab bar dan tombol + berupa kaca yang melayang di atas konten.</figcaption>
    </figure>
@@ -889,9 +998,28 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
       <div class="act"><div class="ah"><span>Lari sore</span><span>Kemarin, 17.20</span></div><div class="ab"><svg viewBox="0 0 58 36"><path d="M5 30 C 12 6, 22 26, 30 16 S 46 4, 53 14"/></svg><div class="st3"><div><b>5,10</b>km</div><div><b>6'02"</b>/km</div><div><b>30:48</b>durasi</div></div></div><div class="af"><span class="ok">Story terbit</span><span>2 foto</span></div></div>
       <div class="act"><div class="ah"><span>Long run</span><span>Sabtu, 05.40</span></div><div class="ab"><svg viewBox="0 0 58 36"><path d="M5 30 C 12 6, 22 26, 30 16 S 46 4, 53 14"/></svg><div class="st3"><div><b>15,3</b>km</div><div><b>5'48"</b>/km</div><div><b>1:28:44</b>durasi</div></div></div><div class="af"><span class="ok">Story terbit</span><span class="ok">Post terbit</span></div></div>
      </div>
-     <div class="tabbar"><div class="tabs g"><span><svg><use href="#i-grid"/></svg>Proyek</span><span class="on"><svg><use href="#i-run"/></svg>Aktivitas</span><span><svg><use href="#i-tone"/></svg>Tone</span><span><svg><use href="#i-gear"/></svg>Atur</span></div></div>
+     <div class="tabbar"><div class="tabs g"><span><svg><use href="#i-grid"/></svg>Proyek</span><span class="on"><svg><use href="#i-run"/></svg>Aktivitas</span><span><svg><use href="#i-user"/></svg>Profil</span><span><svg><use href="#i-tone"/></svg>Tone</span><span><svg><use href="#i-gear"/></svg>Atur</span></div></div>
     </div></div>
     <figcaption><b>Aktivitas dari LAGA</b>Lari terbaru dengan rute, data, jumlah foto selama lari, dan status posting per tujuan. Ketuk untuk membuat Story, Post, atau Reel.</figcaption>
+   </figure>
+
+   <figure>
+    <div class="phone"><div class="scr">
+     <div class="sb"><span>9:41</span><i></i></div>
+     <div class="pad">
+      <div class="lt">Profil</div>
+      <div class="ps">Pribadi, hanya kamu. 23 foto bertone Senja</div>
+      <div class="pgh"><b>Long run, 15.09 km</b><span>Sab 5 Des</span></div>
+      <div class="pfeed"><div class="star"><div class="ph" data-s="runner" data-p="senja"></div></div><div class="ph" data-s="beach" data-p="senja"></div><div class="ph" data-s="mount" data-p="senja"></div></div>
+      <div class="pgh"><b>Road cycling, 8.16 km</b><span>Kam 3 Des</span></div>
+      <div class="pfeed"><div class="star"><div class="ph" data-s="rider" data-p="senja"></div></div><div class="ph" data-s="street" data-p="senja"></div><div class="ph" data-s="cafe" data-p="senja"></div></div>
+      <div class="pgh"><b>Belum terkait</b><span>2 foto</span></div>
+      <div class="pfeed"><div class="ph" data-s="plant" data-p="senja"></div><div class="ph" data-s="person" data-p="senja"></div></div>
+     </div>
+     <div class="pupl g"><svg><use href="#i-plus"/></svg>Unggah foto</div>
+     <div class="tabbar"><div class="tabs g"><span><svg><use href="#i-grid"/></svg>Proyek</span><span><svg><use href="#i-run"/></svg>Aktivitas</span><span class="on"><svg><use href="#i-user"/></svg>Profil</span><span><svg><use href="#i-tone"/></svg>Tone</span><span><svg><use href="#i-gear"/></svg>Atur</span></div></div>
+    </div></div>
+    <figcaption><b>Feed profil</b>Foto yang kamu unggah, sudah bertone dan otomatis dikelompokkan per aktivitas. Bintang menandai foto utama untuk posting. Hanya kamu yang bisa melihatnya.</figcaption>
    </figure>
 
    <figure>
@@ -999,9 +1127,10 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
        <div><span>Syarat</span><em>3 km atau lebih</em></div>
        <div><span>Format</span><em>Story</em></div>
        <div><span>Bila 10 km atau lebih</span><em>+ Post carousel</em></div>
-       <div><span>Foto</span><em>Selama aktivitas</em></div>
+       <div><span>Foto</span><em>Dari feed profil</em></div>
        <div><span>Tone</span><em>Lombok sore</em></div>
-       <div><span>Saat terbit</span><em>Jeda 10 menit</em></div>
+       <div><span>Waktu terbit</span><em>1 jam setelah selesai</em></div>
+       <div><span>Template Story</span><em>Pil data</em></div>
        <div><span>Sembunyikan awal rute</span><span class="tg"></span></div>
       </div>
       <div class="glist"><div><span style="color:#d70015">Jeda semua otomatisasi</span><em></em></div></div>
@@ -1016,11 +1145,11 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
      <div class="ltime"><span>Minggu, 6 Desember</span><b>6:52</b></div>
      <div class="notif g">
       <div class="nh"><span>SEIRAMA</span><span>sekarang</span></div>
-      <div class="nthumb"><div class="ph" data-s="beach" data-p="senja"></div><div><b>Story lari 8,42 km siap</b><p>Terbit otomatis dalam 10 menit dengan tone Lombok sore.</p></div></div>
-      <div class="nact"><span>Lihat</span><span>Edit</span><span class="x">Batal</span></div>
+      <div class="nthumb"><div class="ph" data-s="beach" data-p="senja"></div><div><b>Story long run 15.09 km dijadwalkan 08.12</b><p>Unggah foto sebelum itu agar dipakai. Tanpa foto, kartu data bertone yang terbit.</p></div></div>
+      <div class="nact"><span>Unggah foto</span><span>Edit</span><span class="x">Batal</span></div>
      </div>
     </div></div>
-    <figcaption><b>Notifikasi jeda</b>Pratinjau di layar kunci dengan Lihat, Edit, dan Batal. Tanpa tindakan, Story terbit setelah 10 menit.</figcaption>
+    <figcaption><b>Notifikasi jadwal</b>Di layar kunci: jadwal terbit, Unggah foto, Edit, dan Batal. Tanpa tindakan, posting terbit sesuai jadwal.</figcaption>
    </figure>
 
 
@@ -1085,13 +1214,13 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="fig-row">
    <div class="stat"><b>&lt;100 ms</b><span>pratinjau setelah ganti preset</span></div>
    <div class="stat"><b>&lt;10 dtk</b><span>ekspor 20 foto ukuran penuh di iPhone 15 ke atas</span></div>
-   <div class="stat"><b>1 jam</b><span>batas foto tersimpan di server, hanya untuk diterbitkan ke Instagram</span></div>
-   <div class="stat"><b>&lt;5 mnt</b><span>dari lari selesai sampai siap terbit, bila iPhone daring</span></div>
+   <div class="stat"><b>0</b><span>foto galeri yang dibaca atau diunggah tanpa kamu pilih</span></div>
+   <div class="stat"><b>&lt;5 mnt</b><span>dari jadwal tiba sampai terbit di Instagram</span></div>
    <div class="stat"><b>iOS 26</b><span>versi minimum, untuk Liquid Glass bawaan</span></div>
   </div>
   <div class="cols">
    <div class="card"><h3>Kualitas</h3><ul class="clean"><li>Pemrosesan 16 bit dan Metal; tidak ada banding pada langit.</li><li>Ekspor foto satuan pada resolusi asli; carousel pada 1080 px lebar.</li><li>Hasil sama persis setiap kali preset yang sama diterapkan.</li></ul></div>
-   <div class="card"><h3>Privasi dan keamanan</h3><ul class="clean"><li>Tanpa posting otomatis, tidak ada akun yang wajib dibuat dan tidak ada foto yang meninggalkan iPhone.</li><li>Hanya gambar jadi yang diunggah, bukan galeri; dihapus setelah terbit atau paling lama 1 jam.</li><li>Token Instagram dan LAGA disimpan terenkripsi di server dan bisa dicabut dari Pengaturan.</li><li>Webhook diverifikasi tanda tangannya; rute disamarkan di sekitar rumah.</li><li>Data lokasi dihapus saat ekspor secara bawaan, bisa dinyalakan.</li><li>Analitik anonim dan bisa dimatikan.</li></ul></div>
+   <div class="card"><h3>Privasi dan keamanan</h3><ul class="clean"><li>Tanpa posting otomatis, tidak ada akun yang wajib dibuat dan tidak ada foto yang meninggalkan iPhone.</li><li>Hanya foto yang kamu unggah yang tersimpan di feed profil: terenkripsi, pribadi, dan bisa dihapus kapan saja. Media sementara untuk Instagram dihapus setelah terbit.</li><li>Token Instagram dan LAGA disimpan terenkripsi di server dan bisa dicabut dari Pengaturan.</li><li>Webhook diverifikasi tanda tangannya; rute disamarkan di sekitar rumah.</li><li>Data lokasi dihapus saat ekspor secara bawaan, bisa dinyalakan.</li><li>Analitik anonim dan bisa dimatikan.</li></ul></div>
    <div class="card"><h3>Aksesibilitas</h3><ul class="clean"><li>VoiceOver membaca nama preset dan urutan slide.</li><li>Teks dinamis sampai ukuran aksesibilitas terbesar.</li><li>Kurangi gerakan dan Kurangi transparansi dihormati.</li></ul></div>
   </div>
  </div>
@@ -1104,7 +1233,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <thead><tr><th>Fase</th><th>Isi</th><th>Selesai bila</th></tr></thead>
    <tbody>
     <tr><td>1. MVP</td><td>Impor, mesin tone dengan 6 preset, tone dari foto referensi, tinjau batch, carousel dengan pustaka tata letak per slide dan 6 album jadi, ekspor berurutan.</td><td>Kamu memakai Seirama untuk semua posting selama 4 minggu.</td></tr>
-    <tr><td>2. Terhubung</td><td>API aktivitas dan webhook di LAGA; Seirama Cloud; feed Aktivitas; koneksi Instagram; posting manual lalu otomatis, berurutan Feed, Story, Reel.</td><td>20 lari berturut-turut terposting otomatis tanpa salah foto dan tanpa posting ganda.</td></tr>
+    <tr><td>2. Terhubung</td><td>API aktivitas, deret waktu, dan webhook di LAGA; Seirama Cloud; feed Aktivitas dan feed profil; template overlay; koneksi Instagram; posting manual lalu terjadwal, berurutan Feed, Story, Reel.</td><td>20 lari berturut-turut terposting otomatis tanpa salah foto dan tanpa posting ganda.</td></tr>
     <tr><td>3. Personal dan terbit</td><td>Tone dari beberapa referensi, perencana feed, teks dan stiker di template, ekstensi berbagi, iPad, pemicu Apple Health dan Strava, App Review Meta, rilis App Store.</td><td>Rilis di App Store dengan model bisnis yang dipilih.</td></tr>
    </tbody>
   </table></div>
@@ -1120,8 +1249,8 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Tone referensi terbawa warna benda</td><td>Hasil berlebihan</td><td>Netralkan referensi dulu, batasi besar pergeseran, intensitas bawaan 80.</td></tr>
     <tr><td>Terlalu mirip SCRL</td><td>Sulit dibedakan</td><td>Tone sebagai inti produk; tata letak dan template dirancang sendiri.</td></tr>
     <tr><td>Akses API Instagram</td><td>Posting langsung tidak tersedia untuk akun pribadi</td><td>MVP memakai simpan lalu buka Instagram; fase 2 memandu beralih ke akun Kreator.</td></tr>
-    <tr><td>Foto pribadi ikut terposting</td><td>Sangat tinggi: tidak bisa ditarik setelah dilihat orang</td><td>Jeda 10 menit sebagai bawaan, hanya foto dalam rentang waktu aktivitas, tangkapan layar dan album tersembunyi diabaikan, wajah orang lain memaksa Tinjau dulu.</td></tr>
-    <tr><td>iOS tidak membangunkan aplikasi</td><td>Posting terlambat</td><td>Notifikasi diam tidak dijamin oleh iOS. Bila 15 menit tidak ada respons, kirim notifikasi biasa: ketuk untuk menyiapkan posting.</td></tr>
+    <tr><td>Foto yang salah ikut terposting</td><td>Tinggi: tidak bisa ditarik setelah dilihat orang</td><td>Galeri tidak pernah dibaca otomatis; hanya foto yang kamu unggah. Notifikasi jadwal dengan pratinjau dan Batal; hapus postingan dari Riwayat bila perlu.</td></tr>
+    <tr><td>Hak cipta foto fotografer</td><td>Keluhan atau penurunan postingan</td><td>Variabel {kredit} di keterangan; pengguna menegaskan punya izin saat mengunggah foto pihak lain.</td></tr>
     <tr><td>Posting ganda</td><td>Lari yang sama terbit dua kali</td><td>Kunci unik per aktivitas dan tujuan; event LAGA idempoten; bila kelak LAGA punya fitur berbagi sendiri, jangan aktifkan keduanya untuk akun yang sama.</td></tr>
     <tr><td>Lari diselesaikan di Garmin</td><td>Kabar datang terlambat</td><td>Event dikirim saat sinkronisasi; rentang waktu foto tetap memakai waktu lari sebenarnya.</td></tr>
     <tr><td>API LAGA belum tersedia</td><td>Pemicu otomatis belum bisa jalan</td><td>Bangun API aktivitas LAGA lebih dulu; sementara itu feed bisa diisi dari Apple Health bila LAGA mencatat latihan ke sana.</td></tr>
@@ -1155,32 +1284,38 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 
 <section class="band" id="keputusan">
  <div class="wrap">
-  <h2>Pertanyaan terbuka untuk kamu</h2>
+  <h2>Log keputusan: semua pertanyaan terbuka sudah dijawab</h2>
+  <p class="lead">Dikonfirmasi berarti sudah kamu pilih dalam diskusi. Asumsi berarti usulan yang dipakai karena belum dibahas; bisa diubah tanpa mengubah lingkup.</p>
   <div class="tw scroll"><table class="stack">
-   <thead><tr><th>Pertanyaan</th><th>Usulan kami</th><th>Alasan</th></tr></thead>
+   <thead><tr><th>Topik</th><th>Keputusan</th><th>Status</th></tr></thead>
    <tbody>
-    <tr><td>Platform awal</td><td>iPhone saja (SwiftUI, Core Image, Metal)</td><td>Gaya Apple dan Liquid Glass paling tepat di native iOS.</td></tr>
-    <tr><td>Alur integrasi</td><td>LAGA ke Seirama ke Instagram</td><td>Sesuai arahanmu: LAGA hanya sumber data; Seirama satu-satunya penerbit.</td></tr>
-    <tr><td>Koneksi LAGA</td><td>Login LAGA (OAuth) dengan izin baca aktivitas, plus webhook</td><td>Aman dan bisa dicabut; tidak perlu membagikan kata sandi LAGA ke Seirama.</td></tr>
-    <tr><td>Bila iPhone tidak merespons</td><td>Setelah 15 menit, kartu data bertone dibuat di server dan diposting</td><td>Lari tetap terposting; bisa diubah menjadi Lewati posting.</td></tr>
-    <tr><td>Mode terbit bawaan</td><td>Jeda 10 menit dengan tombol Batal</td><td>Seimbang antara otomatis dan aman dari salah foto; bisa diubah ke Langsung setelah kamu percaya hasilnya.</td></tr>
-    <tr><td>Akun Instagram</td><td>Beralih ke akun Bisnis dan hubungkan ke Halaman Facebook</td><td>Syarat paling aman agar Story bisa terbit otomatis; Feed dan Reel cukup akun Kreator.</td></tr>
-    <tr><td>Format untuk lari</td><td>Story setiap lari 3 km atau lebih; Post carousel bila 10 km atau lebih</td><td>Story untuk rutinitas, feed untuk momen penting, agar feed tetap seirama.</td></tr>
-    <tr><td>Cara posting manual</td><td>Fase 1 simpan lalu buka Instagram; fase 2 langsung lewat API</td><td>Fase 1 tidak butuh server; koneksi API dibangun bersama posting otomatis.</td></tr>
-    <tr><td>Preset bawaan</td><td>6 preset di atas</td><td>Cukup beragam tanpa membuat bingung; kirim contoh feed favoritmu untuk disesuaikan.</td></tr>
-    <tr><td>Tone dari foto referensi</td><td>Masuk versi 1, satu referensi per tone</td><td>Ini cara utama kamu menentukan tone; gabungan beberapa referensi di versi 2.</td></tr>
-    <tr><td>Berbagi tone</td><td>Pribadi di versi 1</td><td>Berbagi tone sebagai file atau tautan bisa jadi fitur komunitas di versi 2.</td></tr>
-    <tr><td>Jumlah template</td><td>20 tata letak per slide dan 6 album jadi</td><td>Cukup untuk 1 sampai 4 foto per slide; SCRL punya ratusan, tetapi kita bersaing di tone, bukan jumlah.</td></tr>
-    <tr><td>Dukungan RAW</td><td>Ya, ProRAW dan DNG</td><td>Ruang koreksi jauh lebih besar untuk foto dengan cahaya sulit.</td></tr>
-    <tr><td>Model bisnis</td><td>Pribadi dulu; nanti gratis dengan 2 preset, langganan untuk semua</td><td>Diputuskan sebelum fase 3.</td></tr>
-    <tr><td>Nama aplikasi</td><td>Seirama</td><td>Nama kerja dari kata yang kamu pakai; cek ketersediaan di App Store.</td></tr>
-    <tr><td>Repositori</td><td>Aplikasi iOS di proyek terpisah; Seirama Cloud di repositori ini</td><td>Repositori ini sudah berisi layanan Node dengan CI; cocok dikembangkan menjadi penerima webhook dan penerbit Instagram.</td></tr>
+    <tr><td>Platform</td><td>iPhone dulu (SwiftUI, Core Image, Metal); Android setelah fase 3</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Gaya desain</td><td>Mengikuti aplikasi Apple dengan Liquid Glass; tidak terlihat seperti aplikasi AI</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Tone</td><td>6 preset bawaan dan tone dari foto referensi yang disimpan sebagai template</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Carousel</td><td>Template tata letak per slide (1 sampai 4 foto, lintas sambungan) dan album jadi, dipotong otomatis sesuai aturan Instagram</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Alur integrasi</td><td>LAGA ke Seirama ke Instagram; LAGA hanya sumber data, Seirama satu-satunya penerbit</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Akun Instagram</td><td>Akun Bisnis yang terhubung ke Halaman Facebook, agar Feed, Reel, dan Story bisa terbit otomatis</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Waktu terbit</td><td>Parameter per pengguna: langsung, 10 menit, 1 jam, waktu lain sampai 24 jam, atau konfirmasi dulu; bawaan 1 jam</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Sumber foto</td><td>Hanya unggahan sendiri ke feed profil; galeri tidak dipindai otomatis</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Feed profil</td><td>Pribadi, hanya pemilik akun</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Tanpa foto sampai jadwal</td><td>Terbit kartu data bertone</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Foto dengan orang lain</td><td>Boleh langsung terbit mengikuti waktu terbit biasa</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Overlay data</td><td>Gaya seperti contoh LAGA (Pil data, Grafik, Polaroid) dan Panel kaca; label bahasa Inggris</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Template bawaan</td><td>Story: Pil data; Post: Grafik; Reel: Panel kaca</td><td><span class="tag s">Asumsi</span></td></tr>
+    <tr><td>Detak jantung</td><td>Tampil di template Grafik; bisa dimatikan per aturan</td><td><span class="tag s">Asumsi</span></td></tr>
+    <tr><td>Format per aktivitas</td><td>Story untuk setiap lari 3 km atau lebih; Post bila 10 km atau lebih</td><td><span class="tag s">Asumsi</span></td></tr>
+    <tr><td>Kontrak API LAGA</td><td>OAuth dengan izin baca aktivitas, daftar dan detail aktivitas, deret waktu, webhook</td><td><span class="tag s">Asumsi</span></td></tr>
+    <tr><td>Jumlah template</td><td>20 tata letak per slide, 6 album jadi, 4 template overlay</td><td><span class="tag s">Asumsi</span></td></tr>
+    <tr><td>Berbagi tone</td><td>Pribadi di versi pertama</td><td><span class="tag s">Asumsi</span></td></tr>
+    <tr><td>Model bisnis</td><td>Pemakaian pribadi dulu; diputuskan sebelum rilis App Store</td><td><span class="tag s">Asumsi</span></td></tr>
+    <tr><td>Repositori</td><td>Aplikasi iOS di proyek terpisah; Seirama Cloud dikembangkan dari layanan Node di repositori ini</td><td><span class="tag s">Asumsi</span></td></tr>
+    <tr><td>Nama aplikasi</td><td>Seirama, nama kerja; cek ketersediaan di App Store</td><td><span class="tag s">Asumsi</span></td></tr>
    </tbody>
   </table></div>
  </div>
 </section>
 
-<footer class="band" style="padding-block:28px"><div class="wrap">Seirama, dokumen kebutuhan bisnis draf 0.4. Foto dan feed di halaman ini adalah ilustrasi.</div></footer>
+<footer class="band" style="padding-block:28px"><div class="wrap">Seirama, dokumen kebutuhan bisnis versi 1.0 (final). Foto dan feed di halaman ini adalah ilustrasi.</div></footer>
 
 <script>
 {
@@ -1232,29 +1367,61 @@ document.getElementById('phPrev').addEventListener('click',()=>stepPh(-1));
 document.getElementById('phNext').addEventListener('click',()=>stepPh(1));
 
 /* autopost preview */
-const ACT={jenis:'Lari pagi',jarak:'8,42 km',pace:"5'31\" /km",durasi:'46:29',elevasi:'38 m',kota:'Jakarta',tanggal:'Minggu, 6 Des'};
+const AC={
+ Lari:{sc:'runner',jenis:'Long run',kota:'Jakarta',tanggal:'Sat, 5 Dec 2026',ds:'05.12.2026',dist:'15.09',time:'1:41:11',ax:['0:00:00','0:50:35','1:41:11'],pv:'6:42',pu:'/km',pl:'Pace',best:'5:18',bl:'Best',elev:'40 m',hr:148,hx:171},
+ Sepeda:{sc:'rider',jenis:'Road cycling',kota:'Jakarta',tanggal:'Sat, 5 Dec 2026',ds:'05.12.2026',dist:'8.16',time:'39:09',ax:['0:00','19:34','39:09'],pv:'12.5',pu:'km/h',pl:'Speed',best:'27.8',bl:'Maximum',elev:'12 m',hr:132,hx:158}};
+const ACTS=[{k:'Lari'},{k:'Sepeda'}];
 const FM=[{k:'Story'},{k:'Post'},{k:'Reel'}];
-const DT=[{k:'Jarak',l:'Jarak',v:ACT.jarak},{k:'Pace',l:'Pace /km',v:"5'31\""},{k:'Durasi',l:'Durasi',v:ACT.durasi},{k:'Elevasi',l:'Elevasi',v:ACT.elevasi},{k:'Rute'}];
-const MD=[{k:'Tinjau dulu',t:'Draf disiapkan setelah lari selesai. Tidak ada yang terbit sebelum kamu mengetuk Posting.'},{k:'Jeda 10 menit',t:'Notifikasi pratinjau muncul. Tanpa tindakan, terbit 10 menit setelah lari selesai.'},{k:'Langsung',t:'Terbit begitu konten siap, biasanya kurang dari 5 menit setelah lari selesai.'}];
-let fm=FM[0],md=MD[1];const dOn=new Set(['Jarak','Pace','Durasi','Rute']);
-const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TP=[{k:'Pil data'},{k:'Grafik'},{k:'Polaroid'},{k:'Panel kaca'}];
+const DT=[{k:'Jarak'},{k:'Waktu'},{k:'Pace',l:'Pace atau kecepatan'},{k:'Elevasi'},{k:'Detak jantung'},{k:'Rute'}];
+const PHS=[{k:'Ada foto'},{k:'Belum ada'}];
+const MD=[{k:'Langsung',t:'Terbit begitu konten siap, biasanya kurang dari 5 menit setelah aktivitas selesai. Foto yang sudah ada di feed profil langsung dipakai.'},
+ {k:'10 menit',t:'Terbit 10 menit setelah selesai. Unggah foto ke feed profil sebelum itu agar ikut dipakai.'},
+ {k:'1 jam',t:'Bawaan. Terbit 1 jam setelah selesai, cukup waktu untuk menerima foto dari fotografer atau teman. Tanpa foto sampai jadwal, yang terbit kartu data bertone.'},
+ {k:'Konfirmasi dulu',t:'Draf disiapkan dan notifikasi dikirim. Tidak ada yang terbit sebelum kamu mengetuk Posting.'}];
+const SPEC={Story:'Story <b>1080 × 1920 px</b> JPEG, overlay digambar langsung ke foto oleh Seirama Cloud.',
+ Post:'Post <b>1080 × 1350 px</b> (4:5). Bila ada beberapa foto, jadi carousel: slide pertama dengan overlay, sisanya foto bertone, maksimal 10 slide lewat API.',
+ Reel:'Reel <b>1080 × 1920 px</b> MP4, slideshow foto dari feed profil selama 12 detik dengan overlay tetap, tanpa musik pustaka Instagram.'};
+const TC={senja:['#6e4129','#c98a5e'],pagi:['#9a7c62','#e3c6a8'],teduh:['#4f5b42','#9cab84'],pesisir:['#2a5464','#62a7bd'],arsip:['#6e5440','#c4a07e'],malam:['#1d1d1f','#4a4a4c']};
+let act='Lari',fm=FM[0],md=MD[2],ph=PHS[0];const tplBy={Story:'Pil data',Post:'Grafik',Reel:'Panel kaca'};
+const dOn=new Set(['Jarak','Waktu','Pace','Elevasi','Detak jantung','Rute']);
 const ROUTE='<svg class="route" viewBox="0 0 100 40" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M8 34 C 18 6, 30 30, 44 18 S 66 2, 74 14 S 90 34, 94 20"/><circle cx="8" cy="34" r="2.4" fill="#fff"/></svg>';
-const phT=(sc)=>{const p=byK[curP];return `<div class="ph"><svg><use href="#${sc}"/></svg><i style="background:${p.t};opacity:${p.o}"></i></div>`.replace('<svg>',`<svg style="filter:${p.f}">`)};
-const statsHTML=()=>{const it=DT.filter(d=>d.v&&dOn.has(d.k));return it.length?`<div class="ovs">${it.map(d=>`<div><b>${esc(d.v)}</b><span>${d.l}</span></div>`).join('')}</div>`:''};
-const head=`<div class="ovt">${esc(ACT.jenis)}<span>${esc(ACT.tanggal)}, ${esc(ACT.kota)}</span></div>`;
-const renderFmt=()=>{const box=$('fmtBox'),rt2=dOn.has('Rute')?ROUTE:'';const p=byK[curP];
- if(fm.k==='Story'){box.innerHTML=`<div class="story">${phT('beach')}${head}${rt2}${statsHTML()}</div>`;$('fmtSpec').innerHTML='Story <b>1080 × 1920 px</b> JPEG, data dan rute digambar langsung ke foto.'}
- else if(fm.k==='Post'){const card=`<div class="pslide"><div class="ph" style="background:${p.k==='malam'?'#2b2b2b':'#c98a5e'}"></div><div class="card2" style="background:linear-gradient(160deg,rgba(0,0,0,.05),rgba(0,0,0,.35))"><span>${esc(ACT.jenis)}</span>${dOn.has('Rute')?ROUTE:''}<b>${esc(ACT.jarak)}</b></div></div>`;
-  box.innerHTML=`<div class="pslide">${phT('beach')}</div><div class="pslide">${phT('mount')}</div>${card}`;$('fmtSpec').innerHTML='Post carousel <b>3 slide 1080 × 1350 px</b>: dua foto selama lari dan satu kartu data. Lewat API maksimal 10 slide.'}
- else{box.innerHTML=`<div class="story">${phT('pano')}<div class="bars"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>${head}<div class="play gd">▶</div>${statsHTML()}</div>`;$('fmtSpec').innerHTML='Reel <b>1080 × 1920 px</b> MP4, slideshow 5 foto selama 12 detik, tanpa musik pustaka Instagram.'}
-};
-const chipInit=(el,arr,isOn,click)=>{el.innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${isOn(x)}">${x.k}</button>`).join('');el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;click(arr[+b.dataset.i]);el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',isOn(arr[+x.dataset.i])));renderFmt();$('modeTxt').textContent=md.t})};
-chipInit($('fmtSeg'),FM,x=>x===fm,x=>fm=x);
-chipInit($('dataSeg'),DT,x=>dOn.has(x.k),x=>{dOn.has(x.k)?dOn.delete(x.k):dOn.add(x.k)});
-chipInit($('modeSeg'),MD,x=>x===md,x=>md=x);
-$('modeTxt').textContent=md.t;
-const capT=$('capT');const renderCap=()=>{$('capP').textContent=capT.value.replace(/\{(\w+)\}/g,(m,k)=>k in ACT?ACT[k]:m)};
-capT.addEventListener('input',renderCap);renderCap();renderFmt();
+const phT=sc=>{const p=byK[curP];return `<div class="ph"><svg style="filter:${p.f}"><use href="#${sc}"/></svg><i style="background:${p.t};opacity:${p.o}"></i></div>`};
+const bgL=(a,rt)=>{if(ph===PHS[0])return phT(a.sc);const c=TC[curP];return `<div class="ph" style="background:linear-gradient(165deg,${c[1]},${c[0]})">${rt&&dOn.has('Rute')?ROUTE.replace('class="route"','class="route big"'):''}</div>`};
+const ser=(n,s,amp,tr)=>Array.from({length:n},(_,i)=>{const x=i/(n-1);return tr*x+amp*(Math.sin(x*9+s)*.5+Math.sin(x*23+s*2)*.3+Math.sin(x*57+s*3)*.2)});
+const SP={Lari:[ser(90,1,1,.3),ser(90,4,.45,1.8)],Sepeda:[ser(90,2,1.4,0),ser(90,5,.5,1.2)]};
+const spark=v=>{const lo=Math.min(...v),hi=Math.max(...v),Y=x=>(27-(x-lo)/(hi-lo)*24).toFixed(1),m=v.reduce((t,x)=>t+x,0)/v.length;return `<svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="100" y1="${Y(m)}" y2="${Y(m)}"/><path d="${v.map((x,i)=>(i?'L':'M')+(i/(v.length-1)*100).toFixed(1)+' '+Y(x)).join('')}"/></svg>`};
+const on=k=>dOn.has(k);
+const ovPil=a=>{const r=[on('Waktu')&&['TIME',a.time],on('Pace')&&[a.pl.toUpperCase(),a.pv+' '+a.pu],on('Elevasi')&&['ELEV',a.elev],on('Detak jantung')&&['AVG HR',a.hr+' bpm']].filter(Boolean);
+ const big=on('Jarak')?`${a.dist}<small>km</small>`:a.time;
+ return `<div class="pd-logo lg">LΛGΛ</div><div class="pd"><span class="t">${a.jenis}</span><span class="big">${big}</span>${r.length?`<div class="row">${r.map(([l,x])=>`<span><em>${l}</em>${x}</span>`).join('')}</div>`:''}</div>`};
+const ovGr=(a,k)=>{const blk=(t,kv,sv)=>`<div><h5>${t}</h5><div class="kv">${kv.map(([l,x])=>`<span>${l}<b>${x}</b></span>`).join('')}</div>${sv}<div class="ax">${a.ax.map(x=>`<span>${x}</span>`).join('')}</div></div>`;
+ const sum=[on('Jarak')&&a.dist+' km',on('Waktu')&&a.time,on('Elevasi')&&a.elev].filter(Boolean).join(' · ');
+ let h=sum?`<p class="gr-sum">${a.jenis}<span>${sum}</span></p>`:'';
+ if(on('Pace'))h+=blk(a.pl,[['Average',a.pv+' '+a.pu],[a.bl,a.best+' '+a.pu]],spark(SP[k][0]));
+ if(on('Detak jantung'))h+=blk('Heart rate',[['Average',a.hr+' bpm'],['Maximum',a.hx+' bpm']],spark(SP[k][1]));
+ return `<div class="scrimL"></div><div class="gr-logo lg">LΛGΛ</div><div class="gr">${h}</div>`};
+const ovPo=a=>{const c=TC[curP],st=[on('Jarak')&&a.dist+' km',on('Waktu')&&a.time,on('Pace')&&a.pv+' '+a.pu,on('Elevasi')&&'elev '+a.elev,on('Detak jantung')&&'HR '+a.hr].filter(Boolean);
+ return `<div class="po-bg" style="background:radial-gradient(120% 90% at 30% 20%,${c[1]},${c[0]})"></div><div class="po"><i class="tape"></i><div class="pic">${bgL(a,true)}</div><div class="hw">${a.jenis}, ${a.kota}</div>${st.length?`<div class="mono">${st.map(x=>`<span>${x}</span>`).join('')}</div>`:''}<div class="ft"><span>${a.ds}</span><b class="lg">LΛGΛ</b></div></div>`};
+const ovGl=a=>{const it=[on('Jarak')&&[a.dist+' km','Distance'],on('Pace')&&[a.pv,a.pl+' '+a.pu],on('Waktu')&&[a.time,'Time'],on('Elevasi')&&[a.elev,'Elevation'],on('Detak jantung')&&[a.hr,'Avg HR']].filter(Boolean);
+ return `<div class="ovt">${a.jenis}<span>${a.tanggal}, ${a.kota}</span></div>${on('Rute')?ROUTE:''}${it.length?`<div class="ovs" style="grid-template-columns:repeat(${Math.min(3,it.length)},minmax(0,1fr))">${it.map(([x,l])=>`<div><b>${x}</b><span>${l}</span></div>`).join('')}</div>`:''}`};
+const OV={'Pil data':ovPil,'Grafik':ovGr,'Polaroid':ovPo,'Panel kaca':ovGl};
+const renderFmt=()=>{const a=AC[act],t=tplBy[fm.k];
+ const base=t==='Polaroid'?'':bgL(a,t!=='Panel kaca');
+ const reel=fm.k==='Reel'?'<div class="bars"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div><div class="play gd">▶</div>':'';
+ $('fmtBox').innerHTML=`<div class="fr ${fm.k==='Post'?'p45':'s9'}">${base}${OV[t](a,act)}${reel}</div>`;
+ $('fmtSpec').innerHTML=SPEC[fm.k]+` Template <b>${t}</b>${ph===PHS[0]?'':'; belum ada foto, jadi yang terbit kartu data bertone'}.`;
+ $('tplLbl').textContent='Template overlay untuk '+fm.k};
+const capT=$('capT');const renderCap=()=>{const a=AC[act],V={jenis:a.jenis,jarak:a.dist+' km',pace:a.pv+' '+a.pu,durasi:a.time,elevasi:a.elev,kota:a.kota,tanggal:a.tanggal,kredit:'@namafotografer'};$('capP').textContent=capT.value.replace(/\{(\w+)\}/g,(m,k)=>k in V?V[k]:m)};
+const G=[];const chips=(id,arr,isOn,click)=>{const el=$(id);el.innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}">${x.l||x.k}</button>`).join('');G.push([el,arr,isOn]);el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;click(arr[+b.dataset.i]);sync()})};
+const sync=()=>{G.forEach(([el,arr,isOn])=>el.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',isOn(arr[+b.dataset.i]))));$('modeTxt').textContent=md.t;renderFmt();renderCap()};
+chips('actSeg',ACTS,x=>x.k===act,x=>act=x.k);
+chips('fmtSeg',FM,x=>x===fm,x=>fm=x);
+chips('tplOv',TP,x=>x.k===tplBy[fm.k],x=>tplBy[fm.k]=x.k);
+chips('dataSeg',DT,x=>dOn.has(x.k),x=>{dOn.has(x.k)?dOn.delete(x.k):dOn.add(x.k)});
+chips('photoSeg',PHS,x=>x===ph,x=>ph=x);
+chips('modeSeg',MD,x=>x===md,x=>md=x);
+capT.addEventListener('input',renderCap);sync();
 
 /* carousel lab */
 const RT=[{k:'1:1',w:1080,h:1080},{k:'4:5',w:1080,h:1350},{k:'3:4',w:1080,h:1440}];
