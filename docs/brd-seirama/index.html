@@ -357,15 +357,15 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <div>
     <h1>Seirama: satu tone untuk semua fotomu, siap jadi carousel Instagram</h1>
     <p class="lead" style="margin-top:14px">Aplikasi iPhone yang menyamakan warna foto dari berbagai kondisi cahaya ke satu tone, baik preset bawaan maupun tone yang kamu ambil dari foto contoh, lalu menyusunnya menjadi carousel yang otomatis dipotong sesuai aturan Instagram. Setiap kali kamu selesai lari di LAGA, Seirama bisa langsung memposting Story, Post, atau Reel dengan tone-mu.</p>
-    <p class="meta">Dokumen kebutuhan bisnis, draf 0.3 untuk ditinjau, 6 Desember 2026. Nama Seirama adalah nama kerja. Baru di draf ini: posting otomatis ke Instagram (Story, Post, Reel) yang dipicu aktivitas selesai di LAGA. Draf 0.2 menambahkan tone dari foto referensi dan tata letak carousel per slide.</p>
+    <p class="meta">Dokumen kebutuhan bisnis, draf 0.4 untuk ditinjau, 6 Desember 2026. Nama Seirama adalah nama kerja. Baru di draf ini: diselaraskan dengan spesifikasi teknis LAGA v1.0, sehingga LAGA menjadi satu-satunya penerbit ke Instagram dan Seirama menyiapkan foto bertone di iPhone. Draf 0.3 menambahkan posting otomatis; draf 0.2 menambahkan tone dari foto dan tata letak per slide.</p>
    </div>
    <aside class="ask glass">
     <b>Yang perlu kamu putuskan</b>
     <ol>
      <li>iPhone dulu, atau langsung Android juga</li>
-     <li>LAGA: tautan aplikasinya, dan apakah punya API atau webhook</li>
+     <li>Setuju LAGA menjadi satu-satunya penerbit ke Instagram, dan Seirama hanya menyiapkan foto bertone</li>
      <li>Posting otomatis langsung terbit, atau ada jeda 10 menit untuk membatalkan</li>
-     <li>Akunmu siap beralih ke akun Kreator (syarat Instagram API)</li>
+     <li>Akunmu siap beralih ke akun Bisnis (paling aman untuk Story otomatis)</li>
     </ol>
     <a href="#keputusan" style="font-size:15px">Semua pertanyaan terbuka</a>
    </aside>
@@ -630,7 +630,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section class="band alt" id="otomatis">
  <div class="wrap">
   <h2>Posting otomatis: selesai lari di LAGA, Story atau Post langsung terbit dengan tone-mu</h2>
-  <p class="lead">LAGA memberi tahu Seirama bahwa aktivitas selesai. Seirama mengambil foto yang kamu potret selama aktivitas, memberi tone akun, menambahkan data lari, lalu memposting ke Instagram lewat Instagram API sesuai aturan yang kamu tentukan.</p>
+  <p class="lead">Seirama mengambil foto yang kamu potret selama aktivitas dan memberi tone akun. LAGA menambahkan data lari dan menerbitkannya ke Instagram lewat jalur publikasi yang sudah dirancang di spesifikasi teknis LAGA. Pembagian tugasnya dijelaskan di bagian Penyelarasan dengan LAGA di bawah.</p>
   <div class="lab">
    <div>
     <div class="fmtbox" id="fmtBox" aria-live="polite"></div>
@@ -655,22 +655,22 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <h3>Alur 3: dari lari selesai sampai terbit di Instagram</h3>
   <div class="flow">
    <div class="st"><b>Lari selesai</b><p>Kamu menekan Selesai di LAGA. LAGA mengirim kabar aktivitas selesai beserta datanya.</p></div>
-   <div class="st auto"><b>Cek aturan</b><p>Seirama Cloud menerima kabar itu, mencocokkan dengan aturanmu (jenis, jarak, jam tenang, kuota).</p></div>
-   <div class="st auto"><b>Bangunkan iPhone</b><p>Notifikasi diam membangunkan Seirama di iPhone untuk menyiapkan konten.</p></div>
+   <div class="st auto"><b>Cek aturan</b><p>Backend LAGA (opsi A) atau Seirama Cloud (opsi B) mencocokkan dengan aturanmu (jenis, jarak, jam tenang, kuota).</p></div>
+   <div class="st auto"><b>Bangunkan iPhone</b><p>LAGA meminta Seirama di iPhone menyiapkan foto; bila ponsel terkunci, lewat notifikasi.</p></div>
    <div class="st auto"><b>Susun konten</b><p>Foto selama aktivitas dipilih, diberi tone akun, dan disusun dengan data lari sesuai template.</p></div>
    <div class="st"><b>Jeda atau tinjau</b><p>Notifikasi berisi pratinjau dengan tombol Batal dan Edit. Dilewati bila mode Langsung.</p></div>
    <div class="st auto"><b>Terbit</b><p>Gambar diunggah sementara, lalu diterbitkan lewat Instagram API dan langsung dihapus dari server.</p></div>
    <div class="st"><b>Konfirmasi</b><p>Notifikasi Sudah terbit dengan tautan ke postingan; tercatat di Riwayat.</p></div>
   </div>
 
-  <h3>Komponen yang terlibat</h3>
+  <h3>Komponen bila Seirama menerbitkan sendiri (opsi B)</h3>
   <div class="arch">
    <div><b>LAGA</b>Sumber aktivitas. Mengirim webhook saat aktivitas selesai, atau Seirama mengambil datanya lewat API.</div>
    <div><b>Seirama Cloud</b>Server kecil: penerima webhook, mesin aturan, antrean, penyimpanan token Instagram, penyimpanan sementara media.</div>
    <div><b>Seirama di iPhone</b>Memilih foto dari galeri, memberi tone, menyusun Story, Post, atau Reel. Galeri tidak pernah diunggah utuh.</div>
    <div><b>Instagram API</b>Menerbitkan Story, foto, carousel, dan Reel ke akun Kreator atau Bisnis milikmu.</div>
   </div>
-  <p class="small" style="margin-top:10px">Server dibutuhkan karena Instagram API hanya menerima media dari URL publik, dan karena webhook LAGA harus diterima walau aplikasi tertutup. Layanan Node di repositori ini bisa menjadi titik awal Seirama Cloud.</p>
+  <p class="small" style="margin-top:10px">Server dibutuhkan karena Instagram API hanya menerima media dari URL publik, dan karena webhook LAGA harus diterima walau aplikasi tertutup. Layanan Node di repositori ini bisa menjadi titik awal Seirama Cloud. Pada opsi A yang diusulkan, semua peran server ini dijalankan backend LAGA.</p>
 
   <h3>Parameter aturan</h3>
   <div class="tw scroll"><table class="stack">
@@ -692,7 +692,8 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>Batasan</th><th>Dampak pada Seirama</th></tr></thead>
    <tbody>
-    <tr><td>Hanya akun Kreator atau Bisnis</td><td>Saat menghubungkan, pandu beralih ke akun Kreator (gratis, bisa dikembalikan).</td></tr>
+    <tr><td>Hanya akun Kreator atau Bisnis</td><td>Pandu beralih ke akun Bisnis (gratis, bisa dikembalikan). Feed dan Reel bisa dengan Kreator, tetapi Story lewat API hanya pasti didukung untuk akun Bisnis.</td></tr>
+    <tr><td>Story lewat API</td><td>Sumber berbeda soal akun Kreator; spesifikasi LAGA mengasumsikan akun Bisnis lewat Facebook Login for Business dengan Halaman Facebook terhubung. Bila tidak memenuhi syarat, pakai berbagi native ke penyusun Story Instagram, yang tetap butuh satu ketukan terakhir darimu. Story lewat API juga tanpa keterangan dan tanpa stiker.</td></tr>
     <tr><td>Instagram Login dengan izin instagram_business_basic dan instagram_business_content_publish</td><td>Untuk pemakaian pribadi cukup mode pengembangan dengan akunmu sebagai penguji. Rilis publik butuh App Review dari Meta.</td></tr>
     <tr><td>Media harus di URL publik</td><td>Seirama Cloud menyimpan sementara dengan URL bertanda tangan yang kedaluwarsa dalam 1 jam, lalu menghapusnya setelah terbit.</td></tr>
     <tr><td>Kuota posting per 24 jam (dokumen Meta menyebut 50 dan juga 100)</td><td>Baca content_publishing_limit sebelum terbit; antre bila penuh. Story dan Reel ikut dihitung.</td></tr>
@@ -709,7 +710,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>ID</th><th>Kebutuhan</th><th>Prioritas</th></tr></thead>
    <tbody>
-    <tr><td>A-01</td><td>Hubungkan akun Instagram Kreator atau Bisnis lewat Instagram Login; tampilkan nama akun dan status koneksi.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>A-01</td><td>Hubungkan akun Instagram Kreator atau Bisnis; tampilkan nama akun dan status koneksi. Pada opsi A, koneksi dikelola LAGA dan Seirama hanya menampilkan statusnya.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-02</td><td>Hubungkan LAGA dengan cara yang disediakan LAGA (login, kunci API, atau webhook) dan sediakan tombol Uji koneksi.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-03</td><td>Terima kabar aktivitas selesai dalam waktu kurang dari 1 menit; webhook diverifikasi tanda tangannya dan satu aktivitas hanya diproses sekali.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-04</td><td>Pembuat aturan dengan semua parameter di tabel atas; boleh beberapa aturan sekaligus.</td><td><span class="tag m">Wajib</span></td></tr>
@@ -737,6 +738,53 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Rute (polyline)</td><td>Gambar rute dan pencocokan lokasi foto</td><td>Sebaiknya</td></tr>
     <tr><td>Elevasi, detak jantung, rekor pribadi, kota</td><td>Data tambahan dan syarat aturan</td><td>Tidak</td></tr>
     <tr><td>Kabar aktivitas dihapus atau diubah</td><td>Membatalkan posting yang belum terbit</td><td>Sebaiknya</td></tr>
+   </tbody>
+  </table></div>
+   <h3 id="laga">Penyelarasan dengan spesifikasi teknis LAGA v1.0</h3>
+  <p>Spesifikasi LAGA sudah merancang hampir seluruh jalur publikasi: Instagram OAuth di backend, token terenkripsi, layanan kemampuan akun, antrean dan worker, pembuat gambar dan video recap, riwayat, dan feature flag. Yang belum ada adalah foto dari galeri pengguna dengan tone yang seirama. Spesifikasi LAGA bahkan sudah menyebut "Running photo with statistics overlay" dan "Optional user-provided running photos". Di situlah Seirama masuk.</p>
+  <div class="tw scroll"><table class="stack">
+   <thead><tr><th>Opsi</th><th>Cara kerja</th><th>Kelebihan</th><th>Kekurangan</th></tr></thead>
+   <tbody>
+    <tr><td>A. LAGA menerbitkan, Seirama menyiapkan foto (usulan)</td><td>Saat lari selesai, LAGA di iPhone meminta Seirama menyiapkan foto lewat App Intent atau URL dengan callback. Seirama memilih foto selama lari, memberi tone, dan mengembalikannya lewat App Group. LAGA menyusun data dan branding, lalu backend LAGA menerbitkan.</td><td>Satu aplikasi Meta, satu App Review, token di satu tempat. Seirama tetap tanpa server dan foto tidak keluar dari iPhone kecuali gambar jadi.</td><td>Hanya iPhone; kedua aplikasi harus terpasang. Pengguna Android tetap mendapat recap standar LAGA.</td></tr>
+    <tr><td>B. Seirama menerbitkan sendiri (draf 0.3)</td><td>LAGA mengirim webhook RUNNING_ACTIVITY_COMPLETED ke Seirama Cloud, yang menerbitkan sendiri.</td><td>Seirama berdiri sendiri, bisa dipakai dengan aplikasi lari lain.</td><td>Integrasi Instagram dibangun dua kali, dua App Review, perlu server Seirama, risiko posting ganda.</td></tr>
+    <tr><td>C. Mesin tone Seirama masuk ke LAGA</td><td>Pustaka tone Seirama dipakai langsung di pembuat recap LAGA di iOS.</td><td>Paling mulus bagi pengguna LAGA.</td><td>Seirama kehilangan identitas sebagai aplikasi foto; Android butuh port mesin tone.</td></tr>
+   </tbody>
+  </table></div>
+
+  <h3>Pembagian tugas pada opsi A</h3>
+  <div class="arch">
+   <div><b>LAGA di iPhone</b>Mencatat lari, memicu serah terima ke Seirama, menampilkan pratinjau dan status.</div>
+   <div><b>Seirama di iPhone</b>Memilih foto dalam rentang waktu lari, menerapkan tone akun, mengembalikan foto 4:5 dan 9:16.</div>
+   <div><b>Backend LAGA</b>Menyusun data, rute, dan branding; mengunggah sementara; antrean dan worker; token Instagram.</div>
+   <div><b>Instagram</b>Feed dan Reel lewat API. Story lewat API untuk akun Bisnis yang memenuhi syarat, selain itu berbagi native.</div>
+  </div>
+
+  <h3>Kebutuhan fungsional: serah terima dengan LAGA</h3>
+  <div class="tw scroll"><table class="stack">
+   <thead><tr><th>ID</th><th>Kebutuhan</th><th>Prioritas</th></tr></thead>
+   <tbody>
+    <tr><td>L-01</td><td>Seirama menyediakan App Intent "Siapkan foto aktivitas" dengan masukan: ID aktivitas, waktu mulai dan selesai, rute, format yang diminta (4:5, 9:16), dan jumlah foto maksimal.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>L-02</td><td>Keluaran berupa JPEG sRGB bertone tanpa teks atau branding, ditulis ke kontainer App Group bersama, dengan manifest berisi urutan dan waktu ambil foto.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>L-03</td><td>Bila LAGA sedang di layar depan, proses selesai dalam waktu kurang dari 10 detik dengan pratinjau dan tombol Lewati.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>L-04</td><td>Bila lari selesai di Garmin atau ponsel terkunci, LAGA mengirim notifikasi; ketukan membuka Seirama untuk menyiapkan foto.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>L-05</td><td>Job publikasi LAGA memiliki status menunggu foto dengan batas waktu (bawaan 15 menit), lalu memakai recap standar LAGA atau melewati posting sesuai pengaturan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>L-06</td><td>Satu penerbit per akun dan per tujuan: bila publikasi otomatis LAGA aktif, Seirama tidak menerbitkan sendiri untuk akun yang sama.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>L-07</td><td>Pengaturan Seirama menampilkan status koneksi LAGA dan tone yang dipakai untuk posting lari; pengaturan tujuan (Feed, Story, Reel) tetap dikelola di LAGA.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>L-08</td><td>Foto yang diserahkan tidak memuat data lokasi; zona privasi rute diterapkan oleh LAGA sebelum menggambar rute.</td><td><span class="tag m">Wajib</span></td></tr>
+   </tbody>
+  </table></div>
+
+  <h3>Masukan untuk spesifikasi LAGA</h3>
+  <div class="tw scroll"><table class="stack">
+   <thead><tr><th>Topik</th><th>Usulan tambahan</th></tr></thead>
+   <tbody>
+    <tr><td>Mode terbit</td><td>Tambahkan jeda pembatalan (misalnya 10 menit dengan tombol Batal di notifikasi) di antara AUTO dan Preview, karena paling aman untuk foto pribadi.</td></tr>
+    <tr><td>Feed carousel</td><td>Spesifikasi hanya menyebut Feed satu gambar. API mendukung carousel 2 sampai 10 item; berguna untuk foto lari plus kartu data.</td></tr>
+    <tr><td>Kuota</td><td>Baca content_publishing_limit sebelum terbit. Story dan Reel ikut terhitung, dan dokumentasi Meta menyebut 50 dan juga 100 per 24 jam.</td></tr>
+    <tr><td>Privasi GPS</td><td>Rinci kontrol privasinya: sembunyikan 300 m awal dan akhir rute, tanpa tag lokasi bawaan, pilihan tunda terbit.</td></tr>
+    <tr><td>Story native di iOS</td><td>Berbagi ke penyusun Story Instagram memerlukan App ID Meta yang terdaftar; Story via API tidak mendukung keterangan, stiker, atau tautan.</td></tr>
+    <tr><td>Media pengguna</td><td>Sediakan slot foto dari pengguna di job publikasi (status menunggu foto), agar Seirama atau unggahan manual bisa masuk tanpa mengubah alur penyimpanan aktivitas.</td></tr>
+    <tr><td>Penghapusan data</td><td>Daftarkan callback penghapusan data Meta dan hapus media sementara segera setelah Meta selesai memproses.</td></tr>
    </tbody>
   </table></div>
  </div>
@@ -918,7 +966,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
       <div style="font-size:11.5px;color:#0071e3;margin-top:6px">‹ Pengaturan</div>
       <div class="lt" style="font-size:22px">Posting otomatis</div>
       <div class="gh">Terhubung</div>
-      <div class="glist"><div><span>Instagram</span><em>@kamu, Kreator</em></div><div><span>LAGA</span><em>Terhubung</em></div></div>
+      <div class="glist"><div><span>Instagram (lewat LAGA)</span><em>@kamu, Bisnis</em></div><div><span>LAGA</span><em>Terhubung</em></div></div>
       <div class="gh">Aturan: setiap lari selesai</div>
       <div class="glist">
        <div><span>Syarat</span><em>3 km atau lebih</em></div>
@@ -1029,7 +1077,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <thead><tr><th>Fase</th><th>Isi</th><th>Selesai bila</th></tr></thead>
    <tbody>
     <tr><td>1. MVP</td><td>Impor, mesin tone dengan 6 preset, tone dari foto referensi, tinjau batch, carousel dengan pustaka tata letak per slide dan 6 album jadi, ekspor berurutan.</td><td>Kamu memakai Seirama untuk semua posting selama 4 minggu.</td></tr>
-    <tr><td>2. Terhubung</td><td>Seirama Cloud, koneksi Instagram API, posting manual langsung, posting otomatis dengan pemicu LAGA (Story dan Post, lalu Reel).</td><td>20 lari berturut-turut terposting otomatis tanpa salah foto dan tanpa posting ganda.</td></tr>
+    <tr><td>2. Terhubung</td><td>Serah terima dengan LAGA (L-01 sampai L-08) mengikuti fase LAGA: fondasi berbagi, koneksi Instagram, Feed, Reels, lalu Stories. Seirama Cloud hanya dibangun bila opsi B dipilih.</td><td>20 lari berturut-turut terposting otomatis tanpa salah foto dan tanpa posting ganda.</td></tr>
     <tr><td>3. Personal dan terbit</td><td>Tone dari beberapa referensi, perencana feed, teks dan stiker di template, ekstensi berbagi, iPad, pemicu Apple Health dan Strava, App Review Meta, rilis App Store.</td><td>Rilis di App Store dengan model bisnis yang dipilih.</td></tr>
    </tbody>
   </table></div>
@@ -1047,7 +1095,8 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Akses API Instagram</td><td>Posting langsung tidak tersedia untuk akun pribadi</td><td>MVP memakai simpan lalu buka Instagram; fase 2 memandu beralih ke akun Kreator.</td></tr>
     <tr><td>Foto pribadi ikut terposting</td><td>Sangat tinggi: tidak bisa ditarik setelah dilihat orang</td><td>Jeda 10 menit sebagai bawaan, hanya foto dalam rentang waktu aktivitas, tangkapan layar dan album tersembunyi diabaikan, wajah orang lain memaksa Tinjau dulu.</td></tr>
     <tr><td>iOS tidak membangunkan aplikasi</td><td>Posting terlambat</td><td>Notifikasi diam tidak dijamin oleh iOS. Bila 15 menit tidak ada respons, kirim notifikasi biasa: ketuk untuk menyiapkan posting.</td></tr>
-    <tr><td>LAGA tidak punya API atau webhook</td><td>Pemicu tidak bisa dibuat</td><td>Pakai Apple Health bila LAGA mencatat latihan ke sana, atau Strava; bahas kerja sama dengan pengembang LAGA.</td></tr>
+    <tr><td>Posting ganda dari LAGA dan Seirama</td><td>Lari yang sama terbit dua kali</td><td>Satu penerbit per akun dan per tujuan; bila LAGA aktif, posting otomatis Seirama sendiri dimatikan untuk akun itu.</td></tr>
+    <tr><td>Lari diselesaikan di Garmin</td><td>Tidak ada momen ponsel terbuka untuk menyiapkan foto</td><td>LAGA mengirim notifikasi saat sinkronisasi; ketukan membuka Seirama; batas tunggu lalu recap standar LAGA.</td></tr>
     <tr><td>Kebijakan atau kuota Meta berubah</td><td>Posting otomatis gagal</td><td>Baca kuota sebelum terbit, simpan draf ke Foto sebagai cadangan, pantau changelog Graph API.</td></tr>
     <tr><td>Lokasi waktu nyata terlihat</td><td>Keamanan pribadi</td><td>Zona privasi rute, tanpa tag lokasi bawaan, pilihan tunda terbit.</td></tr>
    </tbody>
@@ -1064,7 +1113,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <tbody>
     <tr><td>SCRL (Appostrophe)</td><td>Satu kanvas horizontal yang bisa digulir dan dipotong jadi slide; ratusan template kolase pilihan; grid, carousel panorama, dan kanvas bebas; posting langsung ke Instagram dan TikTok; ekspor video panorama bergulir; langganan mingguan dan tahunan dengan uji coba 7 hari.</td><td>Kanvas tunggal terbukti disukai. Ambil: tata letak per slide dan album jadi. Perbaiki keluhan pengguna: tidak bisa menyimpan hanya slide yang berubah. Kanvas kosong terasa mengintimidasi bagi pengguna baru, jadi mulai dari album jadi.</td></tr>
     <tr><td>HyperLuts, CineCube, VideoLUT</td><td>Mencocokkan warna dari foto referensi dan mengekspor LUT (.cube) untuk editor video.</td><td>Teknik tersedia, tetapi ditujukan untuk editor profesional dengan banyak penggeser.</td></tr>
-    <tr><td>LAGA</td><td>Tidak ditemukan di App Store maupun hasil pencarian dengan nama ini. Aplikasi lari Indonesia yang muncul antara lain Lari.id dan 99 Virtual Race.</td><td>Butuh tautan atau nama pengembang untuk memastikan cara integrasinya.</td></tr>
+    <tr><td>LAGA</td><td>Aplikasi lari milikmu (iOS dan Android) dengan pelacakan GPS, rencana latihan, AI Coach, dan integrasi Garmin. Spesifikasi teknis v1.0 merencanakan publikasi Instagram dari backend LAGA untuk Feed, Reels, dan Stories.</td><td>Jalur publikasi tidak perlu dibangun dua kali; Seirama mengisi bagian foto dan tone yang belum ada di LAGA.</td></tr>
     <tr><td>Teal, Colorby</td><td>Mengambil color grading dari foto yang disukai dan menyimpannya sebagai preset; Teal juga punya pratinjau feed Instagram.</td><td>Pesaing terdekat untuk fitur tone. Bedakan dengan normalisasi cahaya sebelum tone, dan carousel di aplikasi yang sama.</td></tr>
    </tbody>
   </table></div>
@@ -1083,9 +1132,10 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <thead><tr><th>Pertanyaan</th><th>Usulan kami</th><th>Alasan</th></tr></thead>
    <tbody>
     <tr><td>Platform awal</td><td>iPhone saja (SwiftUI, Core Image, Metal)</td><td>Gaya Apple dan Liquid Glass paling tepat di native iOS.</td></tr>
-    <tr><td>Aplikasi LAGA</td><td>Mohon kirim tautan atau nama pengembangnya</td><td>LAGA tidak ditemukan saat riset. Perlu dipastikan LAGA punya API atau webhook aktivitas selesai, atau mencatat latihan ke Apple Health.</td></tr>
+    <tr><td>Siapa yang menerbitkan</td><td>LAGA saja (opsi A di Penyelarasan dengan LAGA)</td><td>Satu aplikasi Meta, satu App Review, satu tempat token; Seirama tetap tanpa server.</td></tr>
+    <tr><td>Bila Seirama tidak sempat menyiapkan foto</td><td>LAGA menunggu 15 menit, lalu terbit dengan recap standar LAGA</td><td>Lari tetap terposting; bisa diubah menjadi Lewati posting.</td></tr>
     <tr><td>Mode terbit bawaan</td><td>Jeda 10 menit dengan tombol Batal</td><td>Seimbang antara otomatis dan aman dari salah foto; bisa diubah ke Langsung setelah kamu percaya hasilnya.</td></tr>
-    <tr><td>Akun Instagram</td><td>Beralih ke akun Kreator</td><td>Syarat Instagram API; tetap terlihat seperti akun pribadi.</td></tr>
+    <tr><td>Akun Instagram</td><td>Beralih ke akun Bisnis dan hubungkan ke Halaman Facebook</td><td>Syarat paling aman agar Story bisa terbit otomatis; Feed dan Reel cukup akun Kreator.</td></tr>
     <tr><td>Format untuk lari</td><td>Story setiap lari 3 km atau lebih; Post carousel bila 10 km atau lebih</td><td>Story untuk rutinitas, feed untuk momen penting, agar feed tetap seirama.</td></tr>
     <tr><td>Cara posting manual</td><td>Fase 1 simpan lalu buka Instagram; fase 2 langsung lewat API</td><td>Fase 1 tidak butuh server; koneksi API dibangun bersama posting otomatis.</td></tr>
     <tr><td>Preset bawaan</td><td>6 preset di atas</td><td>Cukup beragam tanpa membuat bingung; kirim contoh feed favoritmu untuk disesuaikan.</td></tr>
@@ -1101,7 +1151,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
  </div>
 </section>
 
-<footer class="band" style="padding-block:28px"><div class="wrap">Seirama, dokumen kebutuhan bisnis draf 0.3. Foto dan feed di halaman ini adalah ilustrasi.</div></footer>
+<footer class="band" style="padding-block:28px"><div class="wrap">Seirama, dokumen kebutuhan bisnis draf 0.4. Foto dan feed di halaman ini adalah ilustrasi.</div></footer>
 
 <script>
 {
