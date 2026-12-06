@@ -212,6 +212,56 @@ td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--
 .dd .ok h3::before,.dd .no h3::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--green)}
 .dd .no h3::before{background:#ff3b30}
 footer{font-size:14px;color:var(--sub)}
+/* reference tone demo */
+.refwrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.rcol{background:var(--card);border-radius:20px;padding:14px;border:.5px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.rcol h4{margin:0;font-size:16px}
+.rcol h4 span{display:block;font-weight:400;font-size:14px;color:var(--sub);margin-top:2px}
+.cv{position:relative;aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:var(--bg2);display:grid;place-items:center;color:var(--sub);font-size:14px;text-align:center;padding:0}
+.cv canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.upl{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--bg2);border:.5px solid var(--line);color:var(--blue);font-weight:600;font-size:15px;cursor:pointer;align-self:flex-start}
+.upl input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.upl:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+.sw{display:flex;gap:6px}
+.sw span{flex:1;height:40px;border-radius:9px;border:.5px solid var(--line);font-size:11px;font-weight:600;display:flex;align-items:flex-end;padding:4px 6px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.lbl2{font-size:13px;color:var(--sub);margin-bottom:-6px}
+.namerow{display:flex;gap:8px;flex-wrap:wrap}
+.namerow input{flex:1 1 140px;font:16px/1.2 inherit;font-family:inherit;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.namerow input:focus-visible,.range:focus-visible{outline:3px solid var(--blue);outline-offset:1px}
+.btnp{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--blue);color:#fff;font:600 15px/1 inherit;font-family:inherit;cursor:pointer}
+.btnp:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.saved{display:flex;flex-wrap:wrap;gap:6px}
+.saved button{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px 0 6px;border-radius:999px;border:.5px solid var(--line);background:var(--bg2);color:var(--ink);font:500 14px/1 inherit;font-family:inherit;cursor:pointer}
+.saved button i{display:inline-flex;width:24px;height:24px;border-radius:50%;overflow:hidden}
+.saved button i b{flex:1}
+.saved button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.range{width:100%;accent-color:var(--blue);height:32px;margin:0}
+.rrow{display:flex;justify-content:space-between;font-size:14px;color:var(--sub)}
+.err{color:#d70015;font-size:14px;margin:0}
+.cell{position:absolute;overflow:hidden}
+.cell svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cell i{position:absolute;inset:0;mix-blend-mode:soft-light}
+button.tplc{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}
+button.tplc[aria-pressed=true]{outline:2.5px solid var(--blue);outline-offset:-1px}
+button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tmini{position:relative;border-radius:8px;overflow:hidden;margin-bottom:10px;background:var(--bg2);height:64px}
+#tplPick{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:720px){#tplPick{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){#tplPick{grid-template-columns:minmax(0,1fr)}}
+.tmini b{position:absolute;background:light-dark(#c9b7a3,#6b5847);border-radius:2px}
+.tmini .cut{border-left:1.5px dashed var(--blue)}
+.ml{display:grid;gap:2px;aspect-ratio:4/5;background:#fff;padding:3px;border-radius:6px;width:30px}
+.ml b{background:#8e8e93;border-radius:2px}
+.ml.on{outline:2px solid #0071e3}
+.mls{display:flex;justify-content:space-between;margin-top:8px}
+.swm{display:flex;gap:4px;margin:6px 0 10px}
+.swm span{flex:1;height:20px;border-radius:5px}
+.fld{border:1px solid #d2d2d7;border-radius:10px;padding:8px 10px;font-size:11.5px;background:#fff}
+.mini3{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:8px 0}
+.mini3 .ph{border-radius:6px}
+.src a{overflow-wrap:anywhere}
+@media(max-width:900px){.refwrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.refwrap .rcol:last-child{grid-column:1/-1}}
+@media(max-width:600px){.refwrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.pipe{grid-template-columns:repeat(3,minmax(0,1fr))}.pipe div:nth-child(3){border-right:0}.pipe div:nth-child(-n+3){border-bottom:.5px solid var(--line)}.lab{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:720px){.hero>.wrap{grid-template-columns:minmax(0,1fr)}.top>div{margin-bottom:20px}.ask{order:3;margin:20px 0 0}.fork,.dd{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.strip{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.flow{grid-template-columns:minmax(0,1fr)}.pipe{grid-template-columns:minmax(0,1fr)}.pipe div{border-right:0;border-bottom:.5px solid var(--line)}table{font-size:14px}th,td{padding:8px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:.5px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;white-space:normal}.stack td::before{content:attr(data-l);color:var(--sub);font-size:13px;flex:none}}
@@ -247,15 +297,16 @@ footer{font-size:14px;color:var(--sub)}
   <div class="top">
    <div>
     <h1>Seirama: satu tone untuk semua fotomu, siap jadi carousel Instagram</h1>
-    <p class="lead" style="margin-top:14px">Aplikasi iPhone yang menyamakan warna foto dari berbagai kondisi cahaya ke satu preset tone, lalu menyusunnya menjadi carousel panjang yang otomatis dipotong sesuai aturan Instagram.</p>
-    <p class="meta">Dokumen kebutuhan bisnis, draf 0.1 untuk ditinjau, 6 Desember 2026. Nama Seirama adalah nama kerja.</p>
+    <p class="lead" style="margin-top:14px">Aplikasi iPhone yang menyamakan warna foto dari berbagai kondisi cahaya ke satu tone, baik preset bawaan maupun tone yang kamu ambil dari foto contoh, lalu menyusunnya menjadi carousel panjang yang otomatis dipotong sesuai aturan Instagram.</p>
+    <p class="meta">Dokumen kebutuhan bisnis, draf 0.2 untuk ditinjau, 6 Desember 2026. Nama Seirama adalah nama kerja. Baru di draf ini: tone dari foto referensi, template tata letak carousel per slide, dan riset pembanding (SCRL).</p>
    </div>
    <aside class="ask glass">
     <b>Yang perlu kamu putuskan</b>
     <ol>
      <li>iPhone dulu, atau langsung Android juga</li>
      <li>Posting langsung ke Instagram, atau cukup simpan lalu buka Instagram</li>
-     <li>Enam preset bawaan di bawah ini sudah pas, atau ada tone favoritmu</li>
+     <li>Tone dari foto referensi boleh dibagikan ke orang lain, atau hanya untuk kamu</li>
+     <li>Berapa banyak template tata letak di versi pertama</li>
     </ol>
     <a href="#keputusan" style="font-size:15px">Semua pertanyaan terbuka</a>
    </aside>
@@ -277,7 +328,7 @@ footer{font-size:14px;color:var(--sub)}
 </header>
 
 <div class="navbar"><nav class="toc glass" aria-label="Bagian dokumen">
- <a href="#masalah">Masalah</a><a href="#lingkup">Lingkup</a><a href="#tone">Tone</a><a href="#carousel">Carousel</a><a href="#alur">Alur</a><a href="#ui">Tampilan</a><a href="#desain">Prinsip desain</a><a href="#nfr">Non-fungsional</a><a href="#rencana">Rencana</a><a href="#keputusan">Keputusan</a>
+ <a href="#masalah">Masalah</a><a href="#lingkup">Lingkup</a><a href="#tone">Tone</a><a href="#referensi">Tone dari foto</a><a href="#carousel">Carousel</a><a href="#alur">Alur</a><a href="#ui">Tampilan</a><a href="#desain">Prinsip desain</a><a href="#nfr">Non-fungsional</a><a href="#rencana">Rencana</a><a href="#riset">Riset</a><a href="#keputusan">Keputusan</a>
 </nav></div>
 
 <section class="band" id="masalah">
@@ -302,6 +353,9 @@ footer{font-size:14px;color:var(--sub)}
    <thead><tr><th>Sebagai</th><th>Saya ingin</th><th>Agar</th></tr></thead>
    <tbody>
     <tr><td>Kreator</td><td>memilih satu tone lalu menerapkannya ke 12 foto sekaligus</td><td>semua foto liburan terasa satu cerita</td></tr>
+    <tr><td>Kreator</td><td>mengunggah satu foto yang warnanya saya suka dan menyimpannya sebagai template tone</td><td>saya tidak perlu tahu cara mengatur warna untuk mendapat tampilan itu</td></tr>
+    <tr><td>Kreator</td><td>mengunggah foto baru dari kamera lalu langsung mendapat versi dengan tone tersimpan</td><td>setiap posting baru otomatis seirama</td></tr>
+    <tr><td>Kreator</td><td>memilih tata letak tiap slide, misalnya satu foto di slide pertama dan dua foto di slide kedua</td><td>carousel terlihat seperti album yang dirancang</td></tr>
     <tr><td>Kreator</td><td>menyimpan tone pilihan sebagai tone akun saya</td><td>posting minggu depan otomatis seirama dengan minggu ini</td></tr>
     <tr><td>Kreator</td><td>menggabungkan beberapa foto jadi satu kanvas memanjang</td><td>orang yang menggeser carousel melihat panorama yang menyambung</td></tr>
     <tr><td>Kreator</td><td>menekan Siap posting lalu mendapat slide berurutan dengan ukuran benar</td><td>tidak ada bagian penting yang terpotong Instagram</td></tr>
@@ -318,15 +372,18 @@ footer{font-size:14px;color:var(--sub)}
    <div class="card"><h3>Masuk versi 1 (MVP)</h3><ul class="clean">
     <li>Impor 1 sampai 50 foto dari Foto (HEIC, JPEG, ProRAW/DNG).</li>
     <li>6 preset tone bawaan dengan intensitas 0 sampai 100.</li>
+    <li>Tone dari foto referensi: unggah foto contoh, simpan sebagai template tone, pakai ulang kapan saja.</li>
     <li>Normalisasi cahaya otomatis sebelum preset diterapkan.</li>
     <li>Tinjau batch dan koreksi per foto.</li>
-    <li>Penyusun carousel dengan 4 template dan pemotongan otomatis.</li>
+    <li>Penyusun carousel dengan template tata letak per slide (1, 2, 3, atau 4 foto per slide, dan foto melintasi sambungan) serta template album siap pakai.</li>
+    <li>Pemotongan otomatis sesuai aturan Instagram.</li>
     <li>Ekspor berurutan ke Foto dan bagikan ke Instagram.</li>
    </ul></div>
    <div class="card"><h3>Versi 2</h3><ul class="clean">
-    <li>Tone dari foto referensi: pilih satu foto yang kamu suka, Seirama membuat preset darinya.</li>
+    <li>Gabungkan beberapa foto referensi menjadi satu tone yang lebih stabil.</li>
     <li>Perencana feed: grid profil 3 kolom dengan posting lama dan baru.</li>
-    <li>Teks dan tipografi di template carousel.</li>
+    <li>Teks, stiker, dan tipografi di template carousel.</li>
+    <li>Ekstensi berbagi: terapkan tone tersimpan langsung dari aplikasi Foto.</li>
     <li>Sinkronisasi preset lewat iCloud ke iPad.</li>
    </ul></div>
    <div class="card"><h3>Di luar lingkup</h3><ul class="clean">
@@ -369,23 +426,83 @@ footer{font-size:14px;color:var(--sub)}
     <tr><td>T-07</td><td>Koreksi per foto: suhu, eksposur, bayangan, dan saturasi, tanpa mengubah preset untuk foto lain.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>T-08</td><td>Satu preset bisa ditetapkan sebagai Tone akun dan otomatis terpilih di proyek baru.</td><td><span class="tag s">Sebaiknya</span></td></tr>
     <tr><td>T-09</td><td>Semua editan tidak merusak file asli; urungkan dan ulangi tanpa batas selama proyek terbuka.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>T-10</td><td>Buat preset dari foto referensi milik pengguna.</td><td><span class="tag c">Versi 2</span></td></tr>
+    <tr><td>T-10</td><td>Buat tone dari foto referensi (rincian di bagian Tone dari foto, R-01 sampai R-12).</td><td><span class="tag m">Wajib</span></td></tr>
    </tbody>
   </table></div>
  </div>
 </section>
 
-<section class="band alt" id="carousel">
+<section class="band alt" id="referensi">
  <div class="wrap">
-  <h2>Carousel disusun sebagai satu kanvas panjang, lalu dipotong tepat per 1080 piksel</h2>
-  <p class="lead">Kamu menyusun di kanvas memanjang ke kanan. Saat menekan Siap posting, Seirama memotong kanvas menjadi slide dengan rasio yang diizinkan Instagram, sehingga geseran di feed menyambung tanpa celah.</p>
+  <h2>Tone dari foto: unggah satu foto contoh, simpan, lalu pakai untuk setiap foto baru</h2>
+  <p class="lead">Kamu tidak perlu tahu cara mengatur warna. Cukup tunjukkan foto yang warnanya kamu suka. Seirama membaca sidik tone-nya, menyimpannya sebagai template, dan menerapkannya ke foto apa pun yang kamu unggah nanti.</p>
+  <div class="refwrap" id="refDemo">
+   <div class="rcol">
+    <h4>1. Foto referensi<span>Tone yang ingin kamu tiru</span></h4>
+    <div class="cv" id="refBox"><canvas id="refCv" aria-label="Foto referensi"></canvas></div>
+    <label class="upl">Pilih foto referensi<input type="file" accept="image/*" id="refIn"></label>
+    <div class="lbl2">Sidik tone yang terbaca</div>
+    <div class="sw" id="refSw"><span>Bayangan</span><span>Tengah</span><span>Sorotan</span></div>
+    <div class="namerow"><input id="toneName" type="text" value="Sore hangat" aria-label="Nama tone" maxlength="24"><button class="btnp" type="button" id="saveTone">Simpan tone</button></div>
+   </div>
+   <div class="rcol">
+    <h4>2. Foto barumu<span>Misalnya foto yang baru kamu ambil</span></h4>
+    <div class="cv" id="tgtBox"><canvas id="tgtCv" aria-label="Foto asli"></canvas></div>
+    <label class="upl">Pilih foto<input type="file" accept="image/*" id="tgtIn"></label>
+    <div class="lbl2">Pakai tone</div>
+    <div class="saved" id="saved" role="group" aria-label="Tone tersimpan"></div>
+   </div>
+   <div class="rcol">
+    <h4>3. Hasil<span id="outLbl">Tone dari referensi</span></h4>
+    <div class="cv"><canvas id="outCv" aria-label="Hasil dengan tone"></canvas></div>
+    <div><div class="rrow"><label for="amt">Intensitas</label><output id="amtOut">80</output></div><input class="range" type="range" id="amt" min="0" max="100" value="80"></div>
+    <p class="err" id="refErr" role="status"></p>
+    <p class="small" style="margin:0">Tahan foto hasil untuk melihat aslinya.</p>
+   </div>
+  </div>
+  <p class="small" style="margin-top:12px">Prototipe ini benar-benar mengolah foto di browsermu dan tidak mengunggahnya ke mana pun. Ia memakai transfer statistik warna sederhana di ruang CIELAB; aplikasi sebenarnya bekerja per zona terang dan melindungi kulit serta langit. Contoh awal adalah gambar ilustrasi; coba dengan foto JPEG atau PNG milikmu. Tone yang kamu simpan hanya ada di browser ini.</p>
+
+  <h3>Apa yang dibaca dari foto referensi</h3>
+  <div class="cols" style="margin-top:12px">
+   <div class="card"><h3>Yang ditiru</h3><ul class="clean"><li>Warna bayangan, nada tengah, dan sorotan (misalnya bayangan toska, sorotan krem).</li><li>Kehangatan keseluruhan dan arah pergeseran warna.</li><li>Kontras, seberapa terangkat hitamnya, dan seberapa lembut putihnya.</li><li>Tingkat saturasi per kelompok warna.</li></ul></div>
+   <div class="card"><h3>Yang tidak ditiru</h3><ul class="clean"><li>Warna benda di foto referensi. Langit oranye di referensi tidak membuat dinding di fotomu jadi oranye.</li><li>Isi, komposisi, atau objek apa pun.</li><li>Teks, bingkai, dan antarmuka bila referensinya tangkapan layar.</li></ul></div>
+   <div class="card"><h3>Cara kerjanya</h3><p>Referensi dan fotomu sama-sama dinetralkan dulu. Selisih antara referensi dan versi netralnya adalah tone. Selisih itu disimpan sebagai LUT 3D kecil plus kurva, lalu diterapkan ke foto netralmu.</p></div>
+  </div>
+
+  <h3>Kebutuhan fungsional: tone dari foto</h3>
+  <div class="tw scroll"><table class="stack">
+   <thead><tr><th>ID</th><th>Kebutuhan</th><th>Prioritas</th></tr></thead>
+   <tbody>
+    <tr><td>R-01</td><td>Unggah 1 foto referensi dari Foto, File, atau tempel dari papan klip (misalnya tangkapan layar posting Instagram atau Pinterest).</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>R-02</td><td>Analisis selesai dalam waktu kurang dari 2 detik dan menampilkan sidik tone: tiga warna (bayangan, tengah, sorotan) dan pratinjau pada 3 foto milik pengguna.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>R-03</td><td>Tangkapan layar dipotong otomatis ke area foto; teks, ikon, dan bingkai antarmuka diabaikan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>R-04</td><td>Simpan sebagai template tone dengan nama, thumbnail referensi, dan intensitas bawaan. Tidak ada batas jumlah tone tersimpan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>R-05</td><td>Tone tersimpan muncul di deretan preset sejajar dengan preset bawaan, dan bisa dijadikan Tone akun.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>R-06</td><td>Alur cepat: buka aplikasi, ketuk +, pilih foto baru, tone akun langsung diterapkan, ketuk Simpan. Maksimal 4 ketukan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>R-07</td><td>Setelah disimpan, tone bisa disetel: kehangatan, kontras, saturasi, dan seberapa kuat warna bayangan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>R-08</td><td>Peringatan bila referensi kurang cocok: hitam putih, sangat gelap, terlalu kecil (di bawah 400 px), atau satu warna mendominasi. Pengguna tetap bisa melanjutkan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>R-09</td><td>Foto referensi hanya disimpan sebagai thumbnail kecil di perangkat dan tidak pernah ikut diekspor atau diunggah.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>R-10</td><td>Hasil harus sama setiap kali tone yang sama diterapkan ke foto yang sama.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>R-11</td><td>Gabungkan 2 sampai 5 foto referensi menjadi satu tone yang lebih stabil.</td><td><span class="tag c">Versi 2</span></td></tr>
+    <tr><td>R-12</td><td>Ekspor dan impor tone sebagai file (.cube) atau tautan untuk dibagikan.</td><td><span class="tag c">Versi 2</span></td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band" id="carousel">
+ <div class="wrap">
+  <h2>Carousel disusun dari template tata letak, lalu dipotong tepat per 1080 piksel</h2>
+  <p class="lead">Pilih template album, atau atur tata letak tiap slide sendiri: satu foto penuh, dua foto berdampingan, tiga atau empat foto, atau satu foto yang melintasi sambungan. Semua tersusun di satu kanvas memanjang, lalu dipotong sesuai aturan Instagram saat kamu menekan Siap posting.</p>
+  <div class="tplrow" id="tplPick" role="group" aria-label="Template album"></div>
   <div class="lab">
    <div>
     <div class="canvas" id="canvas"></div>
     <p class="spec" id="spec"></p>
     <div class="ctlrow">
      <div class="seg glass" role="group" aria-label="Rasio slide" id="ratioSeg"></div>
-     <div class="step" role="group" aria-label="Jumlah slide"><button type="button" id="minus" aria-label="Kurangi slide">−</button><output id="nOut" aria-live="polite"></output><button type="button" id="plus" aria-label="Tambah slide">+</button></div>
+     <div class="seg glass" role="group" aria-label="Jarak antarfoto" id="gapSeg"></div>
+     <div class="seg glass" role="group" aria-label="Warna latar" id="bgSeg"></div>
     </div>
     <p class="files" id="files"></p>
    </div>
@@ -393,9 +510,23 @@ footer{font-size:14px;color:var(--sub)}
     <div class="hd"><i></i>kamu</div>
     <div class="slides" id="slides" tabindex="0" aria-label="Slide carousel, gunakan panah kiri dan kanan"></div>
     <div class="pv"><button class="btn2" type="button" id="prev" aria-label="Slide sebelumnya">‹</button><div class="dots" id="dots"></div><button class="btn2" type="button" id="next" aria-label="Slide berikutnya">›</button></div>
-    <p class="small" style="margin:6px 0 0">Geser pratinjau ini: sambungan antarslide harus tidak terlihat.</p>
+    <p class="small" style="margin:6px 0 0">Geser pratinjau ini: foto yang melintasi sambungan harus menyambung tanpa celah. Semua foto memakai tone yang dipilih di bagian atas halaman.</p>
    </div>
   </div>
+
+  <h3>Pustaka tata letak per slide</h3>
+  <div class="tw scroll"><table class="stack">
+   <thead><tr><th>Kelompok</th><th>Tata letak</th><th>Jumlah di versi 1</th></tr></thead>
+   <tbody>
+    <tr><td>1 foto</td><td>Penuh, berbingkai, berbingkai dengan ruang teks di bawah</td><td>3</td></tr>
+    <tr><td>2 foto</td><td>Kiri dan kanan, atas dan bawah, besar dan kecil bertumpuk</td><td>4</td></tr>
+    <tr><td>3 foto</td><td>1 tinggi dan 2 kecil, 3 kolom, 3 baris</td><td>4</td></tr>
+    <tr><td>4 foto atau lebih</td><td>Grid 2 × 2, 1 besar dan 3 kecil, mosaik 5 foto</td><td>4</td></tr>
+    <tr><td>Lintas sambungan</td><td>Panorama 2 atau 3 slide, foto yang menjembatani dua slide, kolase lepas</td><td>5</td></tr>
+    <tr><td>Album jadi</td><td>Urutan slide siap pakai: Liburan, Kuliner, Potret, Cerita harian, Rumah, Acara</td><td>6</td></tr>
+   </tbody>
+  </table></div>
+  <p class="small" style="margin-top:10px">Template album adalah urutan tata letak per slide. Setelah memilih album, setiap slide tetap bisa diganti tata letaknya satu per satu.</p>
 
   <h3>Aturan Instagram yang dipakai pemotong</h3>
   <div class="tw scroll"><table class="stack">
@@ -410,37 +541,41 @@ footer{font-size:14px;color:var(--sub)}
   </table></div>
   <p class="small" style="margin-top:10px">Aturan ini berubah dari waktu ke waktu. Seirama menyimpannya sebagai konfigurasi jarak jauh agar bisa diperbarui tanpa rilis aplikasi baru; cek ulang sebelum pengembangan dimulai.</p>
 
-  <h3>Template carousel</h3>
-  <div class="tplrow">
-   <div class="tplc"><div class="lay"><b style="grid-column:1/13;grid-row:1/5"></b></div><b class="n">Panorama</b><span>Satu foto lebar membentang di semua slide.</span></div>
-   <div class="tplc"><div class="lay"><b style="grid-column:1/7;grid-row:1/5"></b><b style="grid-column:7/10;grid-row:1/3"></b><b style="grid-column:10/13;grid-row:1/3"></b><b style="grid-column:7/13;grid-row:3/5"></b></div><b class="n">Utama dan detail</b><span>Foto utama melewati sambungan, detail di kanan.</span></div>
-   <div class="tplc"><div class="lay"><b style="grid-column:1/4;grid-row:1/3"></b><b style="grid-column:4/9;grid-row:1/4"></b><b style="grid-column:9/13;grid-row:1/3"></b><b style="grid-column:1/4;grid-row:3/5"></b><b style="grid-column:4/9;grid-row:4/5"></b><b style="grid-column:9/13;grid-row:3/5"></b></div><b class="n">Kolase</b><span>Foto-foto saling melewati sambungan agar mengajak menggeser.</span></div>
-   <div class="tplc"><div class="lay"><b class="t" style="grid-column:2/4;grid-row:2/3"></b><b class="t" style="grid-column:2/3;grid-row:3/4"></b><b style="grid-column:5/13;grid-row:1/5"></b></div><b class="n">Pembuka cerita</b><span>Slide pertama untuk judul, sisanya foto. Teks di versi 2.</span></div>
-  </div>
-
   <h3>Kebutuhan fungsional: carousel</h3>
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>ID</th><th>Kebutuhan</th><th>Prioritas</th></tr></thead>
    <tbody>
-    <tr><td>C-01</td><td>Pilih template, lalu foto ditempatkan otomatis sesuai urutan pilihan; pengguna dapat menyeret untuk menukar posisi.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>C-02</td><td>Kanvas selalu berukuran tepat jumlah slide × lebar slide (misalnya 3240 × 1350 px), sehingga potongan jatuh di piksel bulat tanpa penskalaan ulang.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>C-03</td><td>Garis potong terlihat sebagai garis putus-putus selama menyusun dan bisa disembunyikan.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>C-04</td><td>Peringatan bila wajah atau teks penting jatuh tepat di garis potong (zona aman 60 px di kiri dan kanan setiap sambungan).</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>C-05</td><td>Peringatan bila resolusi foto terlalu kecil untuk area yang ditempatinya (di bawah 1:1 piksel ekspor).</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>C-06</td><td>Ganti rasio (4:5, 3:4, 1:1) dan jumlah slide (2 sampai 20) kapan saja; susunan menyesuaikan tanpa hilang.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>C-07</td><td>Pratinjau geser seperti di feed, plus pratinjau potongan grid profil untuk slide pertama.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>C-08</td><td>Semua foto di carousel otomatis memakai tone proyek, kecuali dikecualikan.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>C-09</td><td>Siap posting: simpan slide ke album Seirama dengan nama berurutan, lalu tawarkan membuka Instagram.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>C-10</td><td>Posting langsung lewat API Instagram (butuh akun Bisnis atau Kreator).</td><td><span class="tag c">Versi 2</span></td></tr>
+    <tr><td>C-01</td><td>Pilih template album; foto ditempatkan otomatis: foto potret ke bingkai tinggi, foto lanskap ke bingkai lebar, sisanya sesuai urutan pilihan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-02</td><td>Ganti tata letak satu slide dari deretan slide di bawah kanvas tanpa mengubah slide lain.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-03</td><td>Seret foto untuk menukar posisi; cubit dan geser untuk mengatur isi bingkai.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-04</td><td>Pengaturan jarak antarfoto (tanpa, tipis, lebar), warna latar (putih, krem, hitam, atau warna dari tone), dan sudut bingkai.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-05</td><td>Jumlah foto tidak pas dengan template: tawarkan menambah slide, mengganti tata letak, atau menyisakan foto untuk carousel berikutnya.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-06</td><td>Kanvas selalu berukuran tepat jumlah slide × lebar slide (misalnya 3240 × 1350 px), sehingga potongan jatuh di piksel bulat tanpa penskalaan ulang.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-07</td><td>Garis potong terlihat sebagai garis putus-putus selama menyusun dan bisa disembunyikan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-08</td><td>Peringatan bila wajah jatuh tepat di garis potong (zona aman 60 px di kiri dan kanan setiap sambungan), atau bila resolusi foto terlalu kecil untuk bingkainya.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-09</td><td>Ganti rasio (4:5, 3:4, 1:1) kapan saja; tata letak menyesuaikan tanpa ada foto yang hilang.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-10</td><td>Pratinjau geser seperti di feed, plus pratinjau potongan grid profil untuk slide pertama.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-11</td><td>Semua foto di carousel otomatis memakai tone proyek, kecuali dikecualikan.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-12</td><td>Siap posting: simpan semua slide ke album Seirama dengan nama berurutan, atau simpan hanya slide yang berubah. Lalu tawarkan membuka Instagram.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-13</td><td>Simpan susunan sendiri sebagai template album pribadi.</td><td><span class="tag s">Sebaiknya</span></td></tr>
+    <tr><td>C-14</td><td>Posting langsung lewat API Instagram (butuh akun Bisnis atau Kreator) dan ekspor video panorama yang bergulir.</td><td><span class="tag c">Versi 2</span></td></tr>
    </tbody>
   </table></div>
  </div>
 </section>
 
-<section class="band" id="alur">
+<section class="band alt" id="alur">
  <div class="wrap">
-  <h2>Satu alur dengan satu percabangan: foto satuan atau carousel</h2>
-  <p class="lead">Langkah biru berjalan otomatis tanpa layar tunggu. Pengguna hanya mengambil tiga keputusan: foto mana, tone apa, dan jadi apa.</p>
+  <h2>Dua alur: membuat tone sekali, lalu memakainya berulang kali</h2>
+  <p class="lead">Langkah biru berjalan otomatis tanpa layar tunggu. Alur pertama dilakukan sesekali saat kamu menemukan foto yang warnanya kamu suka. Alur kedua dilakukan setiap kali mau posting.</p>
+  <h3>Alur 1: membuat tone dari foto referensi</h3>
+  <div class="flow">
+   <div class="st"><b>Buka Tone</b><p>Tab Tone, ketuk Tone baru dari foto. Bisa juga dari lembar bagikan iOS.</p></div>
+   <div class="st"><b>Pilih referensi</b><p>Foto dari galeri, file, atau tangkapan layar dari Instagram dan Pinterest.</p></div>
+   <div class="st auto"><b>Baca tone</b><p>Area foto dipotong dari tangkapan layar, lalu sidik tone dibaca dan langsung dicoba ke 3 fotomu.</p></div>
+   <div class="st"><b>Beri nama dan simpan</b><p>Setel bila perlu, beri nama, simpan. Tandai sebagai Tone akun bila ingin jadi bawaan.</p></div>
+  </div>
+  <h3>Alur 2: dari foto baru sampai siap posting</h3>
   <div class="flow">
    <div class="st"><b>Impor</b><p>Ketuk +, pilih foto dari Foto. Urutan pilihan menjadi urutan awal.</p></div>
    <div class="st auto"><b>Analisis</b><p>Normalisasi cahaya dan deteksi kulit berjalan di latar saat thumbnail muncul.</p></div>
@@ -453,8 +588,8 @@ footer{font-size:14px;color:var(--sub)}
     <div class="st"><b>Bagikan</b><p>Lembar bagikan iOS terbuka dengan foto terpilih.</p></div>
    </div></div>
    <div class="lane"><h4>Cabang B: carousel</h4><div class="flow">
-    <div class="st"><b>Template</b><p>Pilih salah satu dari 4 template; foto terisi otomatis.</p></div>
-    <div class="st"><b>Atur</b><p>Seret, perbesar, ganti rasio dan jumlah slide.</p></div>
+    <div class="st"><b>Template album</b><p>Pilih album jadi atau mulai dari kosong; foto terisi otomatis.</p></div>
+    <div class="st"><b>Atur per slide</b><p>Ganti tata letak tiap slide (1 sampai 4 foto), seret, perbesar, ganti rasio.</p></div>
     <div class="st auto"><b>Potong</b><p>Kanvas dipotong per slide sesuai aturan Instagram.</p></div>
     <div class="st"><b>Posting</b><p>Simpan berurutan, lalu buka Instagram.</p></div>
    </div></div>
@@ -463,6 +598,8 @@ footer{font-size:14px;color:var(--sub)}
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>Keadaan</th><th>Perilaku aplikasi</th></tr></thead>
    <tbody>
+    <tr><td>Referensi tidak cocok</td><td>Hitam putih, terlalu gelap, atau terlalu kecil: tampilkan peringatan singkat dan tetap izinkan menyimpan.</td></tr>
+    <tr><td>Belum ada tone tersimpan</td><td>Tone akun memakai preset Senja; tab Tone menawarkan membuat tone dari foto.</td></tr>
     <tr><td>Pustaka kosong</td><td>Satu ilustrasi kecil dan tombol Pilih foto; tidak ada tur pengenalan bertingkat.</td></tr>
     <tr><td>Akses Foto terbatas</td><td>Hormati pilihan akses terbatas iOS; tawarkan menambah foto, jangan memaksa akses penuh.</td></tr>
     <tr><td>Foto iCloud belum terunduh</td><td>Thumbnail tampil dengan cincin kemajuan; foto lain tetap bisa diedit.</td></tr>
@@ -475,9 +612,9 @@ footer{font-size:14px;color:var(--sub)}
  </div>
 </section>
 
-<section class="band alt" id="ui">
+<section class="band" id="ui">
  <div class="wrap">
-  <h2>Lima layar inti, dengan kaca hanya di atas foto</h2>
+  <h2>Enam layar inti, dengan kaca hanya di atas foto</h2>
   <p class="lead">Foto memenuhi layar; kontrol mengambang sebagai kaca di lapisan atasnya. Geser deretan ini untuk melihat semua layar.</p>
   <div class="phones" id="phones">
 
@@ -498,6 +635,23 @@ footer{font-size:14px;color:var(--sub)}
      <div class="tabbar"><div class="tabs g"><span class="on"><svg><use href="#i-grid"/></svg>Proyek</span><span><svg><use href="#i-tone"/></svg>Tone</span><span><svg><use href="#i-gear"/></svg>Pengaturan</span></div><div class="fab g"><svg><use href="#i-plus"/></svg></div></div>
     </div></div>
     <figcaption><b>Beranda</b>Proyek terbaru di atas. Tab bar dan tombol + berupa kaca yang melayang di atas konten.</figcaption>
+   </figure>
+
+   <figure>
+    <div class="phone"><div class="scr">
+     <div class="sb"><span>9:41</span><i></i></div>
+     <div class="pad">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;font-size:11.5px"><span style="color:#0071e3">Batal</span><b>Tone baru</b><span style="color:#0071e3;font-weight:600">Simpan</span></div>
+      <div class="ph" data-s="beach" data-p="senja" style="margin-top:10px;aspect-ratio:4/3.4;border-radius:14px"></div>
+      <div style="font-size:10.5px;color:#6e6e73;margin-top:8px">Sidik tone</div>
+      <div class="swm"><span style="background:#3f4a46"></span><span style="background:#c98a5e"></span><span style="background:#f3dcc0"></span></div>
+      <div style="font-size:10.5px;color:#6e6e73">Pratinjau di fotomu</div>
+      <div class="mini3"><div class="ph" data-s="street" data-p="senja"></div><div class="ph" data-s="person" data-p="senja"></div><div class="ph" data-s="plant" data-p="senja"></div></div>
+      <div class="fld">Lombok sore</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:11.5px"><span>Jadikan Tone akun</span><span style="width:34px;height:20px;border-radius:10px;background:#34c759;position:relative"><span style="position:absolute;right:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff"></span></span></div>
+     </div>
+    </div></div>
+    <figcaption><b>Tone dari foto</b>Referensi di atas, sidik tone di tengah, dan pratinjau langsung di tiga fotomu sendiri sebelum disimpan.</figcaption>
    </figure>
 
    <figure>
@@ -534,20 +688,28 @@ footer{font-size:14px;color:var(--sub)}
      <div class="pad">
       <div class="lt">Carousel</div>
       <div class="mseg" style="background:#e3e3e8"><span>1:1</span><span class="on">4:5</span><span>3:4</span></div>
-      <div class="pano" style="aspect-ratio:2.4"><svg><use href="#pano"/></svg><span class="cut" style="left:33.33%"></span><span class="cut" style="left:66.66%"></span></div>
-      <div class="thumbs"><span>1</span><span>2</span><span>3</span><span class="add">+</span></div>
+      <div style="aspect-ratio:2.4;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:10px;overflow:hidden;position:relative">
+       <div style="padding:5px;display:grid"><div class="ph" data-s="beach" data-p="senja" style="aspect-ratio:auto;border-radius:3px"></div></div>
+       <div style="padding:5px;display:grid;grid-template-columns:1fr 1fr;gap:4px;outline:2px solid #0071e3;outline-offset:-2px"><div class="ph" data-s="cafe" data-p="senja" style="aspect-ratio:auto;border-radius:3px"></div><div class="ph" data-s="plant" data-p="senja" style="aspect-ratio:auto;border-radius:3px"></div></div>
+       <div style="padding:5px;display:grid"><div class="ph" data-s="mount" data-p="senja" style="aspect-ratio:auto;border-radius:3px"></div></div>
+       <span class="cut" style="left:33.33%;border-color:#0071e3"></span><span class="cut" style="left:66.66%;border-color:#0071e3"></span>
+      </div>
+      <div class="thumbs"><span>1</span><span style="background:#0071e3;color:#fff">2</span><span>3</span><span class="add">+</span></div>
      </div>
      <div class="sheet g" style="color:#1d1d1f">
-      <b style="font-size:12px">Template</b>
-      <div class="tpl">
-       <div><div class="mini"><b style="grid-column:1/7"></b></div>Panorama</div>
-       <div><div class="mini"><b style="grid-column:1/4"></b><b class="lt2"></b><b></b><b class="lt2"></b></div>Utama dan detail</div>
-       <div><div class="mini"><b></b><b class="lt2"></b><b></b><b class="lt2"></b><b></b><b class="lt2"></b></div>Kolase</div>
-       <div><div class="mini"><b class="lt2" style="grid-column:1/3"></b><b style="grid-column:3/7"></b></div>Pembuka cerita</div>
+      <b style="font-size:12px">Tata letak slide 2</b>
+      <div class="mls">
+       <div class="ml"><b></b></div>
+       <div class="ml on" style="grid-template-columns:1fr 1fr"><b></b><b></b></div>
+       <div class="ml" style="grid-template-rows:1fr 1fr"><b></b><b></b></div>
+       <div class="ml" style="grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr"><b style="grid-row:1/3"></b><b></b><b></b></div>
+       <div class="ml" style="grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr"><b></b><b></b><b></b><b></b></div>
+       <div class="ml" style="padding:6px 6px 10px"><b></b></div>
       </div>
+      <div style="display:flex;justify-content:space-between;margin-top:10px;font-size:10.5px;color:#3a3a3c"><span>Jarak: tipis</span><span>Latar: putih</span><span style="color:#0071e3;font-weight:600">Album jadi</span></div>
      </div>
     </div></div>
-    <figcaption><b>Penyusun carousel</b>Kanvas memanjang dengan garis potong putus-putus. Template di lembar kaca bawah.</figcaption>
+    <figcaption><b>Penyusun carousel</b>Ketuk satu slide, lalu pilih tata letaknya: 1, 2, 3, atau 4 foto, atau berbingkai. Garis potong biru putus-putus.</figcaption>
    </figure>
 
    <figure>
@@ -584,7 +746,7 @@ footer{font-size:14px;color:var(--sub)}
  </div>
 </section>
 
-<section class="band" id="desain">
+<section class="band alt" id="desain">
  <div class="wrap">
   <h2>Terasa seperti aplikasi bawaan iPhone, bukan aplikasi AI</h2>
   <p class="lead">Mengikuti Human Interface Guidelines dan material Liquid Glass di iOS 26. Kecerdasan bekerja diam-diam; yang terlihat hanya foto yang lebih bagus.</p>
@@ -622,7 +784,7 @@ footer{font-size:14px;color:var(--sub)}
  </div>
 </section>
 
-<section class="band alt" id="nfr">
+<section class="band" id="nfr">
  <div class="wrap">
   <h2>Semua diproses di iPhone: cepat, pribadi, dan jalan tanpa internet</h2>
   <div class="fig-row">
@@ -639,14 +801,14 @@ footer{font-size:14px;color:var(--sub)}
  </div>
 </section>
 
-<section class="band" id="rencana">
+<section class="band alt" id="rencana">
  <div class="wrap">
   <h2>Tiga fase, dimulai dari kebutuhanmu sendiri</h2>
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>Fase</th><th>Isi</th><th>Selesai bila</th></tr></thead>
    <tbody>
-    <tr><td>1. MVP</td><td>Impor, mesin tone dengan 6 preset, tinjau batch, carousel panorama dan 3 template lain, ekspor berurutan.</td><td>Kamu memakai Seirama untuk semua posting selama 4 minggu.</td></tr>
-    <tr><td>2. Personal</td><td>Tone dari foto referensi, perencana feed, teks di template, sinkronisasi iCloud, iPad.</td><td>10 sampai 20 penguji TestFlight memakai minimal sekali seminggu.</td></tr>
+    <tr><td>1. MVP</td><td>Impor, mesin tone dengan 6 preset, tone dari foto referensi, tinjau batch, carousel dengan pustaka tata letak per slide dan 6 album jadi, ekspor berurutan.</td><td>Kamu memakai Seirama untuk semua posting selama 4 minggu.</td></tr>
+    <tr><td>2. Personal</td><td>Tone dari beberapa referensi, perencana feed, teks dan stiker di template, ekstensi berbagi, sinkronisasi iCloud, iPad.</td><td>10 sampai 20 penguji TestFlight memakai minimal sekali seminggu.</td></tr>
     <tr><td>3. Terbit</td><td>Posting langsung lewat API Instagram, paket preset tambahan, Android bila dibutuhkan.</td><td>Rilis di App Store dengan model bisnis yang dipilih.</td></tr>
    </tbody>
   </table></div>
@@ -658,9 +820,32 @@ footer{font-size:14px;color:var(--sub)}
     <tr><td>Kompresi Instagram</td><td>Sambungan panorama terlihat</td><td>Potong di piksel bulat, sRGB, kualitas 92, di bawah 8 MB.</td></tr>
     <tr><td>Foto ekstrem (malam, neon)</td><td>Normalisasi gagal</td><td>Batasi koreksi maksimum dan tandai untuk dicek.</td></tr>
     <tr><td>Kulit bergeser</td><td>Hasil terlihat tidak alami</td><td>Masker kulit dengan batas rentang rona.</td></tr>
+    <tr><td>Referensi dari foto orang lain</td><td>Kekhawatiran hak cipta</td><td>Hanya statistik warna yang disimpan; foto referensi tidak pernah diekspor atau dibagikan.</td></tr>
+    <tr><td>Tone referensi terbawa warna benda</td><td>Hasil berlebihan</td><td>Netralkan referensi dulu, batasi besar pergeseran, intensitas bawaan 80.</td></tr>
+    <tr><td>Terlalu mirip SCRL</td><td>Sulit dibedakan</td><td>Tone sebagai inti produk; tata letak dan template dirancang sendiri.</td></tr>
     <tr><td>Akses API Instagram</td><td>Posting langsung tidak tersedia untuk akun pribadi</td><td>MVP memakai simpan lalu buka Instagram.</td></tr>
    </tbody>
   </table></div>
+ </div>
+</section>
+
+<section class="band" id="riset">
+ <div class="wrap">
+  <h2>Riset: SCRL unggul di tata letak, aplikasi lain di pencocokan warna, belum ada yang menggabungkan keduanya</h2>
+  <p class="lead">Berdasarkan listing App Store dan ulasan publik per Desember 2026. Halaman App Store tidak bisa dibuka langsung dari lingkungan riset ini, jadi rincian di bawah berasal dari hasil pencarian dan perlu dicek ulang di aplikasinya.</p>
+  <div class="tw scroll"><table class="stack">
+   <thead><tr><th>Aplikasi</th><th>Yang ditawarkan</th><th>Pelajaran untuk Seirama</th></tr></thead>
+   <tbody>
+    <tr><td>SCRL (Appostrophe)</td><td>Satu kanvas horizontal yang bisa digulir dan dipotong jadi slide; ratusan template kolase pilihan; grid, carousel panorama, dan kanvas bebas; posting langsung ke Instagram dan TikTok; ekspor video panorama bergulir; langganan mingguan dan tahunan dengan uji coba 7 hari.</td><td>Kanvas tunggal terbukti disukai. Ambil: tata letak per slide dan album jadi. Perbaiki keluhan pengguna: tidak bisa menyimpan hanya slide yang berubah. Kanvas kosong terasa mengintimidasi bagi pengguna baru, jadi mulai dari album jadi.</td></tr>
+    <tr><td>HyperLuts, CineCube, VideoLUT</td><td>Mencocokkan warna dari foto referensi dan mengekspor LUT (.cube) untuk editor video.</td><td>Teknik tersedia, tetapi ditujukan untuk editor profesional dengan banyak penggeser.</td></tr>
+    <tr><td>Teal, Colorby</td><td>Mengambil color grading dari foto yang disukai dan menyimpannya sebagai preset; Teal juga punya pratinjau feed Instagram.</td><td>Pesaing terdekat untuk fitur tone. Bedakan dengan normalisasi cahaya sebelum tone, dan carousel di aplikasi yang sama.</td></tr>
+   </tbody>
+  </table></div>
+  <div class="cols">
+   <div class="card"><h3>Posisi Seirama</h3><p>Aplikasi tata letak memperlakukan warna sebagai filter tambahan. Aplikasi pencocok warna berhenti di satu foto. Seirama menjadikan tone sebagai identitas akun, lalu membawa tone itu ke setiap foto dan setiap carousel.</p></div>
+   <div class="card"><h3>Yang tidak kita tiru</h3><p>Nama, tampilan, ikon, dan template SCRL. Semua tata letak Seirama dirancang sendiri dan mengikuti gaya iOS, bukan gaya aplikasi pesaing.</p></div>
+  </div>
+  <p class="small src" style="margin-top:14px">Sumber: <a href="https://apps.apple.com/us/app/scrl/id1289057196">SCRL di App Store</a>, <a href="https://play.google.com/store/apps/details?id=com.appostrophe.scrl&amp;hl=en_US">SCRL di Google Play</a>, <a href="https://zettelphotography.com/2024/09/01/how-to-use-the-scrl-app-to-create-a-seamless-instagram-post/">panduan SCRL (Zettel Photography)</a>, <a href="https://captionsland.com/scrl-app/">panduan SCRL (Captionsland)</a>, <a href="https://www.producthunt.com/products/scrl-v4-collages-for-instagram">SCRL di Product Hunt</a>, <a href="https://apps.apple.com/us/app/hyperluts/id6761528063">HyperLuts</a>, <a href="https://apps.apple.com/us/app/id6755341620">Teal</a>, <a href="https://apps.apple.com/app/id6832496249">CineCube</a>, <a href="https://apps.apple.com/app/id6746359965">Colorby</a>, <a href="https://apps.apple.com/au/app/videolut/id1082340556">VideoLUT</a>.</p>
  </div>
 </section>
 
@@ -673,7 +858,9 @@ footer{font-size:14px;color:var(--sub)}
     <tr><td>Platform awal</td><td>iPhone saja (SwiftUI, Core Image, Metal)</td><td>Gaya Apple dan Liquid Glass paling tepat di native iOS.</td></tr>
     <tr><td>Cara posting</td><td>Simpan lalu buka Instagram</td><td>API posting langsung hanya untuk akun Bisnis atau Kreator dan butuh tinjauan Meta.</td></tr>
     <tr><td>Preset bawaan</td><td>6 preset di atas</td><td>Cukup beragam tanpa membuat bingung; kirim contoh feed favoritmu untuk disesuaikan.</td></tr>
-    <tr><td>Preset dari foto referensi</td><td>Versi 2</td><td>Butuh kalibrasi tambahan; versi 1 membuktikan mesin dasar dulu.</td></tr>
+    <tr><td>Tone dari foto referensi</td><td>Masuk versi 1, satu referensi per tone</td><td>Ini cara utama kamu menentukan tone; gabungan beberapa referensi di versi 2.</td></tr>
+    <tr><td>Berbagi tone</td><td>Pribadi di versi 1</td><td>Berbagi tone sebagai file atau tautan bisa jadi fitur komunitas di versi 2.</td></tr>
+    <tr><td>Jumlah template</td><td>20 tata letak per slide dan 6 album jadi</td><td>Cukup untuk 1 sampai 4 foto per slide; SCRL punya ratusan, tetapi kita bersaing di tone, bukan jumlah.</td></tr>
     <tr><td>Dukungan RAW</td><td>Ya, ProRAW dan DNG</td><td>Ruang koreksi jauh lebih besar untuk foto dengan cahaya sulit.</td></tr>
     <tr><td>Model bisnis</td><td>Pribadi dulu; nanti gratis dengan 2 preset, langganan untuk semua</td><td>Diputuskan sebelum fase 3.</td></tr>
     <tr><td>Nama aplikasi</td><td>Seirama</td><td>Nama kerja dari kata yang kamu pakai; cek ketersediaan di App Store.</td></tr>
@@ -683,10 +870,11 @@ footer{font-size:14px;color:var(--sub)}
  </div>
 </section>
 
-<footer class="band" style="padding-block:28px"><div class="wrap">Seirama, dokumen kebutuhan bisnis draf 0.1. Foto dan feed di halaman ini adalah ilustrasi.</div></footer>
+<footer class="band" style="padding-block:28px"><div class="wrap">Seirama, dokumen kebutuhan bisnis draf 0.2. Foto dan feed di halaman ini adalah ilustrasi.</div></footer>
 
 <script>
 {
+const $=id=>document.getElementById(id);
 const P=[
  {k:'senja',n:'Senja',f:'saturate(1.18) contrast(1.12) sepia(.14) brightness(.96)',t:'#ff8f40',o:.34,ch:'Hangat keemasan, bayangan sedikit hijau toska',use:'Pantai, perjalanan, sore hari'},
  {k:'pagi',n:'Pagi',f:'brightness(1.04) contrast(.9) saturate(.85)',t:'#ffd9b8',o:.4,ch:'Terang dan lapang, kontras lembut',use:'Kafe, interior, gaya hidup'},
@@ -712,7 +900,8 @@ after.innerHTML=S.map(x=>tile(x.s,'')).join('');
 [...before.children].forEach((el,i)=>paint(el,S[i].f,S[i].t,S[i].o));
 const seg=document.getElementById('presetSeg');
 seg.innerHTML=P.map(p=>`<button type="button" data-k="${p.k}" aria-pressed="false">${p.n}</button>`).join('');
-const setP=k=>{const p=byK[k];[...after.children].forEach(el=>paint(el,p.f,p.t,p.o));seg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));document.getElementById('afterLbl').textContent='tone '+p.n;document.getElementById('presetDesc').textContent=p.ch;try{localStorage.setItem('seirama-p',k)}catch(e){}};
+let curP='senja',onTone=()=>{};
+const setP=k=>{const p=byK[k];curP=k;[...after.children].forEach(el=>paint(el,p.f,p.t,p.o));seg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));document.getElementById('afterLbl').textContent='tone '+p.n;document.getElementById('presetDesc').textContent=p.ch;try{localStorage.setItem('seirama-p',k)}catch(e){}onTone()};
 seg.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setP(b.dataset.k)});
 let saved='senja';try{saved=localStorage.getItem('seirama-p')||'senja'}catch(e){}
 setP(byK[saved]?saved:'senja');
@@ -733,35 +922,84 @@ document.getElementById('phPrev').addEventListener('click',()=>stepPh(-1));
 document.getElementById('phNext').addEventListener('click',()=>stepPh(1));
 
 /* carousel lab */
-const R=[{k:'1:1',w:1080,h:1080},{k:'4:5',w:1080,h:1350},{k:'3:4',w:1080,h:1440}];
-let r=R[1],n=3,cur=0;
-const rSeg=document.getElementById('ratioSeg'),canvas=document.getElementById('canvas'),slides=document.getElementById('slides'),dots=document.getElementById('dots');
-rSeg.innerHTML=R.map(x=>`<button type="button" data-k="${x.k}" aria-pressed="${x===r}">${x.k}</button>`).join('');
+const RT=[{k:'1:1',w:1080,h:1080},{k:'4:5',w:1080,h:1350},{k:'3:4',w:1080,h:1440}];
+const GP=[{k:'Tanpa jarak',v:0},{k:'Tipis',v:32},{k:'Lebar',v:72}];
+const BG=[{k:'Putih',v:'#ffffff'},{k:'Krem',v:'#f1e9dc'},{k:'Hitam',v:'#111111'}];
+const SC=['beach','cafe','mount','street','plant','person','cafe','beach'];
+const T=[
+ {k:'album',n:'Album liburan',d:'1 foto, 2 foto, panorama 2 slide, lalu 3 foto.',n2:5,c:[[0,0,1,1],[1,0,.5,1],[1.5,0,.5,1],[2,0,2,1,'pano'],[4,0,.58,1],[4.58,0,.42,.5],[4.58,.5,.42,.5]]},
+ {k:'satu',n:'Satu per slide',d:'Satu foto di tiap slide. Pakai jarak untuk efek bingkai.',n2:4,c:[[0,0,1,1],[1,0,1,1],[2,0,1,1],[3,0,1,1]]},
+ {k:'dua',n:'Berdua',d:'Dua foto per slide, kiri-kanan atau atas-bawah.',n2:3,c:[[0,0,.5,1],[.5,0,.5,1],[1,0,1,.5],[1,.5,1,.5],[2,0,.5,1],[2.5,0,.5,1]]},
+ {k:'grid',n:'Berempat',d:'Grid 2 × 2 dan satu besar dengan tiga kecil.',n2:2,c:[[0,0,.5,.5],[.5,0,.5,.5],[0,.5,.5,.5],[.5,.5,.5,.5],[1,0,1,.62],[1,.62,.34,.38],[1.34,.62,.33,.38],[1.67,.62,.33,.38]]},
+ {k:'lintas',n:'Lintas sambungan',d:'Foto menjembatani slide agar orang terdorong menggeser.',n2:3,c:[[.06,.07,.6,.58],[.5,.5,.8,.43],[1.42,.08,.9,.55],[2.2,.58,.72,.35]]},
+ {k:'pano',n:'Panorama',d:'Satu foto lebar membentang di semua slide.',n2:3,c:[[0,0,3,1,'pano']]}
+];
+let rt=RT[1],gp=GP[1],bg=BG[0],tp=T[0],cur=0;
+const canvas=$('canvas'),slides=$('slides'),dots=$('dots'),tplPick=$('tplPick');
+const segInit=(el,arr,sel,cb)=>{el.innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${x===sel}">${x.k}</button>`).join('');el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(arr[+b.dataset.i]);renderLab()})};
+segInit($('ratioSeg'),RT,rt,x=>rt=x);segInit($('gapSeg'),GP,gp,x=>gp=x);segInit($('bgSeg'),BG,bg,x=>bg=x);
+const tplMini=t=>{const W=t.n2*4,H=5;let h=t.c.map(([x,y,w,hh])=>`<b style="left:calc(${x/t.n2*100}% + 2px);top:calc(${y*100}% + 2px);width:calc(${w/t.n2*100}% - 4px);height:calc(${hh*100}% - 4px)"></b>`).join('');for(let i=1;i<t.n2;i++)h+=`<span class="cut" style="left:${i/t.n2*100}%"></span>`;return `<div class="tmini">${h}</div>`};
+tplPick.innerHTML=T.map((t,i)=>`<button type="button" class="tplc" data-i="${i}" aria-pressed="${t===tp}">${tplMini(t)}<b class="n">${t.n}</b><span>${t.d}</span></button>`).join('');
+tplPick.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tp=T[+b.dataset.i];tplPick.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderLab()});
 const fmt=v=>v.toLocaleString('id-ID');
+const cellsHTML=()=>{const n=tp.n2,W=rt.w*n,H=rt.h,g=gp.v/2,p=byK[curP];let si=0;return tp.c.map(([x,y,w,h,sc])=>{const s=sc||SC[si++%SC.length];const cw=w*rt.w-2*g,ch=h*rt.h-2*g;return `<div class="cell" style="left:${(x*rt.w+g)/W*100}%;top:${(y*rt.h+g)/H*100}%;width:${cw/W*100}%;height:${ch/H*100}%"><svg viewBox="0 0 ${cw.toFixed(0)} ${ch.toFixed(0)}" preserveAspectRatio="none" style="filter:${p.f}"><use href="#${s}" width="${cw.toFixed(0)}" height="${ch.toFixed(0)}"/></svg><i style="background:${p.t};opacity:${p.o}"></i></div>`}).join('')};
 const renderLab=()=>{
- const W=r.w*n,H=r.h;
+ const n=tp.n2,W=rt.w*n,H=rt.h,cells=cellsHTML();
  canvas.style.aspectRatio=`${W} / ${H}`;
- let h=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><use href="#pano" width="${W}" height="${H}"/></svg>`;
- for(let i=1;i<n;i++)h+=`<span class="cut" style="left:${i/n*100}%"></span>`;
+ let h=`<div style="position:absolute;inset:0;background:${bg.v}">${cells}</div>`;
+ for(let i=1;i<n;i++)h+=`<span class="cut" style="left:${i/n*100}%;border-color:${bg.k==='Putih'||bg.k==='Krem'?'#0071e3':'rgba(255,255,255,.9)'}"></span>`;
  for(let i=0;i<n;i++)h+=`<span class="lbl" style="left:${(i+.5)/n*100}%">${i+1}</span>`;
  canvas.innerHTML=h;
- document.getElementById('spec').innerHTML=`Kanvas <b>${fmt(W)} × ${fmt(H)} px</b> dipotong menjadi <b>${n} slide ${fmt(r.w)} × ${fmt(r.h)} px</b>`;
- document.getElementById('nOut').textContent=n+' slide';
- slides.innerHTML=Array.from({length:n},(_,i)=>`<div class="slide" style="aspect-ratio:${r.w} / ${r.h}"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="width:${n*100}%;left:${-i*100}%"><use href="#pano" width="${W}" height="${H}"/></svg></div>`).join('');
+ $('spec').innerHTML=`${tp.n}: kanvas <b>${fmt(W)} × ${fmt(H)} px</b> dipotong menjadi <b>${n} slide ${fmt(rt.w)} × ${fmt(rt.h)} px</b>`;
+ slides.innerHTML=Array.from({length:n},(_,i)=>`<div class="slide" style="aspect-ratio:${rt.w} / ${rt.h}"><div style="position:absolute;top:0;height:100%;width:${n*100}%;left:${-i*100}%;background:${bg.v}">${cells}</div></div>`).join('');
  dots.innerHTML=Array.from({length:n},(_,i)=>`<i class="${i===0?'on':''}"></i>`).join('');
  const d=new Date(),p2=v=>String(v).padStart(2,'0'),stamp=`${d.getFullYear()}${p2(d.getMonth()+1)}${p2(d.getDate())}`,nn=p2(n);
- document.getElementById('files').textContent=Array.from({length:n},(_,i)=>`seirama_${stamp}_${p2(i+1)}dari${nn}.jpg`).join('  ');
+ $('files').textContent=Array.from({length:n},(_,i)=>`seirama_${stamp}_${p2(i+1)}dari${nn}.jpg`).join('  ');
  cur=0;slides.scrollLeft=0;
 };
-const go=i=>{cur=Math.max(0,Math.min(n-1,i));slides.scrollTo({left:cur*slides.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
-slides.addEventListener('scroll',()=>{const i=Math.round(slides.scrollLeft/Math.max(1,slides.clientWidth));if(i!==cur){cur=i}[...dots.children].forEach((d,j)=>d.className=j===i?'on':'')});
+const go=i=>{const n=tp.n2;cur=Math.max(0,Math.min(n-1,i));slides.scrollTo({left:cur*slides.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+slides.addEventListener('scroll',()=>{const i=Math.round(slides.scrollLeft/Math.max(1,slides.clientWidth));cur=i;[...dots.children].forEach((d,j)=>d.className=j===i?'on':'')});
 slides.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(cur+1);e.preventDefault()}if(e.key==='ArrowLeft'){go(cur-1);e.preventDefault()}});
-document.getElementById('prev').addEventListener('click',()=>go(cur-1));
-document.getElementById('next').addEventListener('click',()=>go(cur+1));
-rSeg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;r=R.find(x=>x.k===b.dataset.k);rSeg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderLab()});
-document.getElementById('minus').addEventListener('click',()=>{if(n>2){n--;renderLab()}});
-document.getElementById('plus').addEventListener('click',()=>{if(n<6){n++;renderLab()}});
+$('prev').addEventListener('click',()=>go(cur-1));
+$('next').addEventListener('click',()=>go(cur+1));
+onTone=renderLab;
 renderLab();
+
+/* tone from reference photo: real CIELAB statistics transfer */
+const MAX=720,lin=new Float32Array(256);
+for(let i=0;i<256;i++){const c=i/255;lin[i]=c<=.04045?c/12.92:((c+.055)/1.055)**2.4}
+const ff=t=>t>.008856?Math.cbrt(t):7.787*t+16/116;
+const fi=t=>{const t3=t*t*t;return t3>.008856?t3:(t-16/116)/7.787};
+const gam=c=>{c=c<=.0031308?12.92*c:1.055*c**(1/2.4)-.055;return c<0?0:c>1?255:c*255};
+const toLab=d=>{const o=new Float32Array(d.length/4*3);for(let i=0,j=0;i<d.length;i+=4,j+=3){const r=lin[d[i]],g=lin[d[i+1]],b=lin[d[i+2]];const x=ff((.4124*r+.3576*g+.1805*b)/.95047),y=ff(.2126*r+.7152*g+.0722*b),z=ff((.0193*r+.1192*g+.9505*b)/1.08883);o[j]=116*y-16;o[j+1]=500*(x-y);o[j+2]=200*(y-z)}return o};
+const labRgb=(L,a,b)=>{const fy=(L+16)/116,X=.95047*fi(a/500+fy),Y=fi(fy),Z=1.08883*fi(fy-b/200);return[gam(3.2406*X-1.5372*Y-.4986*Z),gam(-.9689*X+1.8758*Y+.0415*Z),gam(.0557*X-.204*Y+1.057*Z)]};
+const stats=lab=>{const n=lab.length/3,mu=[0,0,0],sd=[0,0,0];for(let i=0;i<lab.length;i+=3){mu[0]+=lab[i];mu[1]+=lab[i+1];mu[2]+=lab[i+2]}for(let k=0;k<3;k++)mu[k]/=n;for(let i=0;i<lab.length;i+=3)for(let k=0;k<3;k++){const d=lab[i+k]-mu[k];sd[k]+=d*d}for(let k=0;k<3;k++)sd[k]=Math.sqrt(sd[k]/n)||1;const z=[[0,0,0,0],[0,0,0,0],[0,0,0,0]],lo=mu[0]-sd[0]*.43,hi=mu[0]+sd[0]*.43;for(let i=0;i<lab.length;i+=3){const k=lab[i]<lo?0:lab[i]>hi?2:1;z[k][0]+=lab[i];z[k][1]+=lab[i+1];z[k][2]+=lab[i+2];z[k][3]++}const pal=z.map(q=>q[3]?labRgb(q[0]/q[3],q[1]/q[3],q[2]/q[3]).map(Math.round):[128,128,128]);return{mu,sd,pal}};
+const cl=(v,lo,hi)=>v<lo?lo:v>hi?hi:v;
+const rgbStr=c=>`rgb(${c[0]},${c[1]},${c[2]})`;
+const refCv=$('refCv'),tgtCv=$('tgtCv'),outCv=$('outCv'),amt=$('amt'),errEl=$('refErr');
+let refS=null,tgt=null,active=null,activeName='',tones=[];
+try{tones=JSON.parse(localStorage.getItem('seirama-tones')||'[]');if(!Array.isArray(tones))tones=[]}catch(e){tones=[]}
+const draw=(cv,img)=>{const s=Math.min(1,MAX/Math.max(img.naturalWidth||img.width,img.naturalHeight||img.height));const w=Math.max(1,Math.round((img.naturalWidth||img.width)*s)),h=Math.max(1,Math.round((img.naturalHeight||img.height)*s));cv.width=w;cv.height=h;const c=cv.getContext('2d',{willReadFrequently:true});c.drawImage(img,0,0,w,h);return c};
+const cast=(c,col,al,mode)=>{c.globalCompositeOperation=mode;c.globalAlpha=al;c.fillStyle=col;c.fillRect(0,0,c.canvas.width,c.canvas.height);c.globalCompositeOperation='source-over';c.globalAlpha=1};
+let pend=0;
+const apply=()=>{if(pend)return;pend=requestAnimationFrame(()=>{pend=0;if(!tgt||!active)return;const k=amt.value/100,src=tgt.img.data,lab=tgt.lab,ts=tgt.st,rs=active;outCv.width=tgtCv.width;outCv.height=tgtCv.height;const oc=outCv.getContext('2d'),out=oc.createImageData(outCv.width,outCv.height),d=out.data;const rL=cl(rs.sd[0]/ts.sd[0],.7,1.4),ra=cl(rs.sd[1]/ts.sd[1],.5,1.6),rb=cl(rs.sd[2]/ts.sd[2],.5,1.6),mL=ts.mu[0]+(rs.mu[0]-ts.mu[0])*.5;for(let i=0,j=0;j<lab.length;i+=4,j+=3){const c=labRgb(cl((lab[j]-ts.mu[0])*rL+mL,0,100),(lab[j+1]-ts.mu[1])*ra+rs.mu[1],(lab[j+2]-ts.mu[2])*rb+rs.mu[2]);d[i]=src[i]+(c[0]-src[i])*k;d[i+1]=src[i+1]+(c[1]-src[i+1])*k;d[i+2]=src[i+2]+(c[2]-src[i+2])*k;d[i+3]=255}oc.putImageData(out,0,0);$('outLbl').textContent=activeName})};
+const showSw=st=>{const names=['Bayangan','Tengah','Sorotan'];$('refSw').innerHTML=st.pal.map((c,i)=>`<span style="background:${rgbStr(c)}">${names[i]}</span>`).join('')};
+const renderSaved=()=>{const el=$('saved');const items=[{n:'Dari referensi',st:refS,ref:true}].concat(tones.map(t=>({n:t.n,st:t})));el.innerHTML=items.map((t,i)=>t.st?`<button type="button" data-i="${i}" aria-pressed="${t.st===active}"><i>${t.st.pal.map(c=>`<b style="background:${rgbStr(c)}"></b>`).join('')}</i></button>`:'').join('');[...el.children].forEach(b=>{const t=items[+b.dataset.i];b.append(document.createTextNode(t.n))});el._items=items};
+$('saved').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=$('saved')._items[+b.dataset.i];active=t.st;activeName=t.ref?'Tone dari referensi':'Tone tersimpan: '+t.n;renderSaved();apply()});
+const setRef=c=>{try{const lab=toLab(c.getImageData(0,0,c.canvas.width,c.canvas.height).data);refS=stats(lab);showSw(refS);active=refS;activeName='Tone dari referensi';errEl.textContent=refS.sd[1]+refS.sd[2]<4?'Referensi ini hampir tanpa warna; hasilnya akan mendekati hitam putih.':'';renderSaved();apply()}catch(e){errEl.textContent='Foto ini tidak bisa dibaca di browser ini.'}};
+const setTgt=c=>{try{const img=c.getImageData(0,0,c.canvas.width,c.canvas.height);const lab=toLab(img.data);tgt={img,lab,st:stats(lab)};apply()}catch(e){errEl.textContent='Foto ini tidak bisa dibaca di browser ini.'}};
+const loadFile=file=>new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>res(im);im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('decode'))};im.src=u});
+const onFile=(input,cv,set)=>input.addEventListener('change',()=>{const f=input.files&&input.files[0];if(!f)return;errEl.textContent='';loadFile(f).then(im=>set(draw(cv,im))).catch(()=>{errEl.textContent='Format ini tidak terbaca di browser ini. Coba JPEG atau PNG.'})});
+onFile($('refIn'),refCv,setRef);onFile($('tgtIn'),tgtCv,setTgt);
+amt.addEventListener('input',()=>{$('amtOut').textContent=amt.value;apply()});
+$('saveTone').addEventListener('click',()=>{if(!refS)return;const n=($('toneName').value||'').trim().slice(0,24)||'Tone '+(tones.length+1);const t={n,mu:refS.mu.slice(),sd:refS.sd.slice(),pal:refS.pal.map(c=>c.slice())};tones=tones.filter(x=>x.n!==n).concat(t).slice(-8);try{localStorage.setItem('seirama-tones',JSON.stringify(tones))}catch(e){}active=t;activeName='Tone tersimpan: '+n;renderSaved();apply();errEl.textContent='Tersimpan. Sekarang pilih foto baru di kolom 2; tone ini tetap terpakai.'});
+const hold=on=>{if(!tgt)return;outCv.style.visibility=on?'hidden':'visible'};
+const outBox=outCv.parentElement;outBox.style.background='var(--bg2)';
+outBox.addEventListener('pointerdown',()=>{if(tgt){outBox.style.backgroundImage=`url(${tgtCv.toDataURL()})`;outBox.style.backgroundSize='contain';outBox.style.backgroundRepeat='no-repeat';outBox.style.backgroundPosition='center';hold(true)}});
+['pointerup','pointerleave','pointercancel'].forEach(ev=>outBox.addEventListener(ev,()=>hold(false)));
+const scene=id=>new Promise((res,rej)=>{const defs=document.querySelector('svg defs').outerHTML;const str=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="700" viewBox="0 0 80 100">${defs}<use href="#${id}" xlink:href="#${id}" width="80" height="100"/></svg>`;const im=new Image();im.onload=()=>res(im);im.onerror=rej;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(str)});
+renderSaved();
+Promise.all([scene('beach'),scene('street')]).then(([a,b])=>{const rc=draw(refCv,a);cast(rc,'#ff7a2a',.8,'soft-light');cast(rc,'#2b3a36',.22,'screen');setRef(rc);const tc=draw(tgtCv,b);cast(tc,'#4f78d6',.9,'soft-light');setTgt(tc)}).catch(()=>{errEl.textContent='Contoh tidak bisa dimuat. Pilih foto referensi dan foto barumu di atas.'});
 }
 </script>
 </body>
