@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BRD Seirama</title>
+<title>BRD Rona</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Caveat:wght@600&family=DM+Mono:wght@400;500&display=swap">
 <style>
@@ -176,6 +176,8 @@ td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--
 .btn{display:block;width:100%;text-align:center;border:0;border-radius:14px;padding:11px;font:600 12px/1 inherit;font-family:inherit;margin-top:8px;background:rgba(120,120,128,.14);color:#0071e3}
 .btn.p{background:#0071e3;color:#fff}
 /* carousel lab */
+.brandimg{display:block;width:100%;max-width:720px;height:auto;border-radius:22px;margin:8px 0 18px;border:.5px solid var(--line)}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:.5px solid rgba(0,0,0,.15)}
 .lab{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;margin-top:22px;align-items:start}
 .canvas{position:relative;border-radius:16px;overflow:hidden;background:#222}
 .canvas svg{display:block;width:100%;height:100%}
@@ -414,15 +416,15 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
  <div class="wrap">
   <div class="top">
    <div>
-    <h1>Seirama: satu tone untuk semua fotomu, siap jadi carousel Instagram</h1>
-    <p class="lead" style="margin-top:14px">Aplikasi iPhone yang menyamakan warna foto dari berbagai kondisi cahaya ke satu tone, baik preset bawaan maupun tone yang kamu ambil dari foto contoh, lalu menyusunnya menjadi carousel yang otomatis dipotong sesuai aturan Instagram. Setiap kali kamu selesai lari di LAGA, Seirama bisa langsung memposting Story, Post, atau Reel dengan tone-mu.</p>
-    <p class="meta">Dokumen kebutuhan bisnis versi 1.0 (final), 6 Desember 2026. Nama Seirama adalah nama kerja. Semua keputusan terbuka sudah dikonfirmasi; lihat Log keputusan di bagian akhir.</p>
+    <h1>Rona: satu tone untuk semua fotomu, siap jadi carousel Instagram</h1>
+    <p class="lead" style="margin-top:14px">Aplikasi iPhone yang menyamakan warna foto dari berbagai kondisi cahaya ke satu tone, baik preset bawaan maupun tone yang kamu ambil dari foto contoh, lalu menyusunnya menjadi carousel yang otomatis dipotong sesuai aturan Instagram. Setiap kali kamu selesai lari di LAGA, Rona bisa langsung memposting Story, Post, atau Reel dengan tone-mu.</p>
+    <p class="meta">Dokumen kebutuhan bisnis versi 1.0 (final), 6 Desember 2026. Nama aplikasi: Rona. Semua keputusan terbuka sudah dikonfirmasi; lihat Log keputusan di bagian akhir.</p>
    </div>
    <aside class="ask glass">
     <b>Keputusan utama yang sudah dikonfirmasi</b>
     <ol>
      <li>iPhone dulu; akun Instagram Bisnis</li>
-     <li>Alur LAGA ke Seirama ke Instagram; Seirama satu-satunya penerbit</li>
+     <li>Alur LAGA ke Rona ke Instagram; Rona satu-satunya penerbit</li>
      <li>Waktu terbit diatur per pengguna: langsung, 10 menit, 1 jam, atau konfirmasi dulu</li>
      <li>Foto dari unggahan sendiri ke feed profil pribadi; tanpa foto, terbit kartu data bertone</li>
      <li>Overlay data berlabel bahasa Inggris, seperti gaya LAGA</li>
@@ -434,7 +436,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="stage glass" aria-label="Simulasi sebelum dan sesudah">
    <div class="rowhead">Sebelum <span>enam foto, enam kondisi cahaya</span></div>
    <div class="strip" id="before"></div>
-   <div class="arrow">Seirama menetralkan cahaya, lalu menerapkan satu tone</div>
+   <div class="arrow">Rona menetralkan cahaya, lalu menerapkan satu tone</div>
    <div class="rowhead">Sesudah <span id="afterLbl">tone Senja</span></div>
    <div class="strip" id="after"></div>
    <div class="ctl">
@@ -473,12 +475,12 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <tbody>
     <tr><td>Kreator</td><td>memilih satu tone lalu menerapkannya ke 12 foto sekaligus</td><td>semua foto liburan terasa satu cerita</td></tr>
     <tr><td>Kreator</td><td>mengunggah satu foto yang warnanya saya suka dan menyimpannya sebagai template tone</td><td>saya tidak perlu tahu cara mengatur warna untuk mendapat tampilan itu</td></tr>
-    <tr><td>Kreator</td><td>mengunggah foto baru dari kamera lalu langsung mendapat versi dengan tone tersimpan</td><td>setiap posting baru otomatis seirama</td></tr>
+    <tr><td>Kreator</td><td>mengunggah foto baru dari kamera lalu langsung mendapat versi dengan tone tersimpan</td><td>setiap posting baru otomatis rona</td></tr>
     <tr><td>Kreator</td><td>memilih tata letak tiap slide, misalnya satu foto di slide pertama dan dua foto di slide kedua</td><td>carousel terlihat seperti album yang dirancang</td></tr>
     <tr><td>Pelari</td><td>setiap selesai lari di LAGA, Story dengan foto dan data lari saya terbit otomatis</td><td>saya tidak perlu mengedit dan memposting di tengah napas yang masih ngos-ngosan</td></tr>
     <tr><td>Pelari</td><td>mengunggah foto dari fotografer lari dalam 1 jam setelah selesai, lalu foto itu otomatis dipakai untuk posting dengan overlay data</td><td>posting tetap otomatis walau fotonya baru datang setelah lari</td></tr>
     <tr><td>Pelari</td><td>menentukan aturan: Story untuk setiap lari, Post carousel hanya bila 10 km atau lebih</td><td>feed tidak penuh dengan lari pendek</td></tr>
-    <tr><td>Kreator</td><td>menyimpan tone pilihan sebagai tone akun saya</td><td>posting minggu depan otomatis seirama dengan minggu ini</td></tr>
+    <tr><td>Kreator</td><td>menyimpan tone pilihan sebagai tone akun saya</td><td>posting minggu depan otomatis rona dengan minggu ini</td></tr>
     <tr><td>Kreator</td><td>menggabungkan beberapa foto jadi satu kanvas memanjang</td><td>orang yang menggeser carousel melihat panorama yang menyambung</td></tr>
     <tr><td>Kreator</td><td>menekan Siap posting lalu mendapat slide berurutan dengan ukuran benar</td><td>tidak ada bagian penting yang terpotong Instagram</td></tr>
     <tr><td>Kreator</td><td>melihat pratinjau grid profil</td><td>tahu apakah posting baru cocok dengan feed lama</td></tr>
@@ -524,7 +526,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section class="band" id="tone">
  <div class="wrap">
   <h2>Mesin tone: netralkan dulu, baru beri karakter</h2>
-  <p class="lead">Menempelkan filter yang sama ke foto berbeda tidak menghasilkan warna yang sama, karena titik awalnya berbeda. Seirama selalu membawa setiap foto ke titik netral yang sama dulu, baru menerapkan tone.</p>
+  <p class="lead">Menempelkan filter yang sama ke foto berbeda tidak menghasilkan warna yang sama, karena titik awalnya berbeda. Rona selalu membawa setiap foto ke titik netral yang sama dulu, baru menerapkan tone.</p>
   <div class="pipe" aria-label="Urutan pemrosesan">
    <div><b>Baca</b>HEIC, JPEG, DNG ke ruang kerja linear 16 bit</div>
    <div><b>Netralkan</b>white balance dan eksposur ke target yang sama</div>
@@ -560,7 +562,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section class="band alt" id="referensi">
  <div class="wrap">
   <h2>Tone dari foto: unggah satu foto contoh, simpan, lalu pakai untuk setiap foto baru</h2>
-  <p class="lead">Kamu tidak perlu tahu cara mengatur warna. Cukup tunjukkan foto yang warnanya kamu suka. Seirama membaca sidik tone-nya, menyimpannya sebagai template, dan menerapkannya ke foto apa pun yang kamu unggah nanti.</p>
+  <p class="lead">Kamu tidak perlu tahu cara mengatur warna. Cukup tunjukkan foto yang warnanya kamu suka. Rona membaca sidik tone-nya, menyimpannya sebagai template, dan menerapkannya ke foto apa pun yang kamu unggah nanti.</p>
   <div class="refwrap" id="refDemo">
    <div class="rcol">
     <h4>1. Foto referensi<span>Tone yang ingin kamu tiru</span></h4>
@@ -664,7 +666,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Format</td><td>JPEG sRGB, kualitas 92</td><td>Di bawah 8 MB per slide agar tidak dikompres ulang berlebihan.</td></tr>
    </tbody>
   </table></div>
-  <p class="small" style="margin-top:10px">Aturan ini berubah dari waktu ke waktu. Seirama menyimpannya sebagai konfigurasi jarak jauh agar bisa diperbarui tanpa rilis aplikasi baru; cek ulang sebelum pengembangan dimulai.</p>
+  <p class="small" style="margin-top:10px">Aturan ini berubah dari waktu ke waktu. Rona menyimpannya sebagai konfigurasi jarak jauh agar bisa diperbarui tanpa rilis aplikasi baru; cek ulang sebelum pengembangan dimulai.</p>
 
   <h3>Kebutuhan fungsional: carousel</h3>
   <div class="tw scroll"><table class="stack">
@@ -681,7 +683,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>C-09</td><td>Ganti rasio (4:5, 3:4, 1:1) kapan saja; tata letak menyesuaikan tanpa ada foto yang hilang.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>C-10</td><td>Pratinjau geser seperti di feed, plus pratinjau potongan grid profil untuk slide pertama.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>C-11</td><td>Semua foto di carousel otomatis memakai tone proyek, kecuali dikecualikan.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>C-12</td><td>Siap posting: simpan semua slide ke album Seirama dengan nama berurutan, atau simpan hanya slide yang berubah. Lalu tawarkan membuka Instagram.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>C-12</td><td>Siap posting: simpan semua slide ke album Rona dengan nama berurutan, atau simpan hanya slide yang berubah. Lalu tawarkan membuka Instagram.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>C-13</td><td>Simpan susunan sendiri sebagai template album pribadi.</td><td><span class="tag s">Sebaiknya</span></td></tr>
     <tr><td>C-14</td><td>Posting langsung lewat Instagram API (lihat A-15) dan ekspor video panorama yang bergulir. Carousel lewat API dibatasi 10 slide.</td><td><span class="tag c">Versi 2</span></td></tr>
    </tbody>
@@ -692,7 +694,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section class="band alt" id="otomatis">
  <div class="wrap">
   <h2>Posting otomatis: selesai lari di LAGA, Story atau Post langsung terbit dengan tone-mu</h2>
-  <p class="lead">LAGA mengirim kabar dan data aktivitas ke Seirama. Seirama menjadwalkan posting sesuai waktu tunggu pilihanmu. Foto yang kamu unggah ke feed profil dalam rentang itu, misalnya kiriman fotografer lari, otomatis dipakai, diberi tone akun dan overlay data, lalu diterbitkan ke Instagram. Tanpa foto, yang terbit adalah kartu data bertone. LAGA tidak perlu terhubung ke Instagram sama sekali.</p>
+  <p class="lead">LAGA mengirim kabar dan data aktivitas ke Rona. Rona menjadwalkan posting sesuai waktu tunggu pilihanmu. Foto yang kamu unggah ke feed profil dalam rentang itu, misalnya kiriman fotografer lari, otomatis dipakai, diberi tone akun dan overlay data, lalu diterbitkan ke Instagram. Tanpa foto, yang terbit adalah kartu data bertone. LAGA tidak perlu terhubung ke Instagram sama sekali.</p>
   <div class="lab">
    <div>
     <div class="fmtbox" id="fmtBox" aria-live="polite"></div>
@@ -714,7 +716,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <div class="chipset" id="modeSeg" role="group" aria-label="Waktu terbit"></div>
     <p class="status" id="modeTxt" style="margin:0"></p>
     <label class="lbl2" for="capT">Templat keterangan</label>
-    <textarea id="capT" rows="2">{jenis} {jarak} di {kota}. Foto: {kredit} #larisore #seirama</textarea>
+    <textarea id="capT" rows="2">{jenis} {jarak} di {kota}. Foto: {kredit} #larisore #rona</textarea>
     <p class="cap" id="capP"></p>
     <p class="small" style="margin:0">Variabel: {jenis} {jarak} {pace} {durasi} {elevasi} {kota} {tanggal} {kredit}. Untuk sepeda, {pace} berisi kecepatan. {kredit} diisi dari nama fotografer saat unggah. Semua data di pratinjau adalah contoh.</p>
    </div>
@@ -728,7 +730,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Pil data</td><td>Judul aktivitas di pil gelap, jarak besar di kartu putih, lalu pil Time, Pace, Elevation, dan logo LAGA di kiri atas.</td><td>Story setiap lari; foto dengan subjek di tengah atau kanan</td></tr>
     <tr><td>Grafik</td><td>Logo LAGA, grafik Pace (rata-rata dan terbaik) dan Heart rate (rata-rata dan maksimum) dengan sumbu waktu, garis putih tipis di sisi kosong foto.</td><td>Post long run atau sesi tempo; butuh data deret waktu dari LAGA</td></tr>
     <tr><td>Polaroid</td><td>Foto dalam bingkai polaroid miring dengan selotip, judul tulisan tangan, data monospace, tanggal, logo LAGA, di atas latar warna dari tone.</td><td>Story santai, foto grup, gowes</td></tr>
-    <tr><td>Panel kaca</td><td>Judul di kiri atas, garis rute, dan panel kaca berisi jarak, pace, durasi di bawah.</td><td>Story dan Reel; gaya bawaan Seirama</td></tr>
+    <tr><td>Panel kaca</td><td>Judul di kiri atas, garis rute, dan panel kaca berisi jarak, pace, durasi di bawah.</td><td>Story dan Reel; gaya bawaan Rona</td></tr>
    </tbody>
   </table></div>
   <div class="tw scroll"><table class="stack">
@@ -753,7 +755,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <h3>Alur 3: dari lari selesai sampai terbit di Instagram</h3>
   <div class="flow">
    <div class="st"><b>Lari selesai</b><p>Kamu menekan Selesai di LAGA. LAGA mengirim kabar aktivitas selesai beserta datanya.</p></div>
-   <div class="st auto"><b>Jadwalkan</b><p>Seirama Cloud menerima kabar dari LAGA, mencocokkan aturanmu, dan menjadwalkan posting: waktu selesai ditambah waktu tunggu.</p></div>
+   <div class="st auto"><b>Jadwalkan</b><p>Rona Cloud menerima kabar dari LAGA, mencocokkan aturanmu, dan menjadwalkan posting: waktu selesai ditambah waktu tunggu.</p></div>
    <div class="st"><b>Unggah foto</b><p>Notifikasi: posting dijadwalkan pukul sekian. Kamu bisa mengunggah foto ke feed profil, mengedit, atau membatalkan.</p></div>
    <div class="st auto"><b>Susun konten</b><p>Saat jadwal tiba, foto yang cocok dipilih dan diberi overlay data sesuai template. Tanpa foto: kartu data bertone.</p></div>
    <div class="st"><b>Konfirmasi bila diminta</b><p>Hanya pada mode Konfirmasi dulu: posting menunggu ketukan Posting darimu.</p></div>
@@ -761,14 +763,14 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <div class="st"><b>Konfirmasi</b><p>Notifikasi Sudah terbit dengan tautan ke postingan; tercatat di Riwayat.</p></div>
   </div>
 
-  <h3>Komponen yang terlibat: LAGA ke Seirama ke Instagram</h3>
+  <h3>Komponen yang terlibat: LAGA ke Rona ke Instagram</h3>
   <div class="arch">
    <div><b>LAGA</b>Sumber data saja. Menyediakan API aktivitas dan mengirim webhook saat aktivitas selesai, berubah, atau dihapus.</div>
-   <div><b>Seirama Cloud</b>Penerima webhook, feed aktivitas, penjadwal dan mesin aturan, penyimpanan feed profil pribadi, perender overlay, antrean dan worker, token LAGA dan Instagram.</div>
-   <div><b>Seirama di iPhone</b>Feed Aktivitas, feed profil dan unggah foto, mesin tone, pratinjau overlay, pengaturan aturan. Hanya foto yang kamu unggah yang meninggalkan iPhone.</div>
+   <div><b>Rona Cloud</b>Penerima webhook, feed aktivitas, penjadwal dan mesin aturan, penyimpanan feed profil pribadi, perender overlay, antrean dan worker, token LAGA dan Instagram.</div>
+   <div><b>Rona di iPhone</b>Feed Aktivitas, feed profil dan unggah foto, mesin tone, pratinjau overlay, pengaturan aturan. Hanya foto yang kamu unggah yang meninggalkan iPhone.</div>
    <div><b>Instagram API</b>Menerbitkan Story, foto, carousel, dan Reel ke akun Kreator atau Bisnis milikmu.</div>
   </div>
-  <p class="small" style="margin-top:10px">Server dibutuhkan karena Instagram API hanya menerima media dari URL publik, webhook LAGA harus diterima walau aplikasi tertutup, dan posting terjadwal harus berjalan walau iPhone mati. Template overlay didefinisikan sekali (JSON) dan dirender sama persis di iPhone untuk pratinjau dan di server untuk hasil akhir. Layanan Node di repositori ini bisa menjadi titik awal Seirama Cloud.</p>
+  <p class="small" style="margin-top:10px">Server dibutuhkan karena Instagram API hanya menerima media dari URL publik, webhook LAGA harus diterima walau aplikasi tertutup, dan posting terjadwal harus berjalan walau iPhone mati. Template overlay didefinisikan sekali (JSON) dan dirender sama persis di iPhone untuk pratinjau dan di server untuk hasil akhir. Layanan Node di repositori ini bisa menjadi titik awal Rona Cloud.</p>
 
   <h3>Parameter aturan</h3>
   <div class="tw scroll"><table class="stack">
@@ -790,12 +792,12 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 
   <h3>Batasan Instagram API yang membentuk desain</h3>
   <div class="tw scroll"><table class="stack">
-   <thead><tr><th>Batasan</th><th>Dampak pada Seirama</th></tr></thead>
+   <thead><tr><th>Batasan</th><th>Dampak pada Rona</th></tr></thead>
    <tbody>
     <tr><td>Hanya akun Kreator atau Bisnis</td><td>Pandu beralih ke akun Bisnis (gratis, bisa dikembalikan). Feed dan Reel bisa dengan Kreator, tetapi Story lewat API hanya pasti didukung untuk akun Bisnis.</td></tr>
     <tr><td>Story lewat API</td><td>Sumber berbeda soal akun Kreator; spesifikasi LAGA mengasumsikan akun Bisnis lewat Facebook Login for Business dengan Halaman Facebook terhubung. Bila tidak memenuhi syarat, pakai berbagi native ke penyusun Story Instagram, yang tetap butuh satu ketukan terakhir darimu. Story lewat API juga tanpa keterangan dan tanpa stiker.</td></tr>
     <tr><td>Instagram Login dengan izin instagram_business_basic dan instagram_business_content_publish</td><td>Untuk pemakaian pribadi cukup mode pengembangan dengan akunmu sebagai penguji. Rilis publik butuh App Review dari Meta.</td></tr>
-    <tr><td>Media harus di URL publik</td><td>Seirama Cloud menyimpan sementara dengan URL bertanda tangan yang kedaluwarsa dalam 1 jam, lalu menghapusnya setelah terbit.</td></tr>
+    <tr><td>Media harus di URL publik</td><td>Rona Cloud menyimpan sementara dengan URL bertanda tangan yang kedaluwarsa dalam 1 jam, lalu menghapusnya setelah terbit.</td></tr>
     <tr><td>Kuota posting per 24 jam (dokumen Meta menyebut 50 dan juga 100)</td><td>Baca content_publishing_limit sebelum terbit; antre bila penuh. Story dan Reel ikut dihitung.</td></tr>
     <tr><td>Carousel 2 sampai 10 item lewat API</td><td>Carousel otomatis dibatasi 10 slide, walau aplikasi Instagram mengizinkan 20.</td></tr>
     <tr><td>Foto harus JPEG</td><td>Ekspor JPEG sRGB.</td></tr>
@@ -810,12 +812,12 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>ID</th><th>Kebutuhan</th><th>Prioritas</th></tr></thead>
    <tbody>
-    <tr><td>A-01</td><td>Hubungkan akun Instagram Kreator atau Bisnis dari Seirama; tampilkan nama akun, jenis akun, dan kemampuan (Feed, Story, Reel lewat API atau berbagi native).</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>A-01</td><td>Hubungkan akun Instagram Kreator atau Bisnis dari Rona; tampilkan nama akun, jenis akun, dan kemampuan (Feed, Story, Reel lewat API atau berbagi native).</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-02</td><td>Hubungkan LAGA lewat login LAGA (OAuth, izin baca aktivitas saja) dan sediakan tombol Uji koneksi.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-03</td><td>Terima kabar aktivitas selesai dalam waktu kurang dari 1 menit; webhook diverifikasi tanda tangannya dan satu aktivitas hanya diproses sekali.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-04</td><td>Pembuat aturan dengan semua parameter di tabel atas; boleh beberapa aturan sekaligus.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-05</td><td>Saat jadwal tiba, pakai foto dari feed profil yang cocok dengan aktivitas (lihat P-04); Story memakai 1 foto, Post memakai 1 foto atau carousel bila ada 2 sampai 10 foto.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>A-06</td><td>Bila sampai jadwal tidak ada foto yang cocok, Seirama Cloud menerbitkan kartu data dengan latar warna tone, rute, dan data aktivitas.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>A-06</td><td>Bila sampai jadwal tidak ada foto yang cocok, Rona Cloud menerbitkan kartu data dengan latar warna tone, rute, dan data aktivitas.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-07</td><td>Susun Story 1080 × 1920 dan Post 4:5 (maksimal 10 slide), dengan data lari tergambar di foto.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>A-08</td><td>Reel slideshow 1080 × 1920 dari 3 sampai 10 foto, 6 sampai 15 detik, dengan pilihan ikut tampil di feed.</td><td><span class="tag s">Sebaiknya</span></td></tr>
     <tr><td>A-09</td><td>Waktu terbit per pengguna (dan bisa ditimpa per aturan): Langsung, 10 menit, 1 jam, waktu lain sampai 24 jam, atau Konfirmasi dulu. Notifikasi jadwal berisi Unggah foto, Edit, dan Batal.</td><td><span class="tag m">Wajib</span></td></tr>
@@ -840,15 +842,15 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Kabar aktivitas dihapus atau diubah</td><td>Membatalkan posting yang belum terbit</td><td>Sebaiknya</td></tr>
    </tbody>
   </table></div>
-   <h3 id="laga">Dari LAGA ke Seirama: LAGA cukup menyediakan data aktivitas</h3>
-  <p>LAGA belum punya integrasi apa pun. Daripada membangun publikasi Instagram di LAGA, LAGA cukup membuka API aktivitas untuk Seirama. Semua yang berhubungan dengan Instagram (login, token, aturan, antrean, penerbitan) hidup di Seirama. Dengan begitu LAGA tetap ringan, tidak perlu App Review Meta, dan Seirama bisa memakai sumber aktivitas lain nanti.</p>
+   <h3 id="laga">Dari LAGA ke Rona: LAGA cukup menyediakan data aktivitas</h3>
+  <p>LAGA belum punya integrasi apa pun. Daripada membangun publikasi Instagram di LAGA, LAGA cukup membuka API aktivitas untuk Rona. Semua yang berhubungan dengan Instagram (login, token, aturan, antrean, penerbitan) hidup di Rona. Dengan begitu LAGA tetap ringan, tidak perlu App Review Meta, dan Rona bisa memakai sumber aktivitas lain nanti.</p>
   <div class="cols">
-   <div class="card"><h3>Kenapa urutan ini</h3><ul class="clean"><li>Foto dan tone ada di iPhone, di Seirama. Penerbit yang paling dekat ke foto adalah Seirama.</li><li>Satu penerbit, satu App Review Meta, satu tempat token Instagram.</li><li>LAGA hanya perlu API baca dan webhook, pekerjaan jauh lebih kecil daripada spesifikasi publikasi Instagram v1.0.</li></ul></div>
-   <div class="card"><h3>Yang dipakai ulang dari spesifikasi LAGA v1.0</h3><ul class="clean"><li>Adapter penerbit (connect, capabilities, publishFeed, publishStory, publishReel) dan matriks kemampuan akun.</li><li>Preferensi per tujuan dengan mode AUTO, PREVIEW, NATIVE_SHARE, ditambah JEDA.</li><li>Tabel job per tujuan, idempotensi, coba ulang terpisah, feature flag, pemantauan, dan daftar uji.</li></ul><p class="small" style="margin:8px 0 0">Semuanya dipindah ke Seirama Cloud, bukan ke backend LAGA.</p></div>
+   <div class="card"><h3>Kenapa urutan ini</h3><ul class="clean"><li>Foto dan tone ada di iPhone, di Rona. Penerbit yang paling dekat ke foto adalah Rona.</li><li>Satu penerbit, satu App Review Meta, satu tempat token Instagram.</li><li>LAGA hanya perlu API baca dan webhook, pekerjaan jauh lebih kecil daripada spesifikasi publikasi Instagram v1.0.</li></ul></div>
+   <div class="card"><h3>Yang dipakai ulang dari spesifikasi LAGA v1.0</h3><ul class="clean"><li>Adapter penerbit (connect, capabilities, publishFeed, publishStory, publishReel) dan matriks kemampuan akun.</li><li>Preferensi per tujuan dengan mode AUTO, PREVIEW, NATIVE_SHARE, ditambah JEDA.</li><li>Tabel job per tujuan, idempotensi, coba ulang terpisah, feature flag, pemantauan, dan daftar uji.</li></ul><p class="small" style="margin:8px 0 0">Semuanya dipindah ke Rona Cloud, bukan ke backend LAGA.</p></div>
   </div>
 
-  <h3>Feed Aktivitas di Seirama</h3>
-  <p>Tab baru di Seirama yang menampilkan aktivitas terakhir dari LAGA. Dari sini kamu bisa membuat posting secara manual, melihat apa yang sudah terposting otomatis, atau memposting ulang.</p>
+  <h3>Feed Aktivitas di Rona</h3>
+  <p>Tab baru di Rona yang menampilkan aktivitas terakhir dari LAGA. Dari sini kamu bisa membuat posting secara manual, melihat apa yang sudah terposting otomatis, atau memposting ulang.</p>
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>ID</th><th>Kebutuhan</th><th>Prioritas</th></tr></thead>
    <tbody>
@@ -869,7 +871,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
    <tbody>
     <tr><td>P-01</td><td>Feed profil pribadi, hanya terlihat oleh pemilik akun; dikelompokkan per aktivitas, dengan bagian Belum terkait untuk foto lain.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>P-02</td><td>Unggah satu atau banyak foto dari galeri, File, atau AirDrop; tombol Unggah foto juga ada di notifikasi jadwal dan kartu aktivitas.</td><td><span class="tag m">Wajib</span></td></tr>
-    <tr><td>P-03</td><td>Tone akun diterapkan di iPhone saat unggah; versi bertone disimpan di Seirama Cloud (terenkripsi), aslinya tetap di iPhone.</td><td><span class="tag m">Wajib</span></td></tr>
+    <tr><td>P-03</td><td>Tone akun diterapkan di iPhone saat unggah; versi bertone disimpan di Rona Cloud (terenkripsi), aslinya tetap di iPhone.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>P-04</td><td>Pencocokan otomatis: foto dikaitkan ke aktivitas bila waktu ambilnya dalam rentang aktivitas (30 menit sebelum mulai sampai 30 menit setelah selesai), atau bila diunggah antara aktivitas selesai dan jadwal terbit.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>P-05</td><td>Pengguna bisa memindahkan foto ke aktivitas lain, memilih foto utama dengan bintang, dan mengatur urutan untuk carousel.</td><td><span class="tag m">Wajib</span></td></tr>
     <tr><td>P-06</td><td>Foto yang diunggah setelah posting terbit tetap tersimpan dan bisa dipakai untuk posting tambahan secara manual.</td><td><span class="tag m">Wajib</span></td></tr>
@@ -883,17 +885,17 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>Endpoint atau event</th><th>Fungsi</th></tr></thead>
    <tbody>
-    <tr><td>GET /oauth/authorize, POST /oauth/token</td><td>Login LAGA untuk Seirama (OAuth 2.0 dengan PKCE), izin activities:read saja; token penyegaran dan pencabutan.</td></tr>
+    <tr><td>GET /oauth/authorize, POST /oauth/token</td><td>Login LAGA untuk Rona (OAuth 2.0 dengan PKCE), izin activities:read saja; token penyegaran dan pencabutan.</td></tr>
     <tr><td>GET /v1/activities?since=&amp;limit=</td><td>Daftar aktivitas terbaru untuk feed: ID, jenis, waktu mulai dan selesai, jarak, durasi, pace, elevasi, kota, rekor pribadi.</td></tr>
     <tr><td>GET /v1/activities/{id}</td><td>Detail satu aktivitas: nama, rute (polyline) yang sudah melewati zona privasi LAGA, pace rata-rata dan terbaik, kecepatan rata-rata dan maksimum, detak jantung rata-rata dan maksimum.</td></tr>
     <tr><td>GET /v1/activities/{id}/streams?types=pace,speed,heartrate,elevation</td><td>Data deret waktu untuk template Grafik, sampel per 5 detik.</td></tr>
-    <tr><td>POST /v1/webhooks</td><td>Seirama Cloud mendaftarkan URL penerima dan event yang diikuti.</td></tr>
-    <tr><td>activity.completed, activity.updated, activity.deleted</td><td>Isi: event_id, user_id, activity_id, waktu. Tanda tangan HMAC di header; dikirim ulang bila gagal; Seirama mengambil detail lewat GET.</td></tr>
+    <tr><td>POST /v1/webhooks</td><td>Rona Cloud mendaftarkan URL penerima dan event yang diikuti.</td></tr>
+    <tr><td>activity.completed, activity.updated, activity.deleted</td><td>Isi: event_id, user_id, activity_id, waktu. Tanda tangan HMAC di header; dikirim ulang bila gagal; Rona mengambil detail lewat GET.</td></tr>
     <tr><td>Aktivitas dari Garmin</td><td>activity.completed dikirim saat sinkronisasi Garmin selesai, bukan saat lari berakhir.</td></tr>
    </tbody>
   </table></div>
 
-  <h3>Data di Seirama Cloud</h3>
+  <h3>Data di Rona Cloud</h3>
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>Tabel</th><th>Isi utama</th></tr></thead>
    <tbody>
@@ -929,7 +931,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   </div>
   <div class="fork">
    <div class="lane"><h4>Cabang A: foto satuan untuk feed</h4><div class="flow">
-    <div class="st"><b>Simpan</b><p>Semua foto tersimpan ke album Seirama dengan ukuran asli.</p></div>
+    <div class="st"><b>Simpan</b><p>Semua foto tersimpan ke album Rona dengan ukuran asli.</p></div>
     <div class="st"><b>Bagikan</b><p>Lembar bagikan iOS terbuka dengan foto terpilih.</p></div>
    </div></div>
    <div class="lane"><h4>Cabang B: carousel</h4><div class="flow">
@@ -1144,7 +1146,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
      <div class="sb" style="color:#fff"><span></span><i></i></div>
      <div class="ltime"><span>Minggu, 6 Desember</span><b>6:52</b></div>
      <div class="notif g">
-      <div class="nh"><span>SEIRAMA</span><span>sekarang</span></div>
+      <div class="nh"><span>RONA</span><span>sekarang</span></div>
       <div class="nthumb"><div class="ph" data-s="beach" data-p="senja"></div><div><b>Story long run 15.09 km dijadwalkan 08.12</b><p>Unggah foto sebelum itu agar dipakai. Tanpa foto, kartu data bertone yang terbit.</p></div></div>
       <div class="nact"><span>Unggah foto</span><span>Edit</span><span class="x">Batal</span></div>
      </div>
@@ -1192,6 +1194,20 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <li>Skor atau angka keselarasan yang menghakimi foto.</li>
    </ul></div>
   </div>
+  <h3>Identitas merek Rona</h3>
+  <p>Ikon monogram dengan sudut bingkai potong, wordmark huruf kapital berspasi lebar, dan tiga warna: charcoal, warm white, clay. Sudut bingkai potong menjadi motif di dalam aplikasi untuk area potong carousel dan foto terpilih.</p>
+  <img class="brandimg" src="assets/rona-logo-sheet.png" width="1200" height="600" alt="Ikon Rona berupa monogram charcoal dengan empat sudut bingkai berwarna clay di atas ubin warm white, di samping wordmark RONA dan tulisan Photo editor, Carousel maker.">
+  <div class="tw scroll"><table class="stack">
+   <thead><tr><th>Warna</th><th>Nilai</th><th>Penggunaan</th></tr></thead>
+   <tbody>
+    <tr><td><span class="sw" style="background:#303431"></span>Charcoal</td><td>#303431</td><td>Teks utama, ikon, tombol utama (label warm white, kontras 11,3:1)</td></tr>
+    <tr><td><span class="sw" style="background:#F4F2EC"></span>Warm white</td><td>#F4F2EC; ubin ikon #EEEAE1</td><td>Latar terang aplikasi, kartu data, layar pembuka</td></tr>
+    <tr><td><span class="sw" style="background:#C68A65"></span>Clay</td><td>#C68A65; gradasi #D29A71 ke #BA7A58</td><td>Sorotan merek, cincin pilihan, sudut bingkai potong. Tidak untuk teks kecil di latar terang (kontras 2,6:1)</td></tr>
+    <tr><td><span class="sw" style="background:#9A5B3A"></span>Clay tua</td><td>#9A5B3A</td><td>Teks dan tautan beraksen di latar terang (kontras 4,8:1)</td></tr>
+    <tr><td><span class="sw" style="background:#1C1D1C"></span>Mode gelap</td><td>Latar #1C1D1C, teks #F4F2EC, clay #D29A71</td><td>Clay terang tetap terbaca di latar gelap (kontras 6,9:1)</td></tr>
+   </tbody>
+  </table></div>
+  <p class="small">Wordmark hanya dipakai di ikon, layar pembuka, dan halaman App Store. Di dalam aplikasi tetap SF Pro agar terasa seperti aplikasi bawaan iPhone.</p>
   <h3>Token desain</h3>
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>Token</th><th>Nilai</th><th>Penggunaan</th></tr></thead>
@@ -1201,7 +1217,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Sudut</td><td>Kapsul untuk kontrol; 20 pt untuk lembar; 12 pt untuk thumbnail</td><td>Konsentris dengan sudut layar iPhone</td></tr>
     <tr><td>Jarak</td><td>Kelipatan 8 pt; tepi layar 16 pt</td><td>Semua layar</td></tr>
     <tr><td>Teks</td><td>Judul besar 34, Judul 22, Isi 17, Keterangan 13 pt</td><td>Gaya teks dinamis iOS</td></tr>
-    <tr><td>Warna aksen</td><td>Biru sistem</td><td>Hanya untuk aksi utama dan pilihan aktif</td></tr>
+    <tr><td>Warna aksen</td><td>Charcoal untuk aksi utama; clay untuk pilihan aktif dan sorotan merek</td><td>Tint aplikasi; biru sistem hanya untuk tautan bawaan iOS</td></tr>
     <tr><td>Peringatan</td><td>Oranye sistem</td><td>Tanda foto yang perlu dicek, zona sambungan</td></tr>
    </tbody>
   </table></div>
@@ -1232,8 +1248,8 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <div class="tw scroll"><table class="stack">
    <thead><tr><th>Fase</th><th>Isi</th><th>Selesai bila</th></tr></thead>
    <tbody>
-    <tr><td>1. MVP</td><td>Impor, mesin tone dengan 6 preset, tone dari foto referensi, tinjau batch, carousel dengan pustaka tata letak per slide dan 6 album jadi, ekspor berurutan.</td><td>Kamu memakai Seirama untuk semua posting selama 4 minggu.</td></tr>
-    <tr><td>2. Terhubung</td><td>API aktivitas, deret waktu, dan webhook di LAGA; Seirama Cloud; feed Aktivitas dan feed profil; template overlay; koneksi Instagram; posting manual lalu terjadwal, berurutan Feed, Story, Reel.</td><td>20 lari berturut-turut terposting otomatis tanpa salah foto dan tanpa posting ganda.</td></tr>
+    <tr><td>1. MVP</td><td>Impor, mesin tone dengan 6 preset, tone dari foto referensi, tinjau batch, carousel dengan pustaka tata letak per slide dan 6 album jadi, ekspor berurutan.</td><td>Kamu memakai Rona untuk semua posting selama 4 minggu.</td></tr>
+    <tr><td>2. Terhubung</td><td>API aktivitas, deret waktu, dan webhook di LAGA; Rona Cloud; feed Aktivitas dan feed profil; template overlay; koneksi Instagram; posting manual lalu terjadwal, berurutan Feed, Story, Reel.</td><td>20 lari berturut-turut terposting otomatis tanpa salah foto dan tanpa posting ganda.</td></tr>
     <tr><td>3. Personal dan terbit</td><td>Tone dari beberapa referensi, perencana feed, teks dan stiker di template, ekstensi berbagi, iPad, pemicu Apple Health dan Strava, App Review Meta, rilis App Store.</td><td>Rilis di App Store dengan model bisnis yang dipilih.</td></tr>
    </tbody>
   </table></div>
@@ -1266,17 +1282,17 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   <h2>Riset: SCRL unggul di tata letak, aplikasi lain di pencocokan warna, belum ada yang menggabungkan keduanya dengan posting otomatis</h2>
   <p class="lead">Berdasarkan listing App Store dan ulasan publik per Desember 2026. Halaman App Store tidak bisa dibuka langsung dari lingkungan riset ini, jadi rincian di bawah berasal dari hasil pencarian dan perlu dicek ulang di aplikasinya.</p>
   <div class="tw scroll"><table class="stack">
-   <thead><tr><th>Aplikasi</th><th>Yang ditawarkan</th><th>Pelajaran untuk Seirama</th></tr></thead>
+   <thead><tr><th>Aplikasi</th><th>Yang ditawarkan</th><th>Pelajaran untuk Rona</th></tr></thead>
    <tbody>
     <tr><td>SCRL (Appostrophe)</td><td>Satu kanvas horizontal yang bisa digulir dan dipotong jadi slide; ratusan template kolase pilihan; grid, carousel panorama, dan kanvas bebas; posting langsung ke Instagram dan TikTok; ekspor video panorama bergulir; langganan mingguan dan tahunan dengan uji coba 7 hari.</td><td>Kanvas tunggal terbukti disukai. Ambil: tata letak per slide dan album jadi. Perbaiki keluhan pengguna: tidak bisa menyimpan hanya slide yang berubah. Kanvas kosong terasa mengintimidasi bagi pengguna baru, jadi mulai dari album jadi.</td></tr>
     <tr><td>HyperLuts, CineCube, VideoLUT</td><td>Mencocokkan warna dari foto referensi dan mengekspor LUT (.cube) untuk editor video.</td><td>Teknik tersedia, tetapi ditujukan untuk editor profesional dengan banyak penggeser.</td></tr>
-    <tr><td>LAGA</td><td>Aplikasi lari milikmu (iOS dan Android) dengan pelacakan GPS, rencana latihan, AI Coach, dan integrasi Garmin. Belum punya API untuk aplikasi lain; spesifikasi publikasi Instagram v1.0 masih usulan.</td><td>Cukup bangun API aktivitas dan webhook di LAGA; rancangan publikasi dari spesifikasi itu dipakai ulang di Seirama Cloud.</td></tr>
+    <tr><td>LAGA</td><td>Aplikasi lari milikmu (iOS dan Android) dengan pelacakan GPS, rencana latihan, AI Coach, dan integrasi Garmin. Belum punya API untuk aplikasi lain; spesifikasi publikasi Instagram v1.0 masih usulan.</td><td>Cukup bangun API aktivitas dan webhook di LAGA; rancangan publikasi dari spesifikasi itu dipakai ulang di Rona Cloud.</td></tr>
     <tr><td>Teal, Colorby</td><td>Mengambil color grading dari foto yang disukai dan menyimpannya sebagai preset; Teal juga punya pratinjau feed Instagram.</td><td>Pesaing terdekat untuk fitur tone. Bedakan dengan normalisasi cahaya sebelum tone, dan carousel di aplikasi yang sama.</td></tr>
    </tbody>
   </table></div>
   <div class="cols">
-   <div class="card"><h3>Posisi Seirama</h3><p>Aplikasi tata letak memperlakukan warna sebagai filter tambahan. Aplikasi pencocok warna berhenti di satu foto. Seirama menjadikan tone sebagai identitas akun, lalu membawa tone itu ke setiap foto dan setiap carousel.</p></div>
-   <div class="card"><h3>Yang tidak kita tiru</h3><p>Nama, tampilan, ikon, dan template SCRL. Semua tata letak Seirama dirancang sendiri dan mengikuti gaya iOS, bukan gaya aplikasi pesaing.</p></div>
+   <div class="card"><h3>Posisi Rona</h3><p>Aplikasi tata letak memperlakukan warna sebagai filter tambahan. Aplikasi pencocok warna berhenti di satu foto. Rona menjadikan tone sebagai identitas akun, lalu membawa tone itu ke setiap foto dan setiap carousel.</p></div>
+   <div class="card"><h3>Yang tidak kita tiru</h3><p>Nama, tampilan, ikon, dan template SCRL. Semua tata letak Rona dirancang sendiri dan mengikuti gaya iOS, bukan gaya aplikasi pesaing.</p></div>
   </div>
   <p class="small src" style="margin-top:14px">Sumber: <a href="https://apps.apple.com/us/app/scrl/id1289057196">SCRL di App Store</a>, <a href="https://play.google.com/store/apps/details?id=com.appostrophe.scrl&amp;hl=en_US">SCRL di Google Play</a>, <a href="https://zettelphotography.com/2024/09/01/how-to-use-the-scrl-app-to-create-a-seamless-instagram-post/">panduan SCRL (Zettel Photography)</a>, <a href="https://captionsland.com/scrl-app/">panduan SCRL (Captionsland)</a>, <a href="https://www.producthunt.com/products/scrl-v4-collages-for-instagram">SCRL di Product Hunt</a>, <a href="https://apps.apple.com/us/app/hyperluts/id6761528063">HyperLuts</a>, <a href="https://apps.apple.com/us/app/id6755341620">Teal</a>, <a href="https://apps.apple.com/app/id6832496249">CineCube</a>, <a href="https://apps.apple.com/app/id6746359965">Colorby</a>, <a href="https://apps.apple.com/au/app/videolut/id1082340556">VideoLUT</a>. Instagram API: <a href="https://gist.github.com/jameschapman2c/65eff9f54a2d350b17a6ce5127b9fe42">rangkuman API resmi Instagram (April 2026)</a>, <a href="https://social-api.ai/blog/instagram-accounts-are-limited-to-100-api-published-posts">batas 25, 50, atau 100 posting</a>, <a href="https://blog.lots.social/instagram-api-publishing-limits-and-requirements">batas dan syarat publikasi</a>, <a href="https://postproxy.dev/blog/social-media-platform-api-rules-rate-limits-media-specs/">spesifikasi media</a>. Aplikasi lari: <a href="https://apps.apple.com/us/app/lari-id/id1460549322">Lari.id</a>, <a href="https://www.jpnn.com/news/lari-makin-fleksibel-dengan-aplikasi-99-virtual-race">99 Virtual Race</a>.</p>
  </div>
@@ -1293,7 +1309,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Gaya desain</td><td>Mengikuti aplikasi Apple dengan Liquid Glass; tidak terlihat seperti aplikasi AI</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
     <tr><td>Tone</td><td>6 preset bawaan dan tone dari foto referensi yang disimpan sebagai template</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
     <tr><td>Carousel</td><td>Template tata letak per slide (1 sampai 4 foto, lintas sambungan) dan album jadi, dipotong otomatis sesuai aturan Instagram</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
-    <tr><td>Alur integrasi</td><td>LAGA ke Seirama ke Instagram; LAGA hanya sumber data, Seirama satu-satunya penerbit</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Alur integrasi</td><td>LAGA ke Rona ke Instagram; LAGA hanya sumber data, Rona satu-satunya penerbit</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
     <tr><td>Akun Instagram</td><td>Akun Bisnis yang terhubung ke Halaman Facebook, agar Feed, Reel, dan Story bisa terbit otomatis</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
     <tr><td>Waktu terbit</td><td>Parameter per pengguna: langsung, 10 menit, 1 jam, waktu lain sampai 24 jam, atau konfirmasi dulu; bawaan 1 jam</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
     <tr><td>Sumber foto</td><td>Hanya unggahan sendiri ke feed profil; galeri tidak dipindai otomatis</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
@@ -1301,6 +1317,7 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Tanpa foto sampai jadwal</td><td>Terbit kartu data bertone</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
     <tr><td>Foto dengan orang lain</td><td>Boleh langsung terbit mengikuti waktu terbit biasa</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
     <tr><td>Overlay data</td><td>Gaya seperti contoh LAGA (Pil data, Grafik, Polaroid) dan Panel kaca; label bahasa Inggris</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
+    <tr><td>Nama aplikasi</td><td>Rona, dengan ikon monogram dan wordmark; palet charcoal, warm white, clay</td><td><span class="tag m">Dikonfirmasi</span></td></tr>
     <tr><td>Template bawaan</td><td>Story: Pil data; Post: Grafik; Reel: Panel kaca</td><td><span class="tag s">Asumsi</span></td></tr>
     <tr><td>Detak jantung</td><td>Tampil di template Grafik; bisa dimatikan per aturan</td><td><span class="tag s">Asumsi</span></td></tr>
     <tr><td>Format per aktivitas</td><td>Story untuk setiap lari 3 km atau lebih; Post bila 10 km atau lebih</td><td><span class="tag s">Asumsi</span></td></tr>
@@ -1308,14 +1325,13 @@ button.tplc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
     <tr><td>Jumlah template</td><td>20 tata letak per slide, 6 album jadi, 4 template overlay</td><td><span class="tag s">Asumsi</span></td></tr>
     <tr><td>Berbagi tone</td><td>Pribadi di versi pertama</td><td><span class="tag s">Asumsi</span></td></tr>
     <tr><td>Model bisnis</td><td>Pemakaian pribadi dulu; diputuskan sebelum rilis App Store</td><td><span class="tag s">Asumsi</span></td></tr>
-    <tr><td>Repositori</td><td>Aplikasi iOS di proyek terpisah; Seirama Cloud dikembangkan dari layanan Node di repositori ini</td><td><span class="tag s">Asumsi</span></td></tr>
-    <tr><td>Nama aplikasi</td><td>Seirama, nama kerja; cek ketersediaan di App Store</td><td><span class="tag s">Asumsi</span></td></tr>
+    <tr><td>Repositori</td><td>Aplikasi iOS di proyek terpisah; Rona Cloud dikembangkan dari layanan Node di repositori ini</td><td><span class="tag s">Asumsi</span></td></tr>
    </tbody>
   </table></div>
  </div>
 </section>
 
-<footer class="band" style="padding-block:28px"><div class="wrap">Seirama, dokumen kebutuhan bisnis versi 1.0 (final). Foto dan feed di halaman ini adalah ilustrasi.</div></footer>
+<footer class="band" style="padding-block:28px"><div class="wrap">Rona, dokumen kebutuhan bisnis versi 1.0 (final). Foto dan feed di halaman ini adalah ilustrasi.</div></footer>
 
 <script>
 {
@@ -1346,9 +1362,9 @@ after.innerHTML=S.map(x=>tile(x.s,'')).join('');
 const seg=document.getElementById('presetSeg');
 seg.innerHTML=P.map(p=>`<button type="button" data-k="${p.k}" aria-pressed="false">${p.n}</button>`).join('');
 let curP='senja',onTone=()=>{};
-const setP=k=>{const p=byK[k];curP=k;[...after.children].forEach(el=>paint(el,p.f,p.t,p.o));seg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));document.getElementById('afterLbl').textContent='tone '+p.n;document.getElementById('presetDesc').textContent=p.ch;try{localStorage.setItem('seirama-p',k)}catch(e){}onTone()};
+const setP=k=>{const p=byK[k];curP=k;[...after.children].forEach(el=>paint(el,p.f,p.t,p.o));seg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));document.getElementById('afterLbl').textContent='tone '+p.n;document.getElementById('presetDesc').textContent=p.ch;try{localStorage.setItem('rona-p',k)}catch(e){}onTone()};
 seg.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setP(b.dataset.k)});
-let saved='senja';try{saved=localStorage.getItem('seirama-p')||'senja'}catch(e){}
+let saved='senja';try{saved=localStorage.getItem('rona-p')||'senja'}catch(e){}
 setP(byK[saved]?saved:'senja');
 document.getElementById('presetTable').innerHTML=P.map(p=>`<tr><td>${p.n}</td><td>${p.ch}</td><td>${p.use}</td></tr>`).join('');
 
@@ -1379,7 +1395,7 @@ const MD=[{k:'Langsung',t:'Terbit begitu konten siap, biasanya kurang dari 5 men
  {k:'10 menit',t:'Terbit 10 menit setelah selesai. Unggah foto ke feed profil sebelum itu agar ikut dipakai.'},
  {k:'1 jam',t:'Bawaan. Terbit 1 jam setelah selesai, cukup waktu untuk menerima foto dari fotografer atau teman. Tanpa foto sampai jadwal, yang terbit kartu data bertone.'},
  {k:'Konfirmasi dulu',t:'Draf disiapkan dan notifikasi dikirim. Tidak ada yang terbit sebelum kamu mengetuk Posting.'}];
-const SPEC={Story:'Story <b>1080 × 1920 px</b> JPEG, overlay digambar langsung ke foto oleh Seirama Cloud.',
+const SPEC={Story:'Story <b>1080 × 1920 px</b> JPEG, overlay digambar langsung ke foto oleh Rona Cloud.',
  Post:'Post <b>1080 × 1350 px</b> (4:5). Bila ada beberapa foto, jadi carousel: slide pertama dengan overlay, sisanya foto bertone, maksimal 10 slide lewat API.',
  Reel:'Reel <b>1080 × 1920 px</b> MP4, slideshow foto dari feed profil selama 12 detik dengan overlay tetap, tanpa musik pustaka Instagram.'};
 const TC={senja:['#6e4129','#c98a5e'],pagi:['#9a7c62','#e3c6a8'],teduh:['#4f5b42','#9cab84'],pesisir:['#2a5464','#62a7bd'],arsip:['#6e5440','#c4a07e'],malam:['#1d1d1f','#4a4a4c']};
@@ -1456,7 +1472,7 @@ const renderLab=()=>{
  slides.innerHTML=Array.from({length:n},(_,i)=>`<div class="slide" style="aspect-ratio:${rt.w} / ${rt.h}"><div style="position:absolute;top:0;height:100%;width:${n*100}%;left:${-i*100}%;background:${bg.v}">${cells}</div></div>`).join('');
  dots.innerHTML=Array.from({length:n},(_,i)=>`<i class="${i===0?'on':''}"></i>`).join('');
  const d=new Date(),p2=v=>String(v).padStart(2,'0'),stamp=`${d.getFullYear()}${p2(d.getMonth()+1)}${p2(d.getDate())}`,nn=p2(n);
- $('files').textContent=Array.from({length:n},(_,i)=>`seirama_${stamp}_${p2(i+1)}dari${nn}.jpg`).join('  ');
+ $('files').textContent=Array.from({length:n},(_,i)=>`rona_${stamp}_${p2(i+1)}dari${nn}.jpg`).join('  ');
  cur=0;slides.scrollLeft=0;
 };
 const go=i=>{const n=tp.n2;cur=Math.max(0,Math.min(n-1,i));slides.scrollTo({left:cur*slides.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
@@ -1480,7 +1496,7 @@ const cl=(v,lo,hi)=>v<lo?lo:v>hi?hi:v;
 const rgbStr=c=>`rgb(${c[0]},${c[1]},${c[2]})`;
 const refCv=$('refCv'),tgtCv=$('tgtCv'),outCv=$('outCv'),amt=$('amt'),errEl=$('refErr');
 let refS=null,tgt=null,active=null,activeName='',tones=[];
-try{tones=JSON.parse(localStorage.getItem('seirama-tones')||'[]');if(!Array.isArray(tones))tones=[]}catch(e){tones=[]}
+try{tones=JSON.parse(localStorage.getItem('rona-tones')||'[]');if(!Array.isArray(tones))tones=[]}catch(e){tones=[]}
 const draw=(cv,img)=>{const s=Math.min(1,MAX/Math.max(img.naturalWidth||img.width,img.naturalHeight||img.height));const w=Math.max(1,Math.round((img.naturalWidth||img.width)*s)),h=Math.max(1,Math.round((img.naturalHeight||img.height)*s));cv.width=w;cv.height=h;const c=cv.getContext('2d',{willReadFrequently:true});c.drawImage(img,0,0,w,h);return c};
 const cast=(c,col,al,mode)=>{c.globalCompositeOperation=mode;c.globalAlpha=al;c.fillStyle=col;c.fillRect(0,0,c.canvas.width,c.canvas.height);c.globalCompositeOperation='source-over';c.globalAlpha=1};
 let pend=0;
@@ -1494,7 +1510,7 @@ const loadFile=file=>new Promise((res,rej)=>{const u=URL.createObjectURL(file),i
 const onFile=(input,cv,set)=>input.addEventListener('change',()=>{const f=input.files&&input.files[0];if(!f)return;errEl.textContent='';loadFile(f).then(im=>set(draw(cv,im))).catch(()=>{errEl.textContent='Format ini tidak terbaca di browser ini. Coba JPEG atau PNG.'})});
 onFile($('refIn'),refCv,setRef);onFile($('tgtIn'),tgtCv,setTgt);
 amt.addEventListener('input',()=>{$('amtOut').textContent=amt.value;apply()});
-$('saveTone').addEventListener('click',()=>{if(!refS)return;const n=($('toneName').value||'').trim().slice(0,24)||'Tone '+(tones.length+1);const t={n,mu:refS.mu.slice(),sd:refS.sd.slice(),pal:refS.pal.map(c=>c.slice())};tones=tones.filter(x=>x.n!==n).concat(t).slice(-8);try{localStorage.setItem('seirama-tones',JSON.stringify(tones))}catch(e){}active=t;activeName='Tone tersimpan: '+n;renderSaved();apply();errEl.textContent='Tersimpan. Sekarang pilih foto baru di kolom 2; tone ini tetap terpakai.'});
+$('saveTone').addEventListener('click',()=>{if(!refS)return;const n=($('toneName').value||'').trim().slice(0,24)||'Tone '+(tones.length+1);const t={n,mu:refS.mu.slice(),sd:refS.sd.slice(),pal:refS.pal.map(c=>c.slice())};tones=tones.filter(x=>x.n!==n).concat(t).slice(-8);try{localStorage.setItem('rona-tones',JSON.stringify(tones))}catch(e){}active=t;activeName='Tone tersimpan: '+n;renderSaved();apply();errEl.textContent='Tersimpan. Sekarang pilih foto baru di kolom 2; tone ini tetap terpakai.'});
 const hold=on=>{if(!tgt)return;outCv.style.visibility=on?'hidden':'visible'};
 const outBox=outCv.parentElement;outBox.style.background='var(--bg2)';
 outBox.addEventListener('pointerdown',()=>{if(tgt){outBox.style.backgroundImage=`url(${tgtCv.toDataURL()})`;outBox.style.backgroundSize='contain';outBox.style.backgroundRepeat='no-repeat';outBox.style.backgroundPosition='center';hold(true)}});
